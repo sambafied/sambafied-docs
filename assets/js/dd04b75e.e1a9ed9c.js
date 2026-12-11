@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunksambafied_docs||=[]).push([[1672],{3024(a){a.exports=JSON.parse('{"authors":[{"name":"Sambafied","title":"Sambafied team","url":"https://sambafied.me/","key":"sambafied","page":null,"count":10}]}')}}]);
