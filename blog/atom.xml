@@ -44,16 +44,15 @@
         <id>https://sambafied.me/blog/asset-link-or-file-explorer/</id>
         <link href="https://sambafied.me/blog/asset-link-or-file-explorer/"/>
         <updated>2026-12-11T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Use Adobe Asset Link to find and place existing AEM assets in Photoshop, Illustrator and InDesign. Create new files in a normal folder backed by Sambafied Files.]]></summary>
-        <content type="html"><![CDATA[<p>Designers working with Adobe Experience Manager (AEM) Assets do two different things: they reuse assets that already exist in AEM, and they create new files. Each has a natural tool. This guide is for designers and creative leads on Windows.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="linking-existing-assets-use-adobe-asset-link">Linking existing assets: use Adobe Asset Link<a href="https://sambafied.me/blog/asset-link-or-file-explorer/#linking-existing-assets-use-adobe-asset-link" class="hash-link" aria-label="Direct link to Linking existing assets: use Adobe Asset Link" title="Direct link to Linking existing assets: use Adobe Asset Link" translate="no">​</a></h2>
-<p>Adobe Asset Link is the panel Adobe adds to Photoshop, Illustrator and InDesign (Window &gt; Extensions). Use it when you need an asset that is already in AEM, such as a product shot, logo or approved photo. Search AEM from inside the app. Place the asset or link it where your application version and file format support linking.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="creating-new-files-just-save-to-your-sambafied-files-folder">Creating new files: just save to your Sambafied Files folder<a href="https://sambafied.me/blog/asset-link-or-file-explorer/#creating-new-files-just-save-to-your-sambafied-files-folder" class="hash-link" aria-label="Direct link to Creating new files: just save to your Sambafied Files folder" title="Direct link to Creating new files: just save to your Sambafied Files folder" translate="no">​</a></h2>
-<p>When you create a layout or export, save it from your application into a normal Windows folder backed by Sambafied Files. Saving creates a local file. To add it to AEM, use <strong>Upload File</strong> or a supported drop area, then confirm the destination and check <strong>Transfers</strong>. For edits to an existing managed file, review <strong>Edited locally</strong> and use <strong>Upload Changes</strong> when the revision is ready.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="putting-it-together">Putting it together<a href="https://sambafied.me/blog/asset-link-or-file-explorer/#putting-it-together" class="hash-link" aria-label="Direct link to Putting it together" title="Direct link to Putting it together" translate="no">​</a></h2>
-<p>A job can use both. Save your InDesign layout in your Sambafied Files folder, use Asset Link to place or link approved images, then upload the layout and confirm it in AEM. Before handover, reopen the layout on a second PC with equivalent access and check that its links resolve. Link behaviour depends on your InDesign version, file formats and access.</p>
-<p>For a fuller comparison, see <a class="" href="https://sambafied.me/comparisons/sambafied-vs-adobe-asset-link/">Sambafied Files and Adobe Asset Link</a>.</p>
-<p>See the <a class="" href="https://sambafied.me/docs/files-client/desktop/">Sambafied Files desktop guide</a>.</p>]]></content>
+        <summary type="html"><![CDATA[Use Adobe Asset Link to place existing AEM assets in supported Creative Cloud apps, or use a consistent Windows drive path with Sambafied Files where mapping is available.]]></summary>
+        <content type="html"><![CDATA[<p>This is for Windows design and production teams that use Adobe Experience Manager (AEM) Assets and hand off layouts between colleagues.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="when-adobe-asset-link-fits">When Adobe Asset Link fits<a href="https://sambafied.me/blog/asset-link-or-file-explorer/#when-adobe-asset-link-fits" class="hash-link" aria-label="Direct link to When Adobe Asset Link fits" title="Direct link to When Adobe Asset Link fits" translate="no">​</a></h2>
+<p>Download and install <a href="https://helpx.adobe.com/business/enterprise/manage-services/adobe-asset-link/adobe-asset-link-overview.html" target="_blank" rel="noopener noreferrer" class="">Adobe Asset Link</a> for a Creative Cloud app and version Adobe supports, such as Photoshop, Illustrator or InDesign. It’s good for finding and placing an existing AEM asset without leaving the app. Linking depends on the app, version and file format. If you use a non-Adobe app or an unsupported Adobe app or version, Asset Link is unavailable there.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="when-your-team-needs-the-same-path">When your team needs the same path<a href="https://sambafied.me/blog/asset-link-or-file-explorer/#when-your-team-needs-the-same-path" class="hash-link" aria-label="Direct link to When your team needs the same path" title="Direct link to When your team needs the same path" translate="no">​</a></h2>
+<p>Where drive mapping is available in the Sambafied Files Windows beta, map the local Work folder connected to AEM to a Windows drive letter. Set up the same letter and folder structure on each colleague’s PC. Then any Windows app that opens that path can find the same asset, for example <code>S:\Campaigns\hero.psd</code>. When a layout moves to another PC, its links and references can still resolve at that path. Check the handoff on a second PC with the same access and a supported app and file format.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="when-you-create-or-edit-a-file">When you create or edit a file<a href="https://sambafied.me/blog/asset-link-or-file-explorer/#when-you-create-or-edit-a-file" class="hash-link" aria-label="Direct link to When you create or edit a file" title="Direct link to When you create or edit a file" translate="no">​</a></h2>
+<p>Save a new layout or export locally in the Work folder. Choose <strong>Upload File</strong> to add it to AEM, or <strong>Upload Changes</strong> to send edits to an existing managed file. Check the transfer and confirm the file or revision in AEM.</p>
+<p><a class="" href="https://sambafied.me/features/mapped-drives/">Plan a mapped drive</a> · <a class="" href="https://sambafied.me/comparisons/sambafied-vs-adobe-asset-link/">Compare the two workflows</a></p>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
@@ -218,50 +217,30 @@
         <id>https://sambafied.me/blog/shared-drives-after-dam/</id>
         <link href="https://sambafied.me/blog/shared-drives-after-dam/"/>
         <updated>2026-12-11T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A shared drive often survives because it answers a question the desktop application asks every day.]]></summary>
-        <content type="html"><![CDATA[<p>This article follows one catalogue through a studio drive. Sambafied Files can connect a Work folder on your PC to Adobe Experience Manager (AEM). For how a mapped Work folder differs from a network share, read <a class="" href="https://sambafied.me/blog/work-folder-vs-network-share/">Is a mapped Work folder the same as a network share?</a>.</p>
-<p><em>For studio leads who still keep a shared drive next to AEM.</em></p>
+        <summary type="html"><![CDATA[Follow a catalogue image from AEM into a layout and see how a mapped Work folder compares with a network share.]]></summary>
+        <content type="html"><![CDATA[<p>This is for studio leads, designers and IT teams that still keep a shared drive alongside Adobe Experience Manager (AEM) Assets. Your digital asset management system (DAM) holds the approved originals. The shared drive gives desktop apps paths they can reuse in layouts.</p>
+<span id="ask-what-the-drive-is-doing-well"></span>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="follow-the-weekly-catalogue">Follow the weekly catalogue<a href="https://sambafied.me/blog/shared-drives-after-dam/#follow-the-weekly-catalogue" class="hash-link" aria-label="Direct link to Follow the weekly catalogue" title="Direct link to Follow the weekly catalogue" translate="no">​</a></h2>
-<p>On Monday the studio downloads approved pack shots from the DAM (digital asset management system, such as AEM Assets). On Tuesday a designer places them from the studio drive. On Wednesday the brand team replaces one photo in AEM. The designer’s layout still points to Tuesday’s copy. Both teams can say they used the approved image and still be looking at different photographs.</p>
-<table><thead><tr><th>Step</th><th>With a second library</th><th>With a connected folder</th></tr></thead><tbody><tr><td>Select</td><td>Find the approved photo in AEM</td><td>Confirm the same approved asset in AEM</td></tr><tr><td>Place</td><td>Copy to the studio drive and place the copy</td><td>Place from the connected path where supported</td></tr><tr><td>Review</td><td>Identify which copy was used</td><td>Check the linked path and current AEM revision</td></tr></tbody></table>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="ask-what-the-drive-is-doing-well">Ask what the drive is doing well<a href="https://sambafied.me/blog/shared-drives-after-dam/#ask-what-the-drive-is-doing-well" class="hash-link" aria-label="Direct link to Ask what the drive is doing well" title="Direct link to Ask what the drive is doing well" translate="no">​</a></h2>
-<p>A consistent folder structure, access for a print supplier and a place for scratch work are three different needs. A supplier might still need a packaged export. A temporary render might never belong in the DAM. Start with the copies people create solely to get an original into a desktop application.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="make-one-change-on-the-next-issue">Make one change on the next issue<a href="https://sambafied.me/blog/shared-drives-after-dam/#make-one-change-on-the-next-issue" class="hash-link" aria-label="Direct link to Make one change on the next issue" title="Direct link to Make one change on the next issue" translate="no">​</a></h2>
-<p>Choose a single product spread. Give the designer access to its <a class="" href="https://sambafied.me/products/files-client/">connected folder</a> and ask the reviewer to change one photo in the sample campaign. Reopen the layout and check which revision appears. Record any refresh or relink required. A path alone cannot tell you whether an image has been approved.</p>
-<p>See the <a class="" href="https://sambafied.me/docs/files-client/desktop/">Sambafied Files desktop guide</a>.</p>]]></content>
+<p>On Monday, the studio copies approved product photos from AEM to the shared drive. On Tuesday, a designer places one in the catalogue. On Wednesday, the brand team replaces the photo in AEM. The layout still points to Tuesday’s copy.</p>
+<p>Where mapping is available in the Sambafied Files Windows beta, you can give an AEM-connected <strong>Work folder</strong> on each PC the same drive letter and folder structure. Designers can then place an image from a consistent path. Check the linked path and the AEM revision during review. A printer may still need a packaged export, and scratch files can stay local.</p>
+<span id="trace-a-single-save"></span>
+<span id="decide-what-to-standardise"></span>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="know-what-save-does">Know what Save does<a href="https://sambafied.me/blog/shared-drives-after-dam/#know-what-save-does" class="hash-link" aria-label="Direct link to Know what Save does" title="Direct link to Know what Save does" translate="no">​</a></h2>
+<p>On a network share, the app typically reads and writes to one shared file server. With a mapped Work folder, the app reads and saves to a working location on that PC. The rest of the team can get the new AEM revision after you review the edit and choose <strong>Upload Changes</strong>. A matching drive letter gives the team a consistent path. Check file locking and concurrent edits separately if you rely on them.</p>
+<span id="make-one-change-on-the-next-issue"></span>
+<span id="try-it-with-two-people"></span>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="try-it-on-two-pcs">Try it on two PCs<a href="https://sambafied.me/blog/shared-drives-after-dam/#try-it-on-two-pcs" class="hash-link" aria-label="Direct link to Try it on two PCs" title="Direct link to Try it on two PCs" translate="no">​</a></h2>
+<ol>
+<li class="">Pick one catalogue spread and set up the same letter, folder structure and access on both PCs. Place a test photo and check that the layout opens with its links on the second PC.</li>
+<li class="">Save a test edit to the photo on the first PC. Ask your colleague to check the AEM revision before and after you upload the change.</li>
+<li class="">Reopen the layout on the second PC. Record what appeared and any refresh or relink the app needed. Add the upload and revision check to your handover routine.</li>
+</ol>
+<p><a class="" href="https://sambafied.me/features/mapped-drives/">Plan a drive mapping</a> · <a class="" href="https://sambafied.me/docs/files-client/desktop/conflicts/">Review conflicts</a></p>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
         </author>
         <category label="Marketing operations" term="Marketing operations"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Is a mapped Work folder the same as a network share?]]></title>
-        <id>https://sambafied.me/blog/work-folder-vs-network-share/</id>
-        <link href="https://sambafied.me/blog/work-folder-vs-network-share/"/>
-        <updated>2026-12-11T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A drive letter tells an application where to look.]]></summary>
-        <content type="html"><![CDATA[<p>A drive letter tells an application where to look. It tells the person at the next desk very little about when they will see your edits.</p>
-<p><em>For IT staff and designers who map a drive letter to Adobe Experience Manager (AEM) content.</em></p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="trace-a-single-save">Trace a single Save<a href="https://sambafied.me/blog/work-folder-vs-network-share/#trace-a-single-save" class="hash-link" aria-label="Direct link to Trace a single Save" title="Direct link to Trace a single Save" translate="no">​</a></h2>
-<p>Imagine two designers opening the same campaign path. On a traditional share, their applications typically read and write a common location. With a mapped Sambafied Work folder, each designer has a working location on their own PC. The Work folder is the folder on your PC that Sambafied Files connects to AEM.</p>
-<ul>
-<li class=""><strong>Network share</strong> — application → drive letter → shared file server.</li>
-<li class=""><strong>Connected Work folder</strong> — application → drive letter → local working file → reviewed upload to AEM.</li>
-</ul>
-<p>The two paths can look identical in a file picker. The handover happens at a different point.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="try-it-with-two-people">Try it with two people<a href="https://sambafied.me/blog/work-folder-vs-network-share/#try-it-with-two-people" class="hash-link" aria-label="Direct link to Try it with two people" title="Direct link to Try it with two people" translate="no">​</a></h2>
-<p>Alex edits a test image and saves a draft. Jo looks at the asset in AEM and records the revision. Alex reviews the change and chooses <strong>Upload Changes</strong>. Once the transfer finishes, Jo checks the revision again in AEM. Record the step at which Jo first sees the update.</p>
-<p>If Jo already has a local copy open, check its status before relying on the image on screen. A matching drive letter does not resolve concurrent edits.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="decide-what-to-standardise">Decide what to standardise<a href="https://sambafied.me/blog/work-folder-vs-network-share/#decide-what-to-standardise" class="hash-link" aria-label="Direct link to Decide what to standardise" title="Direct link to Decide what to standardise" translate="no">​</a></h2>
-<p>Use the same folder structure where linked artwork needs predictable paths. Document the upload step in the handover checklist. If the team relies on server-side file locks or immediate shared writes, test those requirements separately before changing its workflow.</p>
-<p><a class="" href="https://sambafied.me/features/mapped-drives/">Plan a drive mapping</a> or <a class="" href="https://sambafied.me/docs/files-client/desktop/conflicts/">review conflicts</a>.</p>
-<p>For a studio example, read <a class="" href="https://sambafied.me/blog/shared-drives-after-dam/">Why do creative teams keep a shared drive after buying a DAM?</a>.</p>
-<p>See the <a class="" href="https://sambafied.me/docs/files-client/desktop/">Sambafied Files desktop guide</a>.</p>]]></content>
-        <author>
-            <name>Sambafied</name>
-            <uri>https://sambafied.me/</uri>
-        </author>
         <category label="Windows workflows" term="Windows workflows"/>
     </entry>
 </feed>
