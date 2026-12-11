@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunksambafied_docs||=[]).push([[529],{1344(a){a.exports=JSON.parse('{"metadata":{"permalink":"/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":10,"blogDescription":"Practical guides to AEM Assets and creative workflows on Windows.","blogTitle":"Sambafied Blog"}}')}}]);

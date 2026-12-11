@@ -25,7 +25,10 @@ jobs:
           for name, expected in state['files'].items():
               path = root / name
               assert name == '.nojekyll' or all(re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._@~-]*', part) for part in name.split('/')), name
-              assert name in ('.nojekyll', 'search-index.json') or path.suffix.lower() in allowed, name
+              if name == 'downloads/Sambafied-Files-AEM-Desktop.pdf':
+                  assert expected == 'd07a34a39f3e96467610a7fb8c0712c899c6ec72f064ecf33de7163a15562343', name
+              else:
+                  assert name in ('.nojekyll', 'search-index.json') or path.suffix.lower() in allowed, name
               assert not path.is_symlink() and path.resolve().is_relative_to(root), name
               assert path.is_file(), name
               assert hashlib.sha256(path.read_bytes()).hexdigest() == expected, name

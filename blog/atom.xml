@@ -8,12 +8,33 @@
     <subtitle>Sambafied Blog</subtitle>
     <icon>https://sambafied.me/img/favicon.ico</icon>
     <entry>
+        <title type="html"><![CDATA[Should you start in an Adobe panel or File Explorer?]]></title>
+        <id>https://sambafied.me/blog/adobe-panel-or-desktop/</id>
+        <link href="https://sambafied.me/blog/adobe-panel-or-desktop/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Start where the next decision happens.]]></summary>
+        <content type="html"><![CDATA[<p>Start where the next decision happens. A designer choosing an approved image inside a layout has a different need from a coordinator opening six kinds of campaign files.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-designer-needs-a-replacement-photograph">A designer needs a replacement photograph<a href="https://sambafied.me/blog/adobe-panel-or-desktop/#a-designer-needs-a-replacement-photograph" class="hash-link" aria-label="Direct link to A designer needs a replacement photograph" title="Direct link to A designer needs a replacement photograph" translate="no">​</a></h2>
+<p>The layout is already open. The designer wants to search AEM, compare images and place the chosen one without leaving the creative application. Start by evaluating Adobe Asset Link in the supported application. Confirm the account can access the right collection and the placement method suits the document.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-coordinator-needs-the-rest-of-the-campaign">A coordinator needs the rest of the campaign<a href="https://sambafied.me/blog/adobe-panel-or-desktop/#a-coordinator-needs-the-rest-of-the-campaign" class="hash-link" aria-label="Direct link to A coordinator needs the rest of the campaign" title="Direct link to A coordinator needs the rest of the campaign" translate="no">​</a></h2>
+<p>The same job includes a PDF, a spreadsheet and a product shot. The coordinator starts at a campaign folder and uses several desktop applications. Try browsing the connected folder in Explorer, then opening each file with its usual application. Count any exports or extra copies the coordinator still needs.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-studio-uses-both-approaches">A studio uses both approaches<a href="https://sambafied.me/blog/adobe-panel-or-desktop/#a-studio-uses-both-approaches" class="hash-link" aria-label="Direct link to A studio uses both approaches" title="Direct link to A studio uses both approaches" translate="no">​</a></h2>
+<p>Agree which tool owns the edit for each asset. Avoid having two people check out or upload the same original through different tools during the test. Ask a third person to identify the revision ready for review in AEM.</p>
+<p>Compare <a class="" href="https://sambafied.me/comparisons/sambafied-vs-adobe-asset-link/">Asset Link and Sambafied Files</a> for panel-based work. For a dedicated browsing application, see the <a class="" href="https://sambafied.me/comparisons/sambafied-vs-aem-desktop-app/">AEM Desktop App comparison</a>.</p>]]></content>
+        <author>
+            <name>Sambafied</name>
+        </author>
+        <category label="Creative Cloud" term="Creative Cloud"/>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[From AEM Assets to your desktop]]></title>
         <id>https://sambafied.me/blog/aem-assets-desktop-workflow/</id>
         <link href="https://sambafied.me/blog/aem-assets-desktop-workflow/"/>
         <updated>2026-12-11T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Find campaign artwork in Windows File Explorer, open the original on demand and share a revision with your team through AEM Assets.]]></summary>
         <content type="html"><![CDATA[<p>Your designer needs one photo from a new campaign. The marketing team needs the brand guide. Both files are in Adobe Experience Manager (AEM) Assets. How can each person get straight to the file they need without downloading the whole campaign?</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="where-the-handover-slows-down">Where the handover slows down<a href="https://sambafied.me/blog/aem-assets-desktop-workflow/#where-the-handover-slows-down" class="hash-link" aria-label="Direct link to Where the handover slows down" title="Direct link to Where the handover slows down" translate="no">​</a></h2>
+<p>Follow a photo from AEM to Downloads, then to a studio folder, through three renamed drafts and back into AEM. Each move leaves someone deciding which copy to trust. Time the search for the right file and the return of the approved edit separately. Then try the same job from <a class="" href="https://sambafied.me/solutions/aem-assets/">a connected AEM folder</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="start-in-the-campaign-folder">Start in the campaign folder<a href="https://sambafied.me/blog/aem-assets-desktop-workflow/#start-in-the-campaign-folder" class="hash-link" aria-label="Direct link to Start in the campaign folder" title="Direct link to Start in the campaign folder" translate="no">​</a></h2>
 <p>With Sambafied Files, your team can browse a connected AEM folder in Windows File Explorer. You can see the names of cloud-only files before their contents are on your PC. Open the brand guide and Sambafied downloads the PDF. The rest of the campaign can stay in AEM.</p>
 <p><img decoding="async" loading="lazy" alt="The Brand Studio folder in Windows File Explorer with cloud icons beside the brand guide and campaign artwork" src="https://sambafied.me/assets/images/brand-studio-19b29adf5e193f388e749c854d539e86.png" width="1902" height="1191" class="img_ev3q"></p>
@@ -27,5 +48,185 @@
         <author>
             <name>Sambafied</name>
         </author>
+        <category label="AEM Assets" term="AEM Assets"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What does manual file handling cost a campaign team?]]></title>
+        <id>https://sambafied.me/blog/cost-of-manual-file-handling/</id>
+        <link href="https://sambafied.me/blog/cost-of-manual-file-handling/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Time spent downloading, renaming and finding the right revision is easy to overlook.]]></summary>
+        <content type="html"><![CDATA[<p>Time spent downloading, renaming and finding the right revision is easy to overlook. Measure those tasks separately from design time before making a business case.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="time-one-handover">Time one handover<a href="https://sambafied.me/blog/cost-of-manual-file-handling/#time-one-handover" class="hash-link" aria-label="Direct link to Time one handover" title="Direct link to Time one handover" translate="no">​</a></h2>
+<p>Watch a coordinator retrieve a photograph, move it to the studio folder, identify the edited file and return it to AEM. Record active minutes. Leave out time spent retouching the image. Repeat with the proposed workflow, including the time to check and upload the revision.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="work-through-an-example">Work through an example<a href="https://sambafied.me/blog/cost-of-manual-file-handling/#work-through-an-example" class="hash-link" aria-label="Direct link to Work through an example" title="Direct link to Work through an example" translate="no">​</a></h2>
+<p>Suppose ten people each complete twelve handovers a week. The current process takes eight active minutes and the proposed process takes five. These figures illustrate the calculation and are not customer results.</p>
+<ul>
+<li class="">10 people × 12 tasks × 3 minutes gives 360 minutes per week.</li>
+<li class="">Six hours per week averaged over 52 weeks gives 26 hours per month.</li>
+<li class="">At an illustrative AUD 60 per hour, that time is worth AUD 1,560 per month.</li>
+</ul>
+<p>If only half the tasks move to the new workflow, the estimate falls to 13 hours. Adjust for holidays, part-time schedules and training before presenting a forecast.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="compare-the-estimate-with-real-costs">Compare the estimate with real costs<a href="https://sambafied.me/blog/cost-of-manual-file-handling/#compare-the-estimate-with-real-costs" class="hash-link" aria-label="Direct link to Compare the estimate with real costs" title="Direct link to Compare the estimate with real costs" translate="no">​</a></h2>
+<p>Ask for the <a class="" href="https://sambafied.me/pricing/">licence terms</a> and include partner services, rollout effort and ongoing support. Recovered capacity may let the studio absorb another campaign without reducing payroll. Describe the benefit in the terms the team can verify.</p>
+<p><a class="" href="https://sambafied.me/resources/business-case/">Run the calculation with your own figures</a>.</p>]]></content>
+        <author>
+            <name>Sambafied</name>
+        </author>
+        <category label="Marketing operations" term="Marketing operations"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What is taking up space on a creative laptop?]]></title>
+        <id>https://sambafied.me/blog/creative-laptop-storage/</id>
+        <link href="https://sambafied.me/blog/creative-laptop-storage/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[One photograph can occupy space as an original, a working draft, an application preview and an exported proof.]]></summary>
+        <content type="html"><![CDATA[<p>One photograph can occupy space as an original, a working draft, an application preview and an exported proof. Each deserves a different decision when the disk is full.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="sort-files-by-what-you-could-recover">Sort files by what you could recover<a href="https://sambafied.me/blog/creative-laptop-storage/#sort-files-by-what-you-could-recover" class="hash-link" aria-label="Direct link to Sort files by what you could recover" title="Direct link to Sort files by what you could recover" translate="no">​</a></h2>
+<table><thead><tr><th>Item</th><th>First question</th></tr></thead><tbody><tr><td>Downloaded original</td><td>Can I retrieve this exact revision again?</td></tr><tr><td>Locally edited artwork</td><td>Has the new revision reached AEM?</td></tr><tr><td>Pinned travel folder</td><td>Will I need it while offline?</td></tr><tr><td>Editor scratch files</td><td>Which application owns them?</td></tr><tr><td>Exported proof</td><td>Does the recipient still need this copy?</td></tr></tbody></table>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="walk-through-fridays-cleanup">Walk through Friday’s cleanup<a href="https://sambafied.me/blog/creative-laptop-storage/#walk-through-fridays-cleanup" class="hash-link" aria-label="Direct link to Walk through Friday’s cleanup" title="Direct link to Walk through Friday’s cleanup" translate="no">​</a></h2>
+<p>A designer opens a large PSD, saves an unfinished retouch and exports a review JPEG. The PSD may be the only copy of the retouch. The JPEG may sit outside the managed folder. Clearing space indiscriminately risks losing the work while leaving the export untouched.</p>
+<p>Close the editor, review pending changes and confirm completed uploads in AEM. Inspect the storage review for eligible originals. Leave open, pinned, edited or uncertain files alone. Use the editor’s own controls for its scratch storage.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="set-a-rule-the-team-understands">Set a rule the team understands<a href="https://sambafied.me/blog/creative-laptop-storage/#set-a-rule-the-team-understands" class="hash-link" aria-label="Direct link to Set a rule the team understands" title="Direct link to Set a rule the team understands" translate="no">​</a></h2>
+<p>If the installed build offers <a class="" href="https://sambafied.me/features/automatic-cleanup/">automatic cleanup</a>, check which date the rule uses and which files it excludes. A photo made three years ago could have been opened this morning. Test with a disposable original before applying the policy across a studio.</p>
+<p><a class="" href="https://sambafied.me/docs/files-client/desktop/storage/">Review storage actions</a> before reclaiming space.</p>]]></content>
+        <author>
+            <name>Sambafied</name>
+        </author>
+        <category label="Windows workflows" term="Windows workflows"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What should a DAM desktop replacement test cover?]]></title>
+        <id>https://sambafied.me/blog/dam-desktop-replacement-test/</id>
+        <link href="https://sambafied.me/blog/dam-desktop-replacement-test/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Start with a campaign nobody has opened on the test PCs.]]></summary>
+        <content type="html"><![CDATA[<p>Start with a campaign nobody has opened on the test PCs. A demonstration using yesterday’s cached files can hide the difference between browsing the DAM and seeing local copies.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="make-the-first-screenshot-count">Make the first screenshot count<a href="https://sambafied.me/blog/dam-desktop-replacement-test/#make-the-first-screenshot-count" class="hash-link" aria-label="Direct link to Make the first screenshot count" title="Direct link to Make the first screenshot count" translate="no">​</a></h2>
+<p>Ask the DAM administrator to add a uniquely named image to a new test folder. Give both users equivalent permissions. Record the Windows build, desktop client version, AEM environment, connection scope and preview settings. Leave the original unopened.</p>
+<ol>
+<li class="">Open File Explorer before opening a desktop asset browser. Capture the folder and any file status icons.</li>
+<li class="">Find the image by name. If another application is needed, record exactly when you switch.</li>
+<li class="">Open the original and capture the same view again. Check the transfer record.</li>
+<li class="">Save a disposable edit. Record the action that makes it visible to a reviewer in AEM.</li>
+</ol>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="give-the-incumbent-a-fair-test">Give the incumbent a fair test<a href="https://sambafied.me/blog/dam-desktop-replacement-test/#give-the-incumbent-a-fair-test" class="hash-link" aria-label="Direct link to Give the incumbent a fair test" title="Direct link to Give the incumbent a fair test" translate="no">​</a></h2>
+<p>Repeat using each vendor’s recommended workflow and a fresh equivalent asset. Compare the first run with a second, cached run. Include a layout with a linked image, one read-only user and one file the team needs offline.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="agree-on-a-decision-before-the-trial">Agree on a decision before the trial<a href="https://sambafied.me/blog/dam-desktop-replacement-test/#agree-on-a-decision-before-the-trial" class="hash-link" aria-label="Direct link to Agree on a decision before the trial" title="Direct link to Agree on a decision before the trial" translate="no">​</a></h2>
+<p>If the team’s requirement is finding new assets directly in Explorer, score that separately from opening a file in Photoshop. If the existing browser already meets the need, retaining it may save retraining. Keep the screenshots with the test notes and remove customer identifiers before sharing.</p>
+<p><a class="" href="https://sambafied.me/comparisons/sambafied-vs-aem-desktop-app/">Read the Windows workflow comparison</a>.</p>]]></content>
+        <author>
+            <name>Sambafied</name>
+        </author>
+        <category label="AEM Assets" term="AEM Assets"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What actually downloads when you open one campaign file?]]></title>
+        <id>https://sambafied.me/blog/downloads-on-demand/</id>
+        <link href="https://sambafied.me/blog/downloads-on-demand/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Browsing filenames and opening originals are different operations.]]></summary>
+        <content type="html"><![CDATA[<p>Browsing filenames and opening originals are different operations. An on-demand folder lets you see the campaign first. The files your applications read determine how much data moves.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="set-up-a-small-test">Set up a small test<a href="https://sambafied.me/blog/downloads-on-demand/#set-up-a-small-test" class="hash-link" aria-label="Direct link to Set up a small test" title="Direct link to Set up a small test" translate="no">​</a></h2>
+<p>Create a sample folder containing a 2 MB guide, a 40 MB photo and a 300 MB layered document. Those are example sizes. Use the actual sizes in your folder when recording results. Start with cloud-only files and close any editor that might reopen yesterday’s documents.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="keep-a-transfer-diary">Keep a transfer diary<a href="https://sambafied.me/blog/downloads-on-demand/#keep-a-transfer-diary" class="hash-link" aria-label="Direct link to Keep a transfer diary" title="Direct link to Keep a transfer diary" translate="no">​</a></h2>
+<table><thead><tr><th>Action</th><th>What to record</th></tr></thead><tbody><tr><td>Browse the folder</td><td>Names visible, local status and any preview reads</td></tr><tr><td>Open the PDF</td><td>Original transferred and time to first readable page</td></tr><tr><td>Open the PDF again</td><td>Any additional transfer and current status</td></tr><tr><td>Open the layout</td><td>Each linked original requested by the editor</td></tr></tbody></table>
+<p>If only the guide transfers, the example uses 2 MB of original file data rather than 342 MB for the entire folder. That calculation excludes previews, metadata and protocol overhead. It is an illustration, not a measured saving.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="explain-unexpected-traffic">Explain unexpected traffic<a href="https://sambafied.me/blog/downloads-on-demand/#explain-unexpected-traffic" class="hash-link" aria-label="Direct link to Explain unexpected traffic" title="Direct link to Explain unexpected traffic" translate="no">​</a></h2>
+<p>A preview pane can read a file before a user double-clicks it. A layout may need several related images. Repeat the test with previews closed and inspect the transfer list before drawing conclusions. For a trip without reliable connectivity, <a class="" href="https://sambafied.me/docs/files-client/desktop/offline/">prepare the required files</a> in advance.</p>
+<p>See <a class="" href="https://sambafied.me/features/on-demand-files/">how on-demand originals work</a>.</p>]]></content>
+        <author>
+            <name>Sambafied</name>
+        </author>
+        <category label="Windows workflows" term="Windows workflows"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why did the InDesign layout lose its links on the next PC?]]></title>
+        <id>https://sambafied.me/blog/indesign-missing-links/</id>
+        <link href="https://sambafied.me/blog/indesign-missing-links/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A layout can travel without the pictures it references.]]></summary>
+        <content type="html"><![CDATA[<p>A layout can travel without the pictures it references. The fastest way to diagnose a missing image is to compare the path InDesign expects with the path the next designer can actually open.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="reproduce-the-problem-with-one-image">Reproduce the problem with one image<a href="https://sambafied.me/blog/indesign-missing-links/#reproduce-the-problem-with-one-image" class="hash-link" aria-label="Direct link to Reproduce the problem with one image" title="Direct link to Reproduce the problem with one image" translate="no">​</a></h2>
+<p>Create a sample folder called Spring with Layout and Images subfolders. Place Images/cover.tif in Layout/catalogue.indd. Add a second image from a personal Downloads folder. Save and close the layout. Use disposable assets for this exercise.</p>
+<p>On a second PC, make the Spring folder available to another designer. Open the layout and inspect the Links panel. The personal download is the deliberate exception. It gives you a known missing dependency to compare with the shared image.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="read-the-symptom-before-fixing-it">Read the symptom before fixing it<a href="https://sambafied.me/blog/indesign-missing-links/#read-the-symptom-before-fixing-it" class="hash-link" aria-label="Direct link to Read the symptom before fixing it" title="Direct link to Read the symptom before fixing it" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Missing path</strong> — compare the folder names and drive mappings.</li>
+<li class=""><strong>Visible but unavailable</strong> — check access and whether opening the original completes.</li>
+<li class=""><strong>Modified image</strong> — confirm which revision the editor intended before updating the link.</li>
+</ul>
+<p>A thumbnail in the layout can survive even when the high-resolution original is unreachable. Check the link itself before exporting.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="repair-the-source-of-the-problem">Repair the source of the problem<a href="https://sambafied.me/blog/indesign-missing-links/#repair-the-source-of-the-problem" class="hash-link" aria-label="Direct link to Repair the source of the problem" title="Direct link to Repair the source of the problem" translate="no">​</a></h2>
+<p>Put the approved second photo in the agreed campaign structure, relink it once in the sample layout and save the corrected layout. Repeat on the other PC and check the exported page at print resolution. A successful test here applies to that project, application build and folder arrangement.</p>
+<p><a class="" href="https://sambafied.me/solutions/aem-assets/indesign/">Plan the InDesign handover</a>.</p>]]></content>
+        <author>
+            <name>Sambafied</name>
+        </author>
+        <category label="Creative Cloud" term="Creative Cloud"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How can an AEM partner tell whether a rollout worked?]]></title>
+        <id>https://sambafied.me/blog/measuring-dam-adoption/</id>
+        <link href="https://sambafied.me/blog/measuring-dam-adoption/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Count completed handovers.]]></summary>
+        <content type="html"><![CDATA[<p>Count completed handovers. An installation tells you the software reached a PC. A reviewer opening the intended revision tells you the workflow reached the team.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="define-one-repeatable-task">Define one repeatable task<a href="https://sambafied.me/blog/measuring-dam-adoption/#define-one-repeatable-task" class="hash-link" aria-label="Direct link to Define one repeatable task" title="Direct link to Define one repeatable task" translate="no">​</a></h2>
+<p>Choose a job that happens every week, such as replacing a product shot in a retail offer. Start the clock when the editor receives the asset reference. Stop when the reviewer identifies the intended revision in AEM. Record the waiting time separately from active work.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="use-the-same-worksheet-twice">Use the same worksheet twice<a href="https://sambafied.me/blog/measuring-dam-adoption/#use-the-same-worksheet-twice" class="hash-link" aria-label="Direct link to Use the same worksheet twice" title="Direct link to Use the same worksheet twice" translate="no">​</a></h2>
+<table><thead><tr><th>Measure</th><th>Before rollout</th><th>First comparable campaign</th></tr></thead><tbody><tr><td>Eligible handovers attempted</td><td>Count</td><td>Count</td></tr><tr><td>Correct revision on first review</td><td>Count / attempts</td><td>Count / attempts</td></tr><tr><td>Median active minutes</td><td>Minutes</td><td>Minutes</td></tr><tr><td>Extra file copies per job</td><td>Count</td><td>Count</td></tr><tr><td>Cases needing assistance</td><td>Count and reason</td><td>Count and reason</td></tr></tbody></table>
+<p>Use the same roles and similar file sizes. Include abandoned attempts in the denominator. For small teams show the counts beside percentages, so one difficult job is visible.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="turn-the-exceptions-into-training">Turn the exceptions into training<a href="https://sambafied.me/blog/measuring-dam-adoption/#turn-the-exceptions-into-training" class="hash-link" aria-label="Direct link to Turn the exceptions into training" title="Direct link to Turn the exceptions into training" translate="no">​</a></h2>
+<p>If most failures occur after Save, repeat the upload and verification exercise. If the team cannot see the folder, involve the DAM administrator before scheduling more training. Review another campaign after the change and record which problem remains.</p>
+<p><a class="" href="https://sambafied.me/partners/guides/implementation/">Use the partner rollout guide</a> and <a class="" href="https://sambafied.me/resources/business-case/">estimate the value of time recovered</a>.</p>]]></content>
+        <author>
+            <name>Sambafied</name>
+        </author>
+        <category label="Partner practice" term="Partner practice"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why do creative teams keep a shared drive after buying a DAM?]]></title>
+        <id>https://sambafied.me/blog/shared-drives-after-dam/</id>
+        <link href="https://sambafied.me/blog/shared-drives-after-dam/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A shared drive often survives because it answers a question the desktop application asks every day.]]></summary>
+        <content type="html"><![CDATA[<p>A shared drive often survives because it answers a question the desktop application asks every day. Where is the file I need to open or place?</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="follow-the-weekly-catalogue">Follow the weekly catalogue<a href="https://sambafied.me/blog/shared-drives-after-dam/#follow-the-weekly-catalogue" class="hash-link" aria-label="Direct link to Follow the weekly catalogue" title="Direct link to Follow the weekly catalogue" translate="no">​</a></h2>
+<p>On Monday the studio downloads approved pack shots from the DAM. On Tuesday a designer places them from the studio drive. On Wednesday the brand team replaces one photo in AEM. The designer’s layout still points to Tuesday’s copy. Both teams can say they used the approved image and still be looking at different photographs.</p>
+<table><thead><tr><th>Step</th><th>With a second library</th><th>With a connected folder</th></tr></thead><tbody><tr><td>Select</td><td>Find the approved photo in AEM</td><td>Confirm the same approved asset in AEM</td></tr><tr><td>Place</td><td>Copy to the studio drive and place the copy</td><td>Place from the connected path where supported</td></tr><tr><td>Review</td><td>Identify which copy was used</td><td>Check the linked path and current AEM revision</td></tr></tbody></table>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="ask-what-the-drive-is-doing-well">Ask what the drive is doing well<a href="https://sambafied.me/blog/shared-drives-after-dam/#ask-what-the-drive-is-doing-well" class="hash-link" aria-label="Direct link to Ask what the drive is doing well" title="Direct link to Ask what the drive is doing well" translate="no">​</a></h2>
+<p>A consistent folder structure, access for a print supplier and a place for scratch work are three different needs. A supplier might still need a packaged export. A temporary render might never belong in the DAM. Start with the copies people create solely to get an original into a desktop application.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="make-one-change-on-the-next-issue">Make one change on the next issue<a href="https://sambafied.me/blog/shared-drives-after-dam/#make-one-change-on-the-next-issue" class="hash-link" aria-label="Direct link to Make one change on the next issue" title="Direct link to Make one change on the next issue" translate="no">​</a></h2>
+<p>Choose a single product spread. Give the designer access to its <a class="" href="https://sambafied.me/products/files-client/">connected folder</a> and ask the reviewer to change one photo in the sample campaign. Reopen the layout and check which revision appears. Record any refresh or relink required. A path alone cannot tell you whether an image has been approved.</p>]]></content>
+        <author>
+            <name>Sambafied</name>
+        </author>
+        <category label="Marketing operations" term="Marketing operations"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Is a mapped Work folder the same as a network share?]]></title>
+        <id>https://sambafied.me/blog/work-folder-vs-network-share/</id>
+        <link href="https://sambafied.me/blog/work-folder-vs-network-share/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A drive letter tells an application where to look.]]></summary>
+        <content type="html"><![CDATA[<p>A drive letter tells an application where to look. It tells the person at the next desk very little about when they will see your edits.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="trace-a-single-save">Trace a single Save<a href="https://sambafied.me/blog/work-folder-vs-network-share/#trace-a-single-save" class="hash-link" aria-label="Direct link to Trace a single Save" title="Direct link to Trace a single Save" translate="no">​</a></h2>
+<p>Imagine two designers opening the same campaign path. On a traditional share, their applications typically read and write a common location. With a mapped Sambafied Work folder, each designer has a working location on their own PC.</p>
+<ul>
+<li class=""><strong>Network share</strong> — application → drive letter → shared file server.</li>
+<li class=""><strong>Connected Work folder</strong> — application → drive letter → local working file → reviewed upload to AEM.</li>
+</ul>
+<p>The two paths can look identical in a file picker. The handover happens at a different point.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="try-it-with-two-people">Try it with two people<a href="https://sambafied.me/blog/work-folder-vs-network-share/#try-it-with-two-people" class="hash-link" aria-label="Direct link to Try it with two people" title="Direct link to Try it with two people" translate="no">​</a></h2>
+<p>Alex edits a test image and saves a draft. Jo looks at the asset in AEM and records the revision. Alex reviews the change and chooses <strong>Upload Changes</strong>. Once the transfer finishes, Jo checks the revision again in AEM. Record the step at which Jo first sees the update.</p>
+<p>If Jo already has a local copy open, check its status before relying on the image on screen. A matching drive letter does not resolve concurrent edits.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="decide-what-to-standardise">Decide what to standardise<a href="https://sambafied.me/blog/work-folder-vs-network-share/#decide-what-to-standardise" class="hash-link" aria-label="Direct link to Decide what to standardise" title="Direct link to Decide what to standardise" translate="no">​</a></h2>
+<p>Use the same folder structure where linked artwork needs predictable paths. Document the upload step in the handover checklist. If the team relies on server-side file locks or immediate shared writes, test those requirements separately before changing its workflow.</p>
+<p><a class="" href="https://sambafied.me/features/mapped-drives/">Plan a drive mapping</a> or <a class="" href="https://sambafied.me/docs/files-client/desktop/conflicts/">review conflicts</a>.</p>]]></content>
+        <author>
+            <name>Sambafied</name>
+        </author>
+        <category label="Windows workflows" term="Windows workflows"/>
     </entry>
 </feed>
