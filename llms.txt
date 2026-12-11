@@ -12,6 +12,12 @@
 - [Windows beta readiness](https://sambafied.me/docs/files-client/status/): Supported workflows and limits.
 - [Mapped drives](https://sambafied.me/features/mapped-drives/): Plan a drive letter and test links across PCs.
 
+## Partner programme
+
+- [Sambafied Files partner programme](https://sambafied.me/partners/): Roles, support and how to enquire.
+- [Partner directory](https://sambafied.me/partners/directory/): Published partner listings and introductions.
+- [AEM Assets partner guides](https://sambafied.me/partners/guides/): Discovery, pilot rollout and support.
+
 ## Articles
 
 - [AEM Desktop App Alternative for Windows](https://sambafied.me/blog/aem-desktop-app-alternative/): Compare desktop options and test before switching.
