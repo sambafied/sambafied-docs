@@ -1,0 +1,22 @@
+# Sambafied
+
+> Sambafied Files is a Windows beta that connects Adobe Experience Manager (AEM) Assets to a local Work folder in File Explorer. Drive mapping is available in supported setups. Uploads are explicit.
+
+## Product and documentation
+
+- [Sambafied Files](https://sambafied.me/products/files-client/): Product overview.
+- [AEM Assets on Windows](https://sambafied.me/guides/aem-assets-on-windows/): Start here for the six desktop guides.
+- [AEM Assets solution](https://sambafied.me/solutions/aem-assets/): Workflows for AEM as a Cloud Service and on-premises.
+- [Documentation](https://sambafied.me/docs/): Setup, configuration and troubleshooting.
+- [Desktop guide](https://sambafied.me/docs/files-client/desktop/): Connect a Work folder and work in Explorer.
+- [Windows beta readiness](https://sambafied.me/docs/files-client/status/): Supported workflows and limits.
+- [Mapped drives](https://sambafied.me/features/mapped-drives/): Plan a drive letter and test links across PCs.
+
+## Articles
+
+- [AEM Desktop App Alternative for Windows](https://sambafied.me/blog/aem-desktop-app-alternative/): Compare desktop options and test before switching.
+- [AEM Desktop App Not Working on Windows?](https://sambafied.me/blog/aem-desktop-app-not-working-windows/): Check installation, connection, permissions and linked files.
+- [Adobe Asset Link vs AEM Desktop App](https://sambafied.me/blog/adobe-asset-link-vs-aem-desktop-app/): Compare Adobe’s two workflows.
+- [Map AEM Assets to a Drive Letter in Windows](https://sambafied.me/blog/map-aem-assets-to-a-drive-letter/): Compare a WebDAV share, Adobe’s local mapping and a Sambafied Work folder.
+- [DAM Desktop Connector](https://sambafied.me/blog/dam-desktop-connector-explained/): Four ways to connect desktop applications to a DAM.
+- [Adobe Asset Link Not Available in Your App?](https://sambafied.me/blog/adobe-asset-link-not-supported-in-your-app/): Find another way to open an asset.
