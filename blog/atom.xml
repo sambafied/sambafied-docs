@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://sambafied.me/blog/</id>
+    <title>Sambafied Blog</title>
+    <updated>2026-12-11T00:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://sambafied.me/blog/"/>
+    <subtitle>Sambafied Blog</subtitle>
+    <icon>https://sambafied.me/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[From AEM Assets to your desktop]]></title>
+        <id>https://sambafied.me/blog/aem-assets-desktop-workflow/</id>
+        <link href="https://sambafied.me/blog/aem-assets-desktop-workflow/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Find campaign artwork in Windows File Explorer, open the original on demand and share a revision with your team through AEM Assets.]]></summary>
+        <content type="html"><![CDATA[<p>Your designer needs one photo from a new campaign. The marketing team needs the brand guide. Both files are in Adobe Experience Manager (AEM) Assets. How can each person get straight to the file they need without downloading the whole campaign?</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="start-in-the-campaign-folder">Start in the campaign folder<a href="https://sambafied.me/blog/aem-assets-desktop-workflow/#start-in-the-campaign-folder" class="hash-link" aria-label="Direct link to Start in the campaign folder" title="Direct link to Start in the campaign folder" translate="no">​</a></h2>
+<p>With Sambafied Files, your team can browse a connected AEM folder in Windows File Explorer. You can see the names of cloud-only files before their contents are on your PC. Open the brand guide and Sambafied downloads the PDF. The rest of the campaign can stay in AEM.</p>
+<p><img decoding="async" loading="lazy" alt="The Brand Studio folder in Windows File Explorer with cloud icons beside the brand guide and campaign artwork" src="https://sambafied.me/assets/images/brand-studio-19b29adf5e193f388e749c854d539e86.png" width="1902" height="1191" class="img_ev3q"></p>
+<p>A familiar drive letter can help everyone find the campaign folder. The useful question is what you can see when you get there. Try browsing to a photo you haven’t downloaded yet. Can you find it by name and open it in your usual editor?</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="decide-when-to-share-a-revision">Decide when to share a revision<a href="https://sambafied.me/blog/aem-assets-desktop-workflow/#decide-when-to-share-a-revision" class="hash-link" aria-label="Direct link to Decide when to share a revision" title="Direct link to Decide when to share a revision" translate="no">​</a></h2>
+<p>A designer might save several drafts before the team is ready to review an image. In Sambafied Files, choose <strong>Edit</strong> to work on the original. Saving in your editor keeps the draft on your PC.</p>
+<p>When the artwork is ready, review the saved file in <strong>Edited locally</strong>, choose <strong>Upload Changes</strong> and check the revision in AEM. Your team can then follow its usual approval process.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="try-it-with-your-team">Try it with your team<a href="https://sambafied.me/blog/aem-assets-desktop-workflow/#try-it-with-your-team" class="hash-link" aria-label="Direct link to Try it with your team" title="Direct link to Try it with your team" translate="no">​</a></h2>
+<p>Ask your AEM partner to walk through one campaign with a copy of a real project. Include a PDF, a photo and a layout with linked images. Check which files download, whether the layout finds its links and when a colleague can see the revision.</p>
+<p>See <a class="" href="https://sambafied.me/docs/files-client/folder-workflow/">how the Work folder works</a> and <a class="" href="https://sambafied.me/docs/files-client/desktop/creative/">what to check for linked artwork</a>.</p>]]></content>
+        <author>
+            <name>Sambafied</name>
+        </author>
+    </entry>
+</feed>
