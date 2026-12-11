@@ -13,3 +13,4 @@ site-output.json -text
 
 # Immutable synthetic tester downloads retain canonical bytes.
 downloads/tester-samples-v1/** -text
+downloads/Sambafied-Files-AEM-Desktop.pdf binary
