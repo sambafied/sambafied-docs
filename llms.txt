@@ -14,8 +14,10 @@
 
 ## Partner programme
 
-- [Sambafied Files partner programme](https://sambafied.me/partners/): Roles, support and how to enquire.
+- [Sambafied Files partner programme](https://sambafied.me/partners/): AEM implementation partners, consultancies and resellers can enquire about the programme and learn how individually agreed arrangements work.
 - [Partner directory](https://sambafied.me/partners/directory/): Published partner listings and introductions.
+- [Anchora](https://sambafied.me/partners/anchora/): Anchora is Sambafied’s first partner.
+- [Support through your partner](https://sambafied.me/partners/support/): How customers with agreed partner support report Sambafied Files issues and how their partner can escalate product issues.
 - [AEM Assets partner guides](https://sambafied.me/partners/guides/): Discovery, pilot rollout and support.
 
 ## Articles
