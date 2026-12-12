@@ -8,7 +8,7 @@
     <subtitle>Practical guides to working with Adobe Experience Manager Assets and other DAMs in Windows, including desktop apps, Asset Link, drive letters and InDesign links.</subtitle>
     <icon>https://sambafied.me/img/favicon.ico</icon>
     <entry>
-        <title type="html"><![CDATA[Adobe Asset Link Not Available in Your App? Your Options]]></title>
+        <title type="html"><![CDATA[Adobe Asset Link Unavailable? Desktop Options]]></title>
         <id>https://sambafied.me/blog/adobe-asset-link-not-supported-in-your-app/</id>
         <link href="https://sambafied.me/blog/adobe-asset-link-not-supported-in-your-app/"/>
         <updated>2026-12-12T00:00:00.000Z</updated>
@@ -27,7 +27,7 @@
 <p>Adobe's <a href="https://experienceleague.adobe.com/en/docs/experience-manager-learn/assets/integrations/creative-cloud-and-panels/aem-desktop-app" target="_blank" rel="noopener noreferrer" class="">AEM desktop app</a> gives you a local copy of an AEM asset for use in compatible desktop apps. You browse the DAM in the app, choose Open or Edit, and the file opens in the application associated with that file type. Local changes upload back to AEM as a new version when you choose Upload Changes.</p>
 <p>This is the route Adobe points you to outside the Creative Cloud apps. The trade-off is that you start in the app's own browser, not in the other application's Open dialog.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="option-2-download-from-the-aem-web-interface">Option 2: download from the AEM web interface<a href="https://sambafied.me/blog/adobe-asset-link-not-supported-in-your-app/#option-2-download-from-the-aem-web-interface" class="hash-link" aria-label="Direct link to Option 2: download from the AEM web interface" title="Direct link to Option 2: download from the AEM web interface" translate="no">​</a></h3>
-<p>If your AEM permissions allow it, you can download the asset from the web interface. It works for a one-off. For a team it creates copies: a download in one person's Downloads folder, a second copy on a shared drive, an old attachment in an email. When the approved image changes in AEM, nobody knows which copy is current. Our post <a class="" href="https://sambafied.me/blog/aem-assets-desktop-workflow/">From AEM Assets to your desktop</a> follows how that happens to one product photo.</p>
+<p>If your AEM permissions allow it, you can download the asset from the web interface. It works for a one-off. For a team it creates copies: a download in one person's Downloads folder, a second copy on a shared drive, an old attachment in an email. When the approved image changes in AEM, nobody knows which copy is current. Our post <a class="" href="https://sambafied.me/blog/aem-assets-desktop-workflow/">AEM Assets Desktop Workflow for Campaigns</a> follows how that happens to one product photo.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="option-3-a-shared-path-convention-for-windows-apps">Option 3: a shared path convention for Windows apps<a href="https://sambafied.me/blog/adobe-asset-link-not-supported-in-your-app/#option-3-a-shared-path-convention-for-windows-apps" class="hash-link" aria-label="Direct link to Option 3: a shared path convention for Windows apps" title="Direct link to Option 3: a shared path convention for Windows apps" translate="no">​</a></h3>
 <p>If the apps your team uses can open a local Windows path, an agreed drive letter gives you a path convention to test on each PC.</p>
 <p>Sambafied Files connects AEM Assets to a Work folder on your Windows PC. Where mapping is available, you can assign it a drive letter, say <code>V:</code>. Names appear in File Explorer before the originals arrive, and the original downloads when an application opens it. A path such as <code>V:\Campaigns\Spring</code> can resolve on a colleague's PC when they have access to the same AEM scope and configure the same letter and folder layout.</p>
@@ -38,7 +38,7 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-are-the-limits-of-a-drive-letter">What are the limits of a drive letter?<a href="https://sambafied.me/blog/adobe-asset-link-not-supported-in-your-app/#what-are-the-limits-of-a-drive-letter" class="hash-link" aria-label="Direct link to What are the limits of a drive letter?" title="Direct link to What are the limits of a drive letter?" translate="no">​</a></h2>
 <p>Be clear about them before you rely on one.</p>
 <ul>
-<li class=""><strong>It's a local working folder, not a network share.</strong> Your saved changes reach AEM when you upload them. Check the revision in AEM before you hand over. <a class="" href="https://sambafied.me/blog/shared-drives-after-dam/">Is a mapped Work folder the same as a network share?</a> explains the difference.</li>
+<li class=""><strong>It's a local working folder, not a network share.</strong> Your saved changes reach AEM when you upload them. Check the revision in AEM before you hand over. <a class="" href="https://sambafied.me/blog/shared-drives-after-dam/">Shared Drive vs DAM: Why Creative Teams Keep Both</a> explains the difference.</li>
 <li class=""><strong>Check-out isn't the same everywhere.</strong> Asset Link and the AEM desktop app both show when an asset is checked out, and Sambafied Files offers Check out and Check in in supported setups. Our docs say enforcement varies, so test it on your environment before you depend on it.</li>
 <li class=""><strong>Sambafied Files is in Windows beta.</strong> It's for Windows only, and AEM Assets is its first connector. Read the <a class="" href="https://sambafied.me/docs/files-client/status/">readiness notes</a> first.</li>
 </ul>
@@ -47,10 +47,10 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-reading">Related reading<a href="https://sambafied.me/blog/adobe-asset-link-not-supported-in-your-app/#related-reading" class="hash-link" aria-label="Direct link to Related reading" title="Direct link to Related reading" translate="no">​</a></h2>
 <ul>
 <li class=""><a class="" href="https://sambafied.me/guides/aem-assets-on-windows/">AEM Assets on Windows guide</a></li>
-<li class=""><a class="" href="https://sambafied.me/blog/adobe-asset-link-vs-aem-desktop-app/">Adobe Asset Link vs AEM Desktop App: Which Do You Need?</a></li>
+<li class=""><a class="" href="https://sambafied.me/blog/adobe-asset-link-vs-aem-desktop-app/">Adobe Asset Link vs AEM desktop app</a></li>
 </ul>
 <section aria-labelledby="faq"><h2 id="faq">FAQ</h2><h3>What does Adobe Asset Link need?</h3><p>Adobe says you need a valid Creative Cloud for enterprise subscription and a compatible version of Photoshop, Illustrator or InDesign. Check Adobe's current requirements.</p><h3>Does Asset Link work in Microsoft Office or Acrobat?</h3><p>They aren't on Adobe's list of compatible apps, so you'd use another route. We haven't tested every application, so confirm with Adobe for your version.</p><h3>What is the alternative to Asset Link for apps it doesn't support?</h3><p>The AEM desktop app gives you a local copy to open in an app that supports the file type. The Sambafied Files Windows beta provides a Work folder that compatible apps can browse.</p><h3>Can I create new files straight into AEM?</h3><p>With Sambafied Files you save to a normal folder, then upload the file to AEM and confirm it in Transfers. It doesn't automatically publish anything.</p><h3>Do my colleagues need to use the same tool?</h3><p>Not necessarily, but you'll avoid confusion if everyone uses the same drive letter and folder structure for linked work.</p></section>
-<p><em>Adobe, Adobe Experience Manager, Creative Cloud, Photoshop, Illustrator, InDesign, Acrobat and Asset Link are trademarks of Adobe Inc. Microsoft Office is a trademark of Microsoft. Sambafied is independent and isn't affiliated with or endorsed by Adobe.</em></p>]]></content>
+<p><em>Adobe, Adobe Experience Manager, Creative Cloud, Photoshop, Illustrator, InDesign, Acrobat and Asset Link are trademarks of Adobe Inc. Microsoft Office is a trademark of Microsoft. Sambafied is independent and isn't affiliated with or endorsed by Adobe.</em></p><aside aria-label="Try Sambafied Files"><p>Sambafied Files is in Windows beta.</p><p><a href="https://sambafied.me/contact/">Request a Sambafied Files demo</a> or <a href="https://sambafied.me/beta/">become a Sambafied Files beta tester</a>.</p></aside>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
@@ -59,7 +59,7 @@
         <category label="Creative Cloud" term="Creative Cloud"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Adobe Asset Link vs AEM Desktop App: Which Do You Need?]]></title>
+        <title type="html"><![CDATA[Adobe Asset Link vs AEM desktop app]]></title>
         <id>https://sambafied.me/blog/adobe-asset-link-vs-aem-desktop-app/</id>
         <link href="https://sambafied.me/blog/adobe-asset-link-vs-aem-desktop-app/"/>
         <updated>2026-12-12T00:00:00.000Z</updated>
@@ -87,10 +87,10 @@
 <li class=""><strong>Linking existing assets:</strong> use Asset Link where your application supports it. Search AEM from inside the app and place the asset.</li>
 <li class=""><strong>Creating new files:</strong> save them from a compatible Windows application into a normal Windows folder backed by Sambafied Files. Saving creates a local file. To add it to AEM, use Upload File or a supported drop area, then check Transfers. For edits to a managed file, review Edited locally and use Upload Changes.</li>
 </ul>
-<p>For the longer version, read <a class="" href="https://sambafied.me/blog/asset-link-or-file-explorer/">Asset Link or Sambafied Files: which one when?</a> and the <a class="" href="https://sambafied.me/comparisons/sambafied-vs-adobe-asset-link/">comparison page</a>.</p>
+<p>For the longer version, read <a class="" href="https://sambafied.me/blog/asset-link-or-file-explorer/">Use Adobe Asset Link with a Sambafied Work folder</a> and the <a class="" href="https://sambafied.me/comparisons/sambafied-vs-adobe-asset-link/">comparison page</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-about-indesign-links-on-a-second-pc">What about InDesign links on a second PC?<a href="https://sambafied.me/blog/adobe-asset-link-vs-aem-desktop-app/#what-about-indesign-links-on-a-second-pc" class="hash-link" aria-label="Direct link to What about InDesign links on a second PC?" title="Direct link to What about InDesign links on a second PC?" translate="no">​</a></h2>
 <p>Placed images are a common source of trouble. <a href="https://helpx.adobe.com/business/enterprise/manage-services/adobe-asset-link/manage-assets-using-adobe-asset-link.html" target="_blank" rel="noopener noreferrer" class="">Adobe documents linked placement in InDesign</a> for supported versions, plugin types and formats. Test that the second designer can resolve the link with their own AEM access.</p>
-<p>When a layout links to local files, the path has to match. Adobe's desktop app guidance says everyone should use the same drive letter so placed assets resolve. Whichever route you choose, reopen the layout on a second PC before handover. <a class="" href="https://sambafied.me/blog/indesign-missing-links/">Why did the InDesign layout lose its links on the next PC?</a> walks through a test.</p>
+<p>When a layout links to local files, the path has to match. Adobe's desktop app guidance says everyone should use the same drive letter so placed assets resolve. Whichever route you choose, reopen the layout on a second PC before handover. <a class="" href="https://sambafied.me/blog/indesign-missing-links/">Fix InDesign Missing Links with AEM Assets</a> walks through a test.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-should-you-choose">How should you choose?<a href="https://sambafied.me/blog/adobe-asset-link-vs-aem-desktop-app/#how-should-you-choose" class="hash-link" aria-label="Direct link to How should you choose?" title="Direct link to How should you choose?" translate="no">​</a></h2>
 <ul>
 <li class="">If your team lives in Photoshop, Illustrator and InDesign and already has the entitlement, start with Asset Link.</li>
@@ -101,10 +101,10 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-reading">Related reading<a href="https://sambafied.me/blog/adobe-asset-link-vs-aem-desktop-app/#related-reading" class="hash-link" aria-label="Direct link to Related reading" title="Direct link to Related reading" translate="no">​</a></h2>
 <ul>
 <li class=""><a class="" href="https://sambafied.me/guides/aem-assets-on-windows/">AEM Assets on Windows guide</a></li>
-<li class=""><a class="" href="https://sambafied.me/blog/adobe-asset-link-not-supported-in-your-app/">Adobe Asset Link Not Available in Your App? Your Options</a></li>
+<li class=""><a class="" href="https://sambafied.me/blog/adobe-asset-link-not-supported-in-your-app/">Adobe Asset Link Unavailable? Desktop Options</a></li>
 </ul>
 <section aria-labelledby="faq"><h2 id="faq">FAQ</h2><h3>Is Adobe Asset Link the same as the AEM desktop app?</h3><p>No. Asset Link is a panel inside supported Creative Cloud apps, while the AEM desktop app is a separate application that opens downloaded assets in an application that supports the file type.</p><h3>Do I need Asset Link if I already have the AEM desktop app?</h3><p>Adobe says Asset Link is preferred for AEM assets inside Photoshop, Illustrator and InDesign. You can use both, with Asset Link for supported placement workflows and the desktop app for working with other files.</p><h3>Can I use Sambafied Files and Asset Link together?</h3><p>They can work side by side. Assign one editing workflow per asset during a pilot, check whether an existing checkout affects the next person, and confirm the AEM revision before you switch tools. Test coexistence in your environment.</p><h3>What does Asset Link need?</h3><p>Adobe's documentation says you need a valid Creative Cloud for enterprise subscription and a supported version of the Creative Cloud app. Confirm the details for your versions on Adobe's site.</p><h3>Does Sambafied Files work on a Mac?</h3><p>Not currently. Sambafied Files is a Windows application, and it's in beta.</p></section>
-<p><em>Adobe, Adobe Experience Manager, Creative Cloud, Photoshop, Illustrator, InDesign and Asset Link are trademarks of Adobe Inc. Sambafied is independent and isn't affiliated with or endorsed by Adobe.</em></p>]]></content>
+<p><em>Adobe, Adobe Experience Manager, Creative Cloud, Photoshop, Illustrator, InDesign and Asset Link are trademarks of Adobe Inc. Sambafied is independent and isn't affiliated with or endorsed by Adobe.</em></p><aside aria-label="Try Sambafied Files"><p>Sambafied Files is in Windows beta.</p><p><a href="https://sambafied.me/contact/">Request a Sambafied Files demo</a> or <a href="https://sambafied.me/beta/">become a Sambafied Files beta tester</a>.</p></aside>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
@@ -113,12 +113,12 @@
         <category label="Creative Cloud" term="Creative Cloud"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AEM Desktop App Alternative for Windows: What to Look For]]></title>
+        <title type="html"><![CDATA[AEM desktop app alternative for Windows]]></title>
         <id>https://sambafied.me/blog/aem-desktop-app-alternative/</id>
         <link href="https://sambafied.me/blog/aem-desktop-app-alternative/"/>
         <updated>2026-12-12T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Looking for an AEM desktop app alternative on Windows? Compare Adobe's app, Asset Link, WebDAV and DAM drive tools, and what to test before you switch.]]></summary>
-        <content type="html"><![CDATA[<p>If you want an alternative to the AEM desktop app on Windows, start by deciding what you want to change. Adobe Asset Link is Adobe's route for placing existing assets inside supported Creative Cloud apps, while desktop connectors can make assets available in File Explorer. Sambafied Files, which is in Windows beta, connects AEM Assets to a Windows work folder and downloads cloud-only originals when an app or Explorer needs their contents.</p>
+        <content type="html"><![CDATA[<p>If you want an alternative to the AEM desktop app on Windows, start by deciding what you want to change. Adobe Asset Link is Adobe's route for placing existing assets inside supported Creative Cloud apps, while desktop connectors can make assets available in File Explorer. Sambafied Files, which is in Windows beta, connects AEM Assets to a Windows Work folder and downloads cloud-only originals when an app or Explorer needs their contents.</p>
 <!-- -->
 <p><em>Vendor documentation checked 12 December 2026.</em></p>
 <p>This guide is for AEM administrators, partners and creative leads who are weighing up their options. It describes what each approach is designed to do, based on the vendors' own documentation, and suggests what to test before you decide. We make Sambafied Files, so we've tried to be specific about where the other options fit well.</p>
@@ -139,8 +139,8 @@
 <p><strong>Keep the AEM desktop app.</strong> Adobe documents opening downloaded assets in desktop applications and uploading folder hierarchies. Your desktop application still needs to support the file type. For Adobe's own view on the Creative Cloud apps, see the next option.</p>
 <p><strong>Use Adobe Asset Link for Creative Cloud work.</strong> Adobe's documentation says Asset Link is preferred over the desktop app when you work with AEM assets inside Photoshop, Illustrator and InDesign. It's a panel you install in those applications, and it requires a Creative Cloud for enterprise subscription. See <a class="" href="https://sambafied.me/blog/adobe-asset-link-vs-aem-desktop-app/">Adobe Asset Link vs the AEM desktop app</a> for a task-by-task comparison.</p>
 <p><strong>Map AEM through WebDAV.</strong> Adobe documents WebDAV access to the AEM repository in its 6.5 documentation, and Windows can map it as a network drive. It's a different mechanism, with its own setup and security considerations. We cover it in <a class="" href="https://sambafied.me/blog/map-aem-assets-to-a-drive-letter/">how to map AEM Assets to a drive letter in Windows</a>.</p>
-<p><strong>Use a third-party DAM drive.</strong> <a href="https://ci-hub.com/products/drive" target="_blank" rel="noopener noreferrer" class="">CI HUB Drive</a> describes itself as a DAM desktop connector that mounts DAM, PIM and cloud storage systems in macOS Finder and Windows File Explorer. If you run several systems, or need macOS, it's worth a look.</p>
-<p><strong>Try Sambafied Files.</strong> Sambafied Files connects to AEM Assets through an AEM connector, and more connectors are planned. It gives each connection a Windows work folder. Cloud-only files appear in Explorer with their names, and the original downloads when an application opens it. You can map the folder to a drive letter where mapping is available. It's in Windows beta, so check the <a class="" href="https://sambafied.me/docs/files-client/status/">readiness notes</a> against your environment.</p>
+<p><strong>Use a third-party DAM drive.</strong> <a href="https://ci-hub.com/products/drive" target="_blank" rel="noopener noreferrer" class="">CI HUB Drive</a> describes itself as a DAM desktop connector that mounts DAM and cloud storage systems in macOS Finder and Windows File Explorer. If you run several systems, or need macOS, it's worth a look.</p>
+<p><strong>Try Sambafied Files.</strong> Sambafied Files connects to AEM Assets through an AEM connector, and more connectors are planned. It gives each connection a Windows Work folder. Cloud-only files appear in Explorer with their names, and the original downloads when an application opens it. You can map the folder to a drive letter where mapping is available. It's in Windows beta, so check the <a class="" href="https://sambafied.me/docs/files-client/status/">readiness notes</a> against your environment.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-is-sambafied-files-different-from-the-aem-desktop-app">How is Sambafied Files different from the AEM desktop app?<a href="https://sambafied.me/blog/aem-desktop-app-alternative/#how-is-sambafied-files-different-from-the-aem-desktop-app" class="hash-link" aria-label="Direct link to How is Sambafied Files different from the AEM desktop app?" title="Direct link to How is Sambafied Files different from the AEM desktop app?" translate="no">​</a></h2>
 <p>The main difference is where you begin. With Sambafied Files you can browse the connected folder in File Explorer or a compatible Windows app's file dialog. After the connection refreshes, cloud-only entries appear by name. Reading one can trigger a download, including when Explorer or an app generates a preview. Edits stay local until you review them and choose Upload Changes.</p>
 <p>Adobe's app starts in its own browser and asks you to Open, Edit or Download an asset. That gives you explicit control of every transfer, and it is a sensible model for teams who want it.</p>
@@ -161,10 +161,10 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-reading">Related reading<a href="https://sambafied.me/blog/aem-desktop-app-alternative/#related-reading" class="hash-link" aria-label="Direct link to Related reading" title="Direct link to Related reading" translate="no">​</a></h2>
 <ul>
 <li class=""><a class="" href="https://sambafied.me/guides/aem-assets-on-windows/">AEM Assets on Windows guide</a></li>
-<li class=""><a class="" href="https://sambafied.me/blog/aem-desktop-app-not-working-windows/">AEM Desktop App Not Working on Windows? Checks to Try</a></li>
+<li class=""><a class="" href="https://sambafied.me/blog/aem-desktop-app-not-working-windows/">AEM desktop app not working on Windows?</a></li>
 </ul>
-<section aria-labelledby="faq"><h2 id="faq">FAQ</h2><h3>Is the AEM desktop app being discontinued?</h3><p>We haven't found an Adobe announcement that says so. Adobe maintains a <a href="https://experienceleague.adobe.com/en/docs/experience-manager-desktop-app/using/release-notes" target="_blank" rel="noopener noreferrer">release notes and downloads page</a>. Check it for the latest version and support information.</p><h3>Can I map AEM Assets as a drive letter without the desktop app?</h3><p>Adobe documents a WebDAV route in its AEM 6.5 documentation, and Windows can map a WebDAV location through Map network drive. Whether it suits your environment depends on your AEM version and security setup, so confirm it with your AEM administrator.</p><h3>Does Sambafied Files replace Adobe Asset Link?</h3><p>No. Asset Link is for finding and placing existing AEM assets from inside supported Adobe apps, where available. Sambafied Files can give compatible Windows apps a consistent Work folder path when each colleague has the same mapping, folder layout and access. You can test both tools in the same workflow. See <a href="https://sambafied.me/blog/asset-link-or-file-explorer/">Asset Link or Sambafied Files: which one when?</a>.</p><h3>Does Sambafied Files work with anything other than AEM?</h3><p>AEM Assets is the first connector. Support for other file libraries is planned, but it isn't available yet.</p><h3>Is Sambafied Files production-ready?</h3><p>It's currently in Windows beta. Test with disposable files and backups, and read the <a href="https://sambafied.me/docs/files-client/status/">readiness notes</a> before rolling it out.</p></section>
-<p><em>Adobe, Adobe Experience Manager, Creative Cloud, Photoshop, Illustrator, InDesign and Asset Link are trademarks of Adobe Inc. Sambafied is independent and isn't affiliated with or endorsed by Adobe.</em></p>]]></content>
+<section aria-labelledby="faq"><h2 id="faq">FAQ</h2><h3>Is the AEM desktop app being discontinued?</h3><p>We haven't found an Adobe announcement that says so. Adobe maintains a <a href="https://experienceleague.adobe.com/en/docs/experience-manager-desktop-app/using/release-notes" target="_blank" rel="noopener noreferrer">release notes and downloads page</a>. Check it for the latest version and support information.</p><h3>Can I map AEM Assets as a drive letter without the desktop app?</h3><p>Adobe documents a WebDAV route in its AEM 6.5 documentation, and Windows can map a WebDAV location through Map network drive. Whether it suits your environment depends on your AEM version and security setup, so confirm it with your AEM administrator.</p><h3>Does Sambafied Files replace Adobe Asset Link?</h3><p>No. Asset Link is for finding and placing existing AEM assets from inside supported Adobe apps, where available. Sambafied Files can give compatible Windows apps a consistent Work folder path when each colleague has the same mapping, folder layout and access. You can test both tools in the same workflow. See <a href="https://sambafied.me/blog/asset-link-or-file-explorer/">Use Adobe Asset Link with a Sambafied Work folder</a>.</p><h3>Does Sambafied Files work with anything other than AEM?</h3><p>AEM Assets is the first connector. Support for other file libraries is planned, but it isn't available yet.</p><h3>Is Sambafied Files production-ready?</h3><p>It's currently in Windows beta. Test with disposable files and backups, and read the <a href="https://sambafied.me/docs/files-client/status/">readiness notes</a> before rolling it out.</p></section>
+<p><em>Adobe, Adobe Experience Manager, Creative Cloud, Photoshop, Illustrator, InDesign and Asset Link are trademarks of Adobe Inc. Sambafied is independent and isn't affiliated with or endorsed by Adobe.</em></p><aside aria-label="Try Sambafied Files"><p>Sambafied Files is in Windows beta.</p><p><a href="https://sambafied.me/contact/">Request a Sambafied Files demo</a> or <a href="https://sambafied.me/beta/">become a Sambafied Files beta tester</a>.</p></aside>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
@@ -173,7 +173,7 @@
         <category label="Windows workflows" term="Windows workflows"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AEM Desktop App Not Working on Windows? Checks to Try]]></title>
+        <title type="html"><![CDATA[AEM desktop app not working on Windows?]]></title>
         <id>https://sambafied.me/blog/aem-desktop-app-not-working-windows/</id>
         <link href="https://sambafied.me/blog/aem-desktop-app-not-working-windows/"/>
         <updated>2026-12-12T00:00:00.000Z</updated>
@@ -227,10 +227,10 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-reading">Related reading<a href="https://sambafied.me/blog/aem-desktop-app-not-working-windows/#related-reading" class="hash-link" aria-label="Direct link to Related reading" title="Direct link to Related reading" translate="no">​</a></h2>
 <ul>
 <li class=""><a class="" href="https://sambafied.me/guides/aem-assets-on-windows/">AEM Assets on Windows guide</a></li>
-<li class=""><a class="" href="https://sambafied.me/blog/map-aem-assets-to-a-drive-letter/">Map AEM Assets to a Drive Letter in Windows: Your Options</a></li>
+<li class=""><a class="" href="https://sambafied.me/blog/map-aem-assets-to-a-drive-letter/">Map AEM Assets to a Drive Letter in Windows</a></li>
 </ul>
 <section aria-labelledby="faq"><h2 id="faq">FAQ</h2><h3>How do I find the AEM desktop app log files?</h3><p>On Windows, open <code>%LocalAppData%\Adobe\AssetsCompanion\Logs</code>. On macOS, use <code>~/Library/Logs/Adobe Experience Manager Desktop</code>. Send the whole folder if you contact Adobe support.</p><h3>Why is the AEM desktop app asking for the Visual C++ Redistributable?</h3><p>The Windows installer may need the Visual Studio C++ Redistributable 2015. If its installation fails, install both the x64 and x86 packages manually and run the AEM installer again.</p><h3>Why do my colleagues not see assets I placed?</h3><p>A drive-letter mismatch is one possible cause. Adobe advises every user in an organisation to use the same letter for the DAM so placed paths resolve.</p><h3>Is the AEM desktop app supported on Windows 11?</h3><p>Adobe's published requirements list Windows 10 and leave Windows 11 unspecified. Confirm support with Adobe before rollout.</p><h3>Should I install an older version of the AEM desktop app?</h3><p>Adobe recommends the latest version and says to check compatibility before upgrading. Ask Adobe Support which version to use if the current installer fails.</p></section>
-<p><em>Adobe, Adobe Experience Manager, Creative Cloud and InDesign are trademarks of Adobe Inc. Sambafied is independent and isn't affiliated with or endorsed by Adobe.</em></p>]]></content>
+<p><em>Adobe, Adobe Experience Manager, Creative Cloud and InDesign are trademarks of Adobe Inc. Sambafied is independent and isn't affiliated with or endorsed by Adobe.</em></p><aside aria-label="Try Sambafied Files"><p>Sambafied Files is in Windows beta.</p><p><a href="https://sambafied.me/contact/">Request a Sambafied Files demo</a> or <a href="https://sambafied.me/beta/">become a Sambafied Files beta tester</a>.</p></aside>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
@@ -239,7 +239,7 @@
         <category label="Windows workflows" term="Windows workflows"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[DAM Desktop Connector: How to Open a DAM in Explorer]]></title>
+        <title type="html"><![CDATA[DAM Desktop Connector: Using Windows Explorer]]></title>
         <id>https://sambafied.me/blog/dam-desktop-connector-explained/</id>
         <link href="https://sambafied.me/blog/dam-desktop-connector-explained/"/>
         <updated>2026-12-12T00:00:00.000Z</updated>
@@ -262,11 +262,11 @@
 <p>The DAM is mounted through a protocol such as WebDAV or SMB, so it looks like a remote drive. Adobe's earlier AEM desktop app (version 1.x) used a network share this way, and Adobe documents <a href="https://experienceleague.adobe.com/en/docs/experience-manager-65-lts/content/sites/administering/contentmanagement/webdav-access" target="_blank" rel="noopener noreferrer" class="">WebDAV access for AEM 6.5</a>. Adobe's archived version 1 guidance noted that it wasn't intended as a replacement for a network share for bulk operations.</p>
 <p><strong>Good for:</strong> a familiar drive letter. <strong>Watch for:</strong> performance depends on the protocol and the network, and check which file operations the server and client support.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="4-an-on-demand-folder-in-file-explorer">4. An on-demand folder in File Explorer<a href="https://sambafied.me/blog/dam-desktop-connector-explained/#4-an-on-demand-folder-in-file-explorer" class="hash-link" aria-label="Direct link to 4. An on-demand folder in File Explorer" title="Direct link to 4. An on-demand folder in File Explorer" translate="no">​</a></h3>
-<p>The connector mounts or syncs the DAM as a folder. Names and folders can appear first, with file content fetched when an application or preview needs it. CI HUB describes its <a href="https://ci-hub.com/products/drive" target="_blank" rel="noopener noreferrer" class="">CI HUB Drive</a> as virtually mounting DAM systems in macOS Finder and Windows File Explorer. Orange Logic describes a <a href="https://www.orangelogic.com/dam-platform/file-on-demand" target="_blank" rel="noopener noreferrer" class="">File On-Demand</a> feature that streams DAM files to Finder or Explorer. The Sambafied Files Windows beta provides an on-demand Work folder for AEM Assets. Each product handles downloads, caching and uploads differently.</p>
+<p>The connector mounts or syncs the DAM as a folder. Names and folders can appear first, with file content fetched when an application or preview needs it. CI HUB describes its <a href="https://ci-hub.com/products/drive" target="_blank" rel="noopener noreferrer" class="">CI HUB Drive</a> as mounting DAM and cloud storage systems in macOS Finder and Windows File Explorer. Orange Logic describes a <a href="https://www.orangelogic.com/dam-platform/file-on-demand" target="_blank" rel="noopener noreferrer" class="">File On-Demand</a> feature that streams DAM files to Finder or Explorer. The Sambafied Files Windows beta provides an on-demand Work folder for AEM Assets. Each product handles downloads, caching and uploads differently.</p>
 <p><strong>Good for:</strong> browsing before downloading, and using compatible applications' file dialogs. <strong>Watch for:</strong> previews and editors can trigger downloads, and you need to understand when a local edit reaches the DAM.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-does-an-on-demand-folder-work-in-windows">How does an on-demand folder work in Windows?<a href="https://sambafied.me/blog/dam-desktop-connector-explained/#how-does-an-on-demand-folder-work-in-windows" class="hash-link" aria-label="Direct link to How does an on-demand folder work in Windows?" title="Direct link to How does an on-demand folder work in Windows?" translate="no">​</a></h2>
 <p>Windows supports files that appear in a folder before their content is on the PC. Explorer can show availability icons in the registered Work folder. The Status column may be blank when you enter through a drive letter. When an application reads a cloud-only file, the connector fetches the original. Many people know this pattern from consumer cloud storage.</p>
-<p>In Sambafied Files, a cloud-only entry tells Windows where to find the file. When an application reads it, the original is downloaded to your PC. Opening a large layered image for the first time can take longer than reopening a local copy. Our <a class="" href="https://sambafied.me/features/on-demand-files/">on-demand files page</a> and the article <a class="" href="https://sambafied.me/blog/downloads-on-demand/">What actually downloads when you open one campaign file?</a> explain how to measure it.</p>
+<p>In Sambafied Files, a cloud-only entry tells Windows where to find the file. When an application reads it, the original is downloaded to your PC. Opening a large layered image for the first time can take longer than reopening a local copy. Our <a class="" href="https://sambafied.me/features/on-demand-files/">on-demand files page</a> and the article <a class="" href="https://sambafied.me/blog/downloads-on-demand/">AEM Assets On-Demand Files: What Gets Downloaded</a> explain how to measure it.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="does-a-dam-drive-replace-the-dam">Does a DAM drive replace the DAM?<a href="https://sambafied.me/blog/dam-desktop-connector-explained/#does-a-dam-drive-replace-the-dam" class="hash-link" aria-label="Direct link to Does a DAM drive replace the DAM?" title="Direct link to Does a DAM drive replace the DAM?" translate="no">​</a></h2>
 <p>No. The DAM stays the place for metadata, approvals and publishing. The connector is about getting files in and out of desktop applications. If you plan to use a drive letter, our <a class="" href="https://sambafied.me/blog/map-aem-assets-to-a-drive-letter/">drive letter guide</a> covers the differences between a share and a local working folder.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-should-you-choose-a-dam-desktop-connector">How should you choose a DAM desktop connector?<a href="https://sambafied.me/blog/dam-desktop-connector-explained/#how-should-you-choose-a-dam-desktop-connector" class="hash-link" aria-label="Direct link to How should you choose a DAM desktop connector?" title="Direct link to How should you choose a DAM desktop connector?" translate="no">​</a></h2>
@@ -284,10 +284,10 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-reading">Related reading<a href="https://sambafied.me/blog/dam-desktop-connector-explained/#related-reading" class="hash-link" aria-label="Direct link to Related reading" title="Direct link to Related reading" translate="no">​</a></h2>
 <ul>
 <li class=""><a class="" href="https://sambafied.me/guides/aem-assets-on-windows/">AEM Assets on Windows guide</a></li>
-<li class=""><a class="" href="https://sambafied.me/blog/aem-desktop-app-alternative/">AEM Desktop App Alternative for Windows: What to Look For</a></li>
+<li class=""><a class="" href="https://sambafied.me/blog/aem-desktop-app-alternative/">AEM desktop app alternative for Windows</a></li>
 </ul>
 <section aria-labelledby="faq"><h2 id="faq">FAQ</h2><h3>What is a DAM desktop connector?</h3><p>It's software that exposes DAM assets to desktop applications through folders, file dialogs or application panels, so people can open, edit and return assets without managing downloads by hand.</p><h3>Can I access my DAM from Windows File Explorer?</h3><p>Yes, some tools support it. Examples include CI HUB Drive, Orange Logic's File On-Demand feature and Sambafied Files for AEM Assets, each with its own scope. Check which DAM and operating systems each one supports.</p><h3>Is a DAM drive letter the same as a network drive?</h3><p>Not necessarily. A mapped share connects to a remote location. A mapped on-demand folder points to a managed location on your own PC, and changes reach the DAM when they're uploaded.</p><h3>Does DAM desktop sync download every file?</h3><p>Not for on-demand designs. The names appear first, and an original downloads when an application reads it. Some tools can keep selected files available offline. Check the connector and build before relying on that.</p><h3>Which DAMs does Sambafied Files support?</h3><p>AEM Assets is the first connector. More connectors are planned, but none are available yet.</p></section>
-<p><em>Adobe, Adobe Experience Manager, Creative Cloud, Photoshop, Illustrator and InDesign are trademarks of Adobe Inc. Other product names are the property of their owners. Sambafied is independent and isn't affiliated with or endorsed by Adobe or the other vendors named.</em></p>]]></content>
+<p><em>Adobe, Adobe Experience Manager, Creative Cloud, Photoshop, Illustrator and InDesign are trademarks of Adobe Inc. Other product names are the property of their owners. Sambafied is independent and isn't affiliated with or endorsed by Adobe or the other vendors named.</em></p><aside aria-label="Try Sambafied Files"><p>Sambafied Files is in Windows beta.</p><p><a href="https://sambafied.me/contact/">Request a Sambafied Files demo</a> or <a href="https://sambafied.me/beta/">become a Sambafied Files beta tester</a>.</p></aside>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
@@ -296,7 +296,7 @@
         <category label="Windows workflows" term="Windows workflows"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Map AEM Assets to a Drive Letter in Windows: Your Options]]></title>
+        <title type="html"><![CDATA[Map AEM Assets to a Drive Letter in Windows]]></title>
         <id>https://sambafied.me/blog/map-aem-assets-to-a-drive-letter/</id>
         <link href="https://sambafied.me/blog/map-aem-assets-to-a-drive-letter/"/>
         <updated>2026-12-12T00:00:00.000Z</updated>
@@ -314,7 +314,7 @@
 <ul>
 <li class="">Confirm with your AEM administrator that WebDAV is enabled for your environment. We couldn't verify whether WebDAV access is available on AEM as a Cloud Service, so check Adobe's current documentation for your deployment.</li>
 <li class="">Use a test folder first, and don't use admin credentials for everyday work.</li>
-<li class="">Remember that Adobe's <a href="https://experienceleague.adobe.com/en/docs/experience-manager-desktop-app/using/archive/troubleshoot-app-v1" target="_blank" rel="noopener noreferrer" class="">archived documentation for desktop app version 1</a>, which mounted AEM as a network share, says that approach wasn't intended as a replacement for a network share. Adobe recommended the AEM Assets web interface for moving or copying many files.</li>
+<li class="">Remember that Adobe's <a href="https://experienceleague.adobe.com/en/docs/experience-manager-desktop-app/using/archive/troubleshoot-app-v1" target="_blank" rel="noopener noreferrer" class="">archived documentation for desktop app version 1</a>, which mounted AEM as a network share, says that approach wasn't intended as a replacement for a network share for moving or copying multiple files, and encourages using the DAM web interface.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-drive-letter-does-the-aem-desktop-app-use">What drive letter does the AEM desktop app use?<a href="https://sambafied.me/blog/map-aem-assets-to-a-drive-letter/#what-drive-letter-does-the-aem-desktop-app-use" class="hash-link" aria-label="Direct link to What drive letter does the AEM desktop app use?" title="Direct link to What drive letter does the AEM desktop app use?" translate="no">​</a></h2>
 <p>The current AEM desktop app has a Network Drive Letter preference. <a href="https://experienceleague.adobe.com/en/docs/experience-manager-desktop-app/using/install-upgrade" target="_blank" rel="noopener noreferrer" class="">Adobe's installation guide</a> says the app can map to any drive letter on Windows, defaults to the last available letter (typically <code>Z</code>), and advises you not to change it unless you are sure. If colleagues use different letters, placed assets can't be found by each other, because the path changes.</p>
@@ -323,7 +323,7 @@
 <p>Sambafied Files gives each connection a Work folder on your PC, tied to a folder scope in AEM Assets. Where mapping is available, you can assign that folder a drive letter. After a successful refresh, the folder can list cloud-only entries before their originals are downloaded. When an application opens one, Sambafied Files downloads the original. Edits stay local until you review them and choose Upload Changes.</p>
 <p>Two details are worth knowing:</p>
 <ul>
-<li class=""><strong>It isn't a network share.</strong> Each colleague has their own local state, and saving a draft leaves it on your PC until you upload it. Read <a class="" href="https://sambafied.me/blog/shared-drives-after-dam/">Is a mapped Work folder the same as a network share?</a> for the test.</li>
+<li class=""><strong>It isn't a network share.</strong> Each colleague has their own local state, and saving a draft leaves it on your PC until you upload it. Read <a class="" href="https://sambafied.me/blog/shared-drives-after-dam/">Shared Drive vs DAM: Why Creative Teams Keep Both</a> for the test.</li>
 <li class=""><strong>Status icons depend on the route.</strong> The Sambafied docs say Explorer may leave the Status column blank when you open files through the mapped drive. Open the named Work folder in Explorer's navigation pane to check availability or sync status. See the <a class="" href="https://sambafied.me/docs/files-client/desktop/explorer/">Explorer guide</a>.</li>
 </ul>
 <p>Sambafied Files is in Windows beta, and drive mapping depends on your build and setup. See the <a class="" href="https://sambafied.me/features/mapped-drives/">mapped drives feature page</a> and the <a class="" href="https://sambafied.me/docs/files-client/status/">readiness notes</a>.</p>
@@ -342,10 +342,10 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-reading">Related reading<a href="https://sambafied.me/blog/map-aem-assets-to-a-drive-letter/#related-reading" class="hash-link" aria-label="Direct link to Related reading" title="Direct link to Related reading" translate="no">​</a></h2>
 <ul>
 <li class=""><a class="" href="https://sambafied.me/guides/aem-assets-on-windows/">AEM Assets on Windows guide</a></li>
-<li class=""><a class="" href="https://sambafied.me/blog/dam-desktop-connector-explained/">DAM Desktop Connector: How to Open a DAM in Explorer</a></li>
+<li class=""><a class="" href="https://sambafied.me/blog/dam-desktop-connector-explained/">DAM Desktop Connector: Using Windows Explorer</a></li>
 </ul>
 <section aria-labelledby="faq"><h2 id="faq">FAQ</h2><h3>Can I map AEM Assets as a network drive in Windows?</h3><p>Adobe documents WebDAV access in its AEM 6.5 documentation, and Windows can map a WebDAV location through Map network drive. Check with your administrator that it's available and approved for your environment.</p><h3>Does the AEM desktop app create a drive letter?</h3><p>It has a Network Drive Letter preference, but the share only shows files that are available locally. Adobe's release notes say it doesn't map the whole repository as a virtual folder structure.</p><h3>What happens if colleagues use different drive letters?</h3><p>For Adobe's desktop app, placed assets aren't found by colleagues who use a different letter, because the path changes. Agree one letter across the organisation before you roll anything out.</p><h3>Is a Sambafied Files drive letter the same as a shared network drive?</h3><p>No. Each person has a working location on their own PC, and changes reach AEM only when someone reviews and uploads them. Test any requirement for file locks or immediate shared writes separately.</p><h3>Do I need a drive letter at all?</h3><p>Not always. Many applications can open the named Work folder directly. A letter helps when a workflow or a file picker expects one.</p></section>
-<p><em>Adobe, Adobe Experience Manager, Creative Cloud, Photoshop, Illustrator and InDesign are trademarks of Adobe Inc. Sambafied is independent and isn't affiliated with or endorsed by Adobe.</em></p>]]></content>
+<p><em>Adobe, Adobe Experience Manager, Creative Cloud, Photoshop, Illustrator and InDesign are trademarks of Adobe Inc. Sambafied is independent and isn't affiliated with or endorsed by Adobe.</em></p><aside aria-label="Try Sambafied Files"><p>Sambafied Files is in Windows beta.</p><p><a href="https://sambafied.me/contact/">Request a Sambafied Files demo</a> or <a href="https://sambafied.me/beta/">become a Sambafied Files beta tester</a>.</p></aside>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
@@ -354,7 +354,7 @@
         <category label="Windows workflows" term="Windows workflows"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[From AEM Assets to your desktop]]></title>
+        <title type="html"><![CDATA[AEM Assets Desktop Workflow for Campaigns]]></title>
         <id>https://sambafied.me/blog/aem-assets-desktop-workflow/</id>
         <link href="https://sambafied.me/blog/aem-assets-desktop-workflow/"/>
         <updated>2026-12-11T00:00:00.000Z</updated>
@@ -368,21 +368,21 @@
 <p>Then the packaging changed. The brand team approved a replacement photograph in AEM. Someone still had to find the copy in the studio folder, check which layouts used it and tell marketing that the image attached to yesterday’s email was out of date.</p>
 <p>That extra work begins with a perfectly reasonable request. Your desktop applications need local files, and your team needs a way to get to them while they’re working.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-changes-when-the-campaign-is-in-file-explorer">What changes when the campaign is in File Explorer?<a href="https://sambafied.me/blog/aem-assets-desktop-workflow/#what-changes-when-the-campaign-is-in-file-explorer" class="hash-link" aria-label="Direct link to What changes when the campaign is in File Explorer?" title="Direct link to What changes when the campaign is in File Explorer?" translate="no">​</a></h2>
-<p>With Sambafied Files, the team can browse a connected AEM folder in Windows File Explorer. You can map it to a drive letter, so a designer choosing <strong>File → Place</strong> in InDesign can go straight to a familiar location like <code>V:\Campaigns\Product Launch</code>.</p>
+<p>Sambafied Files is in Windows beta. The team can browse a connected AEM folder in Windows File Explorer. Where drive mapping is available in the Windows beta, a designer choosing <strong>File → Place</strong> in InDesign can go straight to a familiar location like <code>V:\Campaigns\Product Launch</code>.</p>
 <p>Here’s where that makes a difference. The designer can see the filenames from the shoot before downloading any of the originals. Once the brand team identifies the approved shot, the designer can place that high-resolution image in the layout. Sambafied Files downloads the original on demand. The other five shots can stay in AEM.</p>
 <p><img decoding="async" loading="lazy" alt="The Brand Studio folder in Windows File Explorer. Cloud icons identify files available on demand." src="https://sambafied.me/assets/images/brand-studio-19b29adf5e193f388e749c854d539e86.png" width="1902" height="1191" class="img_ev3q"></p>
-<p>The same folder is available when the designer opens a photograph in Photoshop or a logo in Illustrator. For a document with linked artwork, <strong>Include Related</strong> can bring down supported linked files together. That’s particularly useful when the next person to open the brochure needs both the layout and the pictures placed inside it.</p>
+<p>The same folder is available when the designer opens a photograph in Photoshop or a logo in Illustrator. Where <strong>Include Related</strong> is available, it can download supported linked files together with the document. That’s particularly useful when the next person to open the brochure needs both the layout and the pictures placed inside it.</p>
 <p>A change to the packaging still calls for a designer’s judgement. They need to check the replacement shot, update the link in InDesign and make sure the new label is visible in the crop. What they can skip is the hunt through Downloads, email and the studio drive to work out which copy the brand team meant.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="one-campaign-three-different-deadlines">One campaign, three different deadlines<a href="https://sambafied.me/blog/aem-assets-desktop-workflow/#one-campaign-three-different-deadlines" class="hash-link" aria-label="Direct link to One campaign, three different deadlines" title="Direct link to One campaign, three different deadlines" translate="no">​</a></h2>
 <p>Back on launch morning, the designer can answer the question about the cover with a filename and the location of the approved image in the campaign folder. The marketing manager can open it alongside the brief and brand guidelines while preparing the announcement. The sales team can find the same image and the finished brochure for the customer meeting, even if the designer has already moved on to the next job.</p>
-<p>Each person uses the desktop application that suits their part of the launch. AEM remains the place where the brand team manages metadata, approvals and publishing. And when the campaign winds down, automatic cleanup can free disk space by removing eligible local copies after the configured age limit, while the originals stay in AEM.</p>
-<p>If you’re considering <a class="" href="https://sambafied.me/comparisons/sambafied-vs-aem-desktop-app/">an alternative to the AEM Desktop App</a>, ask your Adobe implementation partner to start the demonstration with a blank picture frame in InDesign. Give them the name of an approved photo that’s never been opened on that PC. Can the designer find it from <strong>File → Place</strong> and get it onto the page without first going somewhere else to download it?</p>
+<p>Each person uses the desktop application that suits their part of the launch. AEM remains the place where the brand team manages metadata, approvals and publishing. And when the campaign winds down, if the installed build offers automatic cleanup, it can free disk space by removing eligible local copies after the configured age limit, while the originals stay in AEM.</p>
+<p>If you’re considering <a class="" href="https://sambafied.me/comparisons/sambafied-vs-aem-desktop-app/">an alternative to the AEM desktop app</a>, <a class="" href="https://sambafied.me/contact/">ask us to start the demonstration</a> with a blank picture frame in InDesign. Give them the name of an approved photo that’s never been opened on that PC. Can the designer find it from <strong>File → Place</strong> and get it onto the page without first going somewhere else to download it?</p>
 <p>That’s the moment you’ll see what bringing your DAM into File Explorer means for your team.</p>
 <p><a href="https://sambafied.me/downloads/Sambafied-Files-AEM-Desktop.pdf" target="_blank" rel="noopener noreferrer" class="">Download the Sambafied Files overview for Adobe Experience Manager Assets (PDF)</a></p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-reading">Related reading<a href="https://sambafied.me/blog/aem-assets-desktop-workflow/#related-reading" class="hash-link" aria-label="Direct link to Related reading" title="Direct link to Related reading" translate="no">​</a></h2>
 <ul>
-<li class=""><a class="" href="https://sambafied.me/blog/aem-desktop-app-alternative/">AEM Desktop App Alternative for Windows: What to Look For</a></li>
-</ul>]]></content>
+<li class=""><a class="" href="https://sambafied.me/blog/aem-desktop-app-alternative/">AEM desktop app alternative for Windows</a></li>
+</ul><aside aria-label="Try Sambafied Files"><p>Sambafied Files is in Windows beta.</p><p><a href="https://sambafied.me/contact/">Request a Sambafied Files demo</a> or <a href="https://sambafied.me/beta/">become a Sambafied Files beta tester</a>.</p></aside>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
@@ -390,24 +390,38 @@
         <category label="AEM Assets" term="AEM Assets"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Asset Link or Sambafied Files: which one when?]]></title>
+        <title type="html"><![CDATA[Use Adobe Asset Link with a Sambafied Work folder]]></title>
         <id>https://sambafied.me/blog/asset-link-or-file-explorer/</id>
         <link href="https://sambafied.me/blog/asset-link-or-file-explorer/"/>
         <updated>2026-12-11T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Use Adobe Asset Link to find and place existing AEM assets in Creative Cloud apps. Create new files in a normal Windows folder backed by Sambafied Files.]]></summary>
-        <content type="html"><![CDATA[<p>This is for Windows design and production teams that use Adobe Experience Manager (AEM) Assets and hand off layouts between colleagues.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="when-adobe-asset-link-fits">When Adobe Asset Link fits<a href="https://sambafied.me/blog/asset-link-or-file-explorer/#when-adobe-asset-link-fits" class="hash-link" aria-label="Direct link to When Adobe Asset Link fits" title="Direct link to When Adobe Asset Link fits" translate="no">​</a></h2>
-<p>Download and install <a href="https://helpx.adobe.com/business/enterprise/manage-services/adobe-asset-link/adobe-asset-link-overview.html" target="_blank" rel="noopener noreferrer" class="">Adobe Asset Link</a> for a Creative Cloud app and version Adobe supports, such as Photoshop, Illustrator or InDesign. It’s good for finding and placing an existing AEM asset without leaving the app. Linking depends on the app, version and file format. If you use a non-Adobe app or an unsupported Adobe app or version, Asset Link is unavailable there.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="when-your-team-needs-the-same-path">When your team needs the same path<a href="https://sambafied.me/blog/asset-link-or-file-explorer/#when-your-team-needs-the-same-path" class="hash-link" aria-label="Direct link to When your team needs the same path" title="Direct link to When your team needs the same path" translate="no">​</a></h2>
-<p>Where drive mapping is available in the Sambafied Files Windows beta, map the local Work folder connected to AEM to a Windows drive letter. Set up the same letter and folder structure on each colleague’s PC. Then any Windows app that opens that path can find the same asset, for example <code>S:\Campaigns\hero.psd</code>. When a layout moves to another PC, its links and references can still resolve at that path. Check the handoff on a second PC with the same access and a supported app and file format.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="when-you-create-or-edit-a-file">When you create or edit a file<a href="https://sambafied.me/blog/asset-link-or-file-explorer/#when-you-create-or-edit-a-file" class="hash-link" aria-label="Direct link to When you create or edit a file" title="Direct link to When you create or edit a file" translate="no">​</a></h2>
-<p>Save a new layout or export locally in the Work folder. Choose <strong>Upload File</strong> to add it to AEM, or <strong>Upload Changes</strong> to send edits to an existing managed file. Check the transfer and confirm the file or revision in AEM.</p>
-<p><a class="" href="https://sambafied.me/features/mapped-drives/">Plan a mapped drive</a> · <a class="" href="https://sambafied.me/comparisons/sambafied-vs-adobe-asset-link/">Compare the two workflows</a></p>
+        <summary type="html"><![CDATA[Plan one Windows campaign with Adobe Asset Link and a Sambafied Work folder. Decide who places assets, uploads files and checks in edits.]]></summary>
+        <content type="html"><![CDATA[<p>A designer needs an approved product photo for an InDesign brochure, while a colleague is preparing a fresh export for the same campaign. Adobe Asset Link and the Sambafied Files Windows beta can serve different steps in that job. Decide who places the approved asset, who makes any edit and which action puts a file or revision into Adobe Experience Manager (AEM) Assets.</p>
+<!-- -->
+<p><em>Vendor documentation checked 12 December 2026.</em></p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="assign-a-tool-to-each-campaign-task">Assign a tool to each campaign task<a href="https://sambafied.me/blog/asset-link-or-file-explorer/#assign-a-tool-to-each-campaign-task" class="hash-link" aria-label="Direct link to Assign a tool to each campaign task" title="Direct link to Assign a tool to each campaign task" translate="no">​</a></h2>
+<p>Start with a real brief and one approved photo. Write down the folder in AEM and the revision everyone should use. Ask the designer and the production colleague to agree where the layout and final export will live. That gives them something concrete to verify when a file moves between people.</p>
+<table><thead><tr><th>Task</th><th>Route to try</th><th>What to confirm</th></tr></thead><tbody><tr><td>Place an existing approved asset</td><td>Adobe Asset Link in a supported InDesign workflow</td><td>Right AEM file and approved revision</td></tr><tr><td>Create a new layout or export</td><td>Sambafied Work folder, then <strong>Upload File</strong> if it belongs in AEM</td><td>Right destination and a visible file in AEM</td></tr><tr><td>Edit an existing managed file</td><td>One editing workflow agreed in advance</td><td>Checkout state, completed upload and revision visible to the reviewer</td></tr></tbody></table>
+<p>The decision is per file. The layout, its placed photo and the exported PDF each need their own owner and destination. A change to the layout does not imply a change to the photo. Give each person a simple way to check when their part is complete.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="place-the-approved-photo-through-adobe-asset-link">Place the approved photo through Adobe Asset Link<a href="https://sambafied.me/blog/asset-link-or-file-explorer/#place-the-approved-photo-through-adobe-asset-link" class="hash-link" aria-label="Direct link to Place the approved photo through Adobe Asset Link" title="Direct link to Place the approved photo through Adobe Asset Link" translate="no">​</a></h2>
+<p>In a supported Adobe environment, use the Adobe Asset Link panel to find the photo where the brand team manages it. Check that it is the right revision before placing it. Adobe documents placement and relinking for supported InDesign workflows in <a href="https://helpx.adobe.com/business/enterprise/manage-services/adobe-asset-link/manage-assets-using-adobe-asset-link.html" target="_blank" rel="noopener noreferrer" class="">Manage assets using Adobe Asset Link</a>. Confirm the team's Creative Cloud versions and permissions before making this the standard placement route.</p>
+<p>For the first run, ask a second designer to open the layout on another PC. Check the InDesign Links panel and verify that the image is present and matches the approved AEM revision. Record whether the second designer had to relink it and which route resolved the link. If they had to intervene, document the step before using the workflow on a deadline-driven campaign.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="save-the-new-deliverable-in-the-work-folder">Save the new deliverable in the Work folder<a href="https://sambafied.me/blog/asset-link-or-file-explorer/#save-the-new-deliverable-in-the-work-folder" class="hash-link" aria-label="Direct link to Save the new deliverable in the Work folder" title="Direct link to Save the new deliverable in the Work folder" translate="no">​</a></h2>
+<p>The production colleague can create a new layout or export in the local Work folder. For an application that needs a drive path, try a path such as <code>V:\Campaigns\Launch</code> only where mapping is available in the installed Windows beta. Give both PCs the same letter, relative folder layout and AEM access before a handoff. Check availability in the named Work folder if the Status column is blank through the mapped drive.</p>
+<p>Agree which deliverables belong in AEM. A proof may only need to stay on the working PC, while a final export might need to go into an agreed campaign folder. Saving the export to the Work folder leaves it local. To add it to AEM, choose <strong>Upload File</strong>, confirm the destination and check Transfers. Ask a reviewer to find that file in AEM before calling the delivery complete. The <a class="" href="https://sambafied.me/docs/files-client/desktop/explorer/">Sambafied Files Explorer guide</a> explains how to inspect local state.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="give-each-existing-asset-one-editing-route">Give each existing asset one editing route<a href="https://sambafied.me/blog/asset-link-or-file-explorer/#give-each-existing-asset-one-editing-route" class="hash-link" aria-label="Direct link to Give each existing asset one editing route" title="Direct link to Give each existing asset one editing route" translate="no">​</a></h2>
+<p>If a different crop is needed, decide whether to update the managed photo or create a separate deliverable. An edit to the managed original should have one named editor and one editing workflow for that asset during the pilot. Adobe Asset Link documents checkout and check-in. In Sambafied Files, checkout and check-in depend on the setup. Confirm what the next person sees when the asset is already checked out before relying on enforcement across tools.</p>
+<p>If the edit belongs to the Work folder workflow, save it locally, review it and use <strong>Upload Changes</strong> when it is ready. Check the completed transfer, then confirm the AEM revision. If the editor used Asset Link, have them finish the Adobe check-in workflow and confirm the revision in AEM before the production colleague uses a copy through the Work folder. Resolve any outstanding checkout or unexpected revision with the asset owner before switching tools.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="record-the-handoff-during-the-pilot">Record the handoff during the pilot<a href="https://sambafied.me/blog/asset-link-or-file-explorer/#record-the-handoff-during-the-pilot" class="hash-link" aria-label="Direct link to Record the handoff during the pilot" title="Direct link to Record the handoff during the pilot" translate="no">​</a></h2>
+<p>Use one handoff note for the campaign. Include the asset name and folder, starting revision, editing owner and tool, delivered file or revision, and outcome on the second PC. Ask the receiving designer to confirm what opened. If the wrong revision appeared, record the path they used and the revision they saw before correcting it.</p>
+<p>Keep the Adobe panel for tasks where it already works well. Use the Work folder for Windows file workflows the team wants to evaluate. Review the <a class="" href="https://sambafied.me/docs/files-client/status/">Windows beta readiness notes</a> and <a class="" href="https://sambafied.me/comparisons/sambafied-vs-adobe-asset-link/">Adobe Asset Link comparison</a> before expanding the trial.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-reading">Related reading<a href="https://sambafied.me/blog/asset-link-or-file-explorer/#related-reading" class="hash-link" aria-label="Direct link to Related reading" title="Direct link to Related reading" translate="no">​</a></h2>
 <ul>
-<li class=""><a class="" href="https://sambafied.me/blog/adobe-asset-link-vs-aem-desktop-app/">Adobe Asset Link vs AEM Desktop App: Which Do You Need?</a></li>
-<li class=""><a class="" href="https://sambafied.me/blog/adobe-asset-link-not-supported-in-your-app/">Adobe Asset Link Not Available in Your App? Your Options</a></li>
-</ul>]]></content>
+<li class=""><a class="" href="https://sambafied.me/blog/adobe-asset-link-vs-aem-desktop-app/">Adobe Asset Link vs AEM desktop app</a></li>
+<li class=""><a class="" href="https://sambafied.me/blog/indesign-missing-links/">Fix InDesign Missing Links with AEM Assets</a></li>
+<li class=""><a class="" href="https://sambafied.me/blog/dam-desktop-replacement-test/">DAM Desktop Replacement Test Checklist</a></li>
+</ul>
+<section aria-labelledby="faq"><h2 id="faq">FAQ</h2><h3>Can the same campaign use Adobe Asset Link and a Sambafied Work folder?</h3><p>Yes. Use Asset Link for supported placement tasks and test the Work folder for Windows file tasks. Agree on one editing workflow per asset during the pilot.</p><h3>Does saving an export in the Work folder add it to AEM?</h3><p>Saving leaves the export local. Choose Upload File to add it to AEM, then confirm the destination and completed transfer.</p><h3>Which action sends edits to an existing managed file to AEM?</h3><p>In Sambafied Files, review the local edit and choose Upload Changes. Confirm the resulting revision in AEM before handing it over.</p><h3>What should I check before switching tools?</h3><p>Check for any outstanding checkout and confirm the expected revision in AEM before the next person starts work.</p></section>
+<p><em>Adobe, Adobe Experience Manager, Creative Cloud, Photoshop, Illustrator, InDesign and Asset Link are trademarks of Adobe Inc. Sambafied is independent and is not affiliated with or endorsed by Adobe.</em></p><aside aria-label="Try Sambafied Files"><p>Sambafied Files is in Windows beta.</p><p><a href="https://sambafied.me/contact/">Request a Sambafied Files demo</a> or <a href="https://sambafied.me/beta/">become a Sambafied Files beta tester</a>.</p></aside>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
@@ -415,7 +429,7 @@
         <category label="Creative Cloud" term="Creative Cloud"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What does manual file handling cost a campaign team?]]></title>
+        <title type="html"><![CDATA[DAM File Handling Cost: How to Work It Out]]></title>
         <id>https://sambafied.me/blog/cost-of-manual-file-handling/</id>
         <link href="https://sambafied.me/blog/cost-of-manual-file-handling/"/>
         <updated>2026-12-11T00:00:00.000Z</updated>
@@ -435,7 +449,12 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="compare-the-estimate-with-real-costs">Compare the estimate with real costs<a href="https://sambafied.me/blog/cost-of-manual-file-handling/#compare-the-estimate-with-real-costs" class="hash-link" aria-label="Direct link to Compare the estimate with real costs" title="Direct link to Compare the estimate with real costs" translate="no">​</a></h2>
 <p>Ask for the <a class="" href="https://sambafied.me/pricing/">licence terms</a> and include partner services, rollout effort and ongoing support. Recovered capacity may let the studio absorb another campaign without reducing payroll. Describe the benefit in the terms the team can verify.</p>
 <p><a class="" href="https://sambafied.me/resources/business-case/">Run the calculation with your own figures</a>.</p>
-<p>See the <a class="" href="https://sambafied.me/docs/files-client/desktop/">Sambafied Files desktop guide</a>.</p>]]></content>
+<p>See the <a class="" href="https://sambafied.me/docs/files-client/desktop/">Sambafied Files desktop guide</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-reading">Related reading<a href="https://sambafied.me/blog/cost-of-manual-file-handling/#related-reading" class="hash-link" aria-label="Direct link to Related reading" title="Direct link to Related reading" translate="no">​</a></h2>
+<ul>
+<li class=""><a class="" href="https://sambafied.me/blog/measuring-dam-adoption/">Measure DAM Adoption After an AEM Rollout</a></li>
+<li class=""><a class="" href="https://sambafied.me/blog/aem-assets-desktop-workflow/">AEM Assets Desktop Workflow for Campaigns</a></li>
+</ul><aside aria-label="Try Sambafied Files"><p>Sambafied Files is in Windows beta.</p><p><a href="https://sambafied.me/contact/">Request a Sambafied Files demo</a> or <a href="https://sambafied.me/beta/">become a Sambafied Files beta tester</a>.</p></aside>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
@@ -443,7 +462,7 @@
         <category label="Marketing operations" term="Marketing operations"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What is taking up space on a creative laptop?]]></title>
+        <title type="html"><![CDATA[Free Up Disk Space from DAM Files on Windows]]></title>
         <id>https://sambafied.me/blog/creative-laptop-storage/</id>
         <link href="https://sambafied.me/blog/creative-laptop-storage/"/>
         <updated>2026-12-11T00:00:00.000Z</updated>
@@ -458,7 +477,12 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="set-a-rule-the-team-understands">Set a rule the team understands<a href="https://sambafied.me/blog/creative-laptop-storage/#set-a-rule-the-team-understands" class="hash-link" aria-label="Direct link to Set a rule the team understands" title="Direct link to Set a rule the team understands" translate="no">​</a></h2>
 <p>If the installed build offers <a class="" href="https://sambafied.me/features/automatic-cleanup/">automatic cleanup</a>, check which date the rule uses and which files it excludes. A photo made three years ago could have been opened this morning. Test with a disposable original before applying the policy across a studio.</p>
 <p><a class="" href="https://sambafied.me/docs/files-client/desktop/storage/">Review storage actions</a> before reclaiming space.</p>
-<p>See the <a class="" href="https://sambafied.me/docs/files-client/desktop/">Sambafied Files desktop guide</a>.</p>]]></content>
+<p>See the <a class="" href="https://sambafied.me/docs/files-client/desktop/">Sambafied Files desktop guide</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-reading">Related reading<a href="https://sambafied.me/blog/creative-laptop-storage/#related-reading" class="hash-link" aria-label="Direct link to Related reading" title="Direct link to Related reading" translate="no">​</a></h2>
+<ul>
+<li class=""><a class="" href="https://sambafied.me/blog/downloads-on-demand/">AEM Assets On-Demand Files: What Gets Downloaded</a></li>
+<li class=""><a class="" href="https://sambafied.me/blog/shared-drives-after-dam/">Shared Drive vs DAM: Why Creative Teams Keep Both</a></li>
+</ul><aside aria-label="Try Sambafied Files"><p>Sambafied Files is in Windows beta.</p><p><a href="https://sambafied.me/contact/">Request a Sambafied Files demo</a> or <a href="https://sambafied.me/beta/">become a Sambafied Files beta tester</a>.</p></aside>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
@@ -466,31 +490,42 @@
         <category label="Windows workflows" term="Windows workflows"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What should a DAM desktop replacement test cover?]]></title>
+        <title type="html"><![CDATA[DAM Desktop Replacement Test Checklist]]></title>
         <id>https://sambafied.me/blog/dam-desktop-replacement-test/</id>
         <link href="https://sambafied.me/blog/dam-desktop-replacement-test/"/>
         <updated>2026-12-11T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A practical test plan for comparing DAM desktop apps such as the AEM desktop app and Sambafied Files: unopened assets, linked files, edits and a fair run each.]]></summary>
-        <content type="html"><![CDATA[<p>Start with a campaign nobody has opened on the test PCs. A demonstration using yesterday’s cached files can hide the difference between browsing a digital asset management system (DAM) such as Adobe Experience Manager (AEM) Assets and seeing local copies.</p>
-<p><em>For DAM administrators and partners comparing desktop tools.</em></p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="make-the-first-screenshot-count">Make the first screenshot count<a href="https://sambafied.me/blog/dam-desktop-replacement-test/#make-the-first-screenshot-count" class="hash-link" aria-label="Direct link to Make the first screenshot count" title="Direct link to Make the first screenshot count" translate="no">​</a></h2>
-<p>Ask the DAM administrator to add a uniquely named image to a new test folder. Give both users equivalent permissions. Record the Windows build, Sambafied Files version, AEM environment, connection scope and preview settings. Leave the original unopened.</p>
-<ol>
-<li class="">Open File Explorer before opening a desktop asset browser. Capture the folder and any file status icons.</li>
-<li class="">Find the image by name. If another application is needed, record exactly when you switch.</li>
-<li class="">Open the original and capture the same view again. Check the transfer record.</li>
-<li class="">Save a disposable edit. Record the action that makes it visible to a reviewer in AEM.</li>
-</ol>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="give-the-incumbent-a-fair-test">Give the incumbent a fair test<a href="https://sambafied.me/blog/dam-desktop-replacement-test/#give-the-incumbent-a-fair-test" class="hash-link" aria-label="Direct link to Give the incumbent a fair test" title="Direct link to Give the incumbent a fair test" translate="no">​</a></h2>
-<p>Repeat using each vendor’s recommended workflow and a fresh equivalent asset. Compare the first run with a second, cached run. Include a layout with a linked image, one read-only user and one file the team needs offline.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="agree-on-a-decision-before-the-trial">Agree on a decision before the trial<a href="https://sambafied.me/blog/dam-desktop-replacement-test/#agree-on-a-decision-before-the-trial" class="hash-link" aria-label="Direct link to Agree on a decision before the trial" title="Direct link to Agree on a decision before the trial" translate="no">​</a></h2>
-<p>If the team’s requirement is finding new assets directly in Explorer, score that separately from opening a file in Photoshop. If the existing browser already meets the need, retaining it may save retraining. Keep the screenshots with the test notes and remove customer identifiers before sharing.</p>
-<p><a class="" href="https://sambafied.me/comparisons/sambafied-vs-aem-desktop-app/">Read the Windows workflow comparison</a>.</p>
-<p>See the <a class="" href="https://sambafied.me/docs/files-client/desktop/">Sambafied Files desktop guide</a>.</p>
+        <summary type="html"><![CDATA[Run a fair DAM desktop replacement test on Windows. Use pass and fail criteria for cold opens, InDesign handoffs, uploads and read-only access.]]></summary>
+        <content type="html"><![CDATA[<p>A DAM desktop replacement test should start with an unopened campaign file and end with a colleague confirming the delivered revision. Use this checklist to compare desktop workflows on Windows with the same tasks, fresh equivalent files and agreed pass or fail criteria. It works for an AEM Assets pilot that includes Sambafied Files, which is in Windows beta.</p>
+<!-- -->
+<p><em>Vendor documentation checked 12 December 2026.</em></p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="1-prepare-equivalent-runs">1. Prepare equivalent runs<a href="https://sambafied.me/blog/dam-desktop-replacement-test/#1-prepare-equivalent-runs" class="hash-link" aria-label="Direct link to 1. Prepare equivalent runs" title="Direct link to 1. Prepare equivalent runs" translate="no">​</a></h2>
+<p>Pick a disposable campaign folder and two Windows PCs. Give the two editors equivalent access to the same test scope and arrange a separate read-only test user with the DAM administrator. Prepare two equivalent copies of the campaign fixture so each workflow gets files it has never opened. Include an approved image, a layout with a linked image and a file you can edit and upload without affecting production work.</p>
+<p>Record the Windows version, desktop tool and build, AEM environment, folder scope and preview settings. If the workflow depends on a drive letter, record both the letter and relative path on each PC. Adobe documents the importance of matching drive letters for placed assets in its <a href="https://experienceleague.adobe.com/en/docs/experience-manager-desktop-app/using/troubleshoot" target="_blank" rel="noopener noreferrer" class="">desktop app troubleshooting guide</a>.</p>
+<p><strong>Pass:</strong> the two runs start with comparable access, fresh fixtures and recorded settings. <strong>Fail:</strong> a warmed cache or different permissions make results incomparable. Correct the setup and repeat before comparing the tools.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="2-find-and-open-an-unopened-original">2. Find and open an unopened original<a href="https://sambafied.me/blog/dam-desktop-replacement-test/#2-find-and-open-an-unopened-original" class="hash-link" aria-label="Direct link to 2. Find and open an unopened original" title="Direct link to 2. Find and open an unopened original" translate="no">​</a></h2>
+<p>Ask the administrator to add a uniquely named image to the test folder. Begin in the application the team ordinarily opens first. Find the filename, record where you found it and note whether you had to switch applications. If browsing from Explorer is a requirement, record whether the name was visible before the file content was fetched. Record whether a preview was enabled or opened.</p>
+<p>Now open the original. Record the open time, application and any visible availability or transfer change. Close it, reopen it and record the warm result separately. Give the current tool its documented workflow. Adobe describes <strong>Open</strong>, <strong>Edit</strong> and <strong>Download</strong> in <a href="https://experienceleague.adobe.com/en/docs/experience-manager-desktop-app/using/get-started" target="_blank" rel="noopener noreferrer" class="">Get started with the AEM desktop app</a>.</p>
+<p><strong>Pass:</strong> the user finds the right asset and opens its original through the agreed route within the team's threshold. <strong>Fail:</strong> the user opens the wrong file, needs an unplanned download or exceeds that threshold. Score direct visibility in Explorer separately when the team requires it.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="3-hand-an-indesign-layout-to-the-second-pc">3. Hand an InDesign layout to the second PC<a href="https://sambafied.me/blog/dam-desktop-replacement-test/#3-hand-an-indesign-layout-to-the-second-pc" class="hash-link" aria-label="Direct link to 3. Hand an InDesign layout to the second PC" title="Direct link to 3. Hand an InDesign layout to the second PC" translate="no">​</a></h2>
+<p>Open the layout and record the link path and approved source revision. Have the second editor open the layout with their own access. Ask them to inspect the Links panel before changing anything. If the link is missing, compare its expected path with what the second editor can open. Use an example such as <code>V:\Campaigns\Launch</code> only where mapping is available, and check availability through the named Work folder if the mapped route shows no status.</p>
+<p><strong>Pass:</strong> the link opens as agreed and resolves to the approved image on both PCs. <strong>Fail:</strong> a broken link, unexpected relink or different AEM revision. If your team allows a documented relink, record that decision before the run.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="4-save-a-local-edit-and-verify-the-uploaded-revision">4. Save a local edit and verify the uploaded revision<a href="https://sambafied.me/blog/dam-desktop-replacement-test/#4-save-a-local-edit-and-verify-the-uploaded-revision" class="hash-link" aria-label="Direct link to 4. Save a local edit and verify the uploaded revision" title="Direct link to 4. Save a local edit and verify the uploaded revision" translate="no">​</a></h2>
+<p>Use a disposable asset and make an unmistakable edit. In the AEM desktop app, Adobe recommends using <strong>Edit</strong> for editing and documents <strong>Upload Changes</strong> as the explicit upload action. In the Sambafied Files Windows beta, review the changed file and use <strong>Upload Changes</strong> when ready. In either run, have a second person look for the expected revision in AEM. If you test a new local export, record it separately and use <strong>Upload File</strong> in Sambafied Files.</p>
+<p><strong>Pass:</strong> the editor can identify the local change and perform the upload, and the reviewer can find the right revision. <strong>Fail:</strong> someone mistakes a local save for an upload, the revision is missing or a different asset changed. Capture the transfer state and AEM revision before retrying.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="5-verify-permission-and-offline-boundaries">5. Verify permission and offline boundaries<a href="https://sambafied.me/blog/dam-desktop-replacement-test/#5-verify-permission-and-offline-boundaries" class="hash-link" aria-label="Direct link to 5. Verify permission and offline boundaries" title="Direct link to 5. Verify permission and offline boundaries" translate="no">​</a></h2>
+<p>Ask the read-only user to open the approved file and verify that their account cannot upload edits into the test scope. Record what the interface shows when an upload is unavailable or refused. If the team needs offline access, test one file already available locally and a different file that was never downloaded. Record which opens and what the tool reports. If your team relies on checkout, observe what the second editor sees while the first editor holds it.</p>
+<p><strong>Pass:</strong> access and offline outcomes match the limits the team set before the trial. <strong>Fail:</strong> a read-only user changes AEM, an unavailable file is mistaken for an offline copy, or a required checkout rule fails. Record the behaviour for the exact environment and build.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="compare-the-receipts">Compare the receipts<a href="https://sambafied.me/blog/dam-desktop-replacement-test/#compare-the-receipts" class="hash-link" aria-label="Direct link to Compare the receipts" title="Direct link to Compare the receipts" translate="no">​</a></h2>
+<p>Record one line per step with the fixture, user role, timestamp, expected outcome, actual outcome, pass or fail and a reference to the receipt. Capture relevant paths and AEM revisions, and remove customer identifiers before sharing screenshots. Mark a test as unrun if its prerequisite is missing. Keep first-run and warm timings separate.</p>
+<p>Decide whether each failure blocks adoption or can be handled with a documented workflow. A trial that passes gives you evidence for that Windows build, test scope and user group. Use the <a class="" href="https://sambafied.me/docs/files-client/status/">Windows beta readiness notes</a> before planning any wider rollout.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-reading">Related reading<a href="https://sambafied.me/blog/dam-desktop-replacement-test/#related-reading" class="hash-link" aria-label="Direct link to Related reading" title="Direct link to Related reading" translate="no">​</a></h2>
 <ul>
-<li class=""><a class="" href="https://sambafied.me/blog/aem-desktop-app-alternative/">AEM Desktop App Alternative for Windows: What to Look For</a></li>
-</ul>]]></content>
+<li class=""><a class="" href="https://sambafied.me/blog/asset-link-or-file-explorer/">Use Adobe Asset Link with a Sambafied Work folder</a></li>
+<li class=""><a class="" href="https://sambafied.me/blog/downloads-on-demand/">AEM Assets On-Demand Files: What Gets Downloaded</a></li>
+<li class=""><a class="" href="https://sambafied.me/blog/measuring-dam-adoption/">Measure DAM Adoption After an AEM Rollout</a></li>
+</ul>
+<section aria-labelledby="faq"><h2 id="faq">FAQ</h2><h3>Why start with files nobody has opened?</h3><p>Fresh files let you distinguish browsing names and opening originals from reopening content that is already cached.</p><h3>What counts as a successful InDesign handoff?</h3><p>The second editor opens the layout through the agreed workflow and confirms the link resolves to the approved image and revision.</p><h3>Is a successful local save enough to pass the edit test?</h3><p>No. Record the upload and ask a second person to confirm the expected revision in AEM.</p><h3>How should I record a missing prerequisite?</h3><p>Mark the step as unrun, record the missing prerequisite and keep the result separate from passed and failed tests.</p></section>
+<p><em>Adobe, Adobe Experience Manager, Creative Cloud, Photoshop, Illustrator, InDesign and Asset Link are trademarks of Adobe Inc. Sambafied is independent and is not affiliated with or endorsed by Adobe.</em></p><aside aria-label="Try Sambafied Files"><p>Sambafied Files is in Windows beta.</p><p><a href="https://sambafied.me/contact/">Request a Sambafied Files demo</a> or <a href="https://sambafied.me/beta/">become a Sambafied Files beta tester</a>.</p></aside>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
@@ -498,7 +533,7 @@
         <category label="AEM Assets" term="AEM Assets"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What actually downloads when you open one campaign file?]]></title>
+        <title type="html"><![CDATA[AEM Assets On-Demand Files: What Gets Downloaded]]></title>
         <id>https://sambafied.me/blog/downloads-on-demand/</id>
         <link href="https://sambafied.me/blog/downloads-on-demand/"/>
         <updated>2026-12-11T00:00:00.000Z</updated>
@@ -516,8 +551,9 @@
 <p>See the <a class="" href="https://sambafied.me/docs/files-client/desktop/">Sambafied Files desktop guide</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-reading">Related reading<a href="https://sambafied.me/blog/downloads-on-demand/#related-reading" class="hash-link" aria-label="Direct link to Related reading" title="Direct link to Related reading" translate="no">​</a></h2>
 <ul>
-<li class=""><a class="" href="https://sambafied.me/blog/dam-desktop-connector-explained/">DAM Desktop Connector: How to Open a DAM in Explorer</a></li>
-</ul>]]></content>
+<li class=""><a class="" href="https://sambafied.me/blog/dam-desktop-connector-explained/">DAM Desktop Connector: Using Windows Explorer</a></li>
+<li class=""><a class="" href="https://sambafied.me/blog/creative-laptop-storage/">Free Up Disk Space from DAM Files on Windows</a></li>
+</ul><aside aria-label="Try Sambafied Files"><p>Sambafied Files is in Windows beta.</p><p><a href="https://sambafied.me/contact/">Request a Sambafied Files demo</a> or <a href="https://sambafied.me/beta/">become a Sambafied Files beta tester</a>.</p></aside>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
@@ -525,7 +561,7 @@
         <category label="Windows workflows" term="Windows workflows"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why did the InDesign layout lose its links on the next PC?]]></title>
+        <title type="html"><![CDATA[Fix InDesign Missing Links with AEM Assets]]></title>
         <id>https://sambafied.me/blog/indesign-missing-links/</id>
         <link href="https://sambafied.me/blog/indesign-missing-links/"/>
         <updated>2026-12-11T00:00:00.000Z</updated>
@@ -548,8 +584,8 @@
 <p>See the <a class="" href="https://sambafied.me/docs/files-client/desktop/">Sambafied Files desktop guide</a>.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-reading">Related reading<a href="https://sambafied.me/blog/indesign-missing-links/#related-reading" class="hash-link" aria-label="Direct link to Related reading" title="Direct link to Related reading" translate="no">​</a></h2>
 <ul>
-<li class=""><a class="" href="https://sambafied.me/blog/aem-desktop-app-not-working-windows/">AEM Desktop App Not Working on Windows? Checks to Try</a></li>
-</ul>]]></content>
+<li class=""><a class="" href="https://sambafied.me/blog/aem-desktop-app-not-working-windows/">AEM desktop app not working on Windows?</a></li>
+</ul><aside aria-label="Try Sambafied Files"><p>Sambafied Files is in Windows beta.</p><p><a href="https://sambafied.me/contact/">Request a Sambafied Files demo</a> or <a href="https://sambafied.me/beta/">become a Sambafied Files beta tester</a>.</p></aside>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
@@ -557,7 +593,7 @@
         <category label="Creative Cloud" term="Creative Cloud"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How can an AEM partner tell whether a rollout worked?]]></title>
+        <title type="html"><![CDATA[Measure DAM Adoption After an AEM Rollout]]></title>
         <id>https://sambafied.me/blog/measuring-dam-adoption/</id>
         <link href="https://sambafied.me/blog/measuring-dam-adoption/"/>
         <updated>2026-12-11T00:00:00.000Z</updated>
@@ -572,7 +608,12 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="turn-the-exceptions-into-training">Turn the exceptions into training<a href="https://sambafied.me/blog/measuring-dam-adoption/#turn-the-exceptions-into-training" class="hash-link" aria-label="Direct link to Turn the exceptions into training" title="Direct link to Turn the exceptions into training" translate="no">​</a></h2>
 <p>If most failures occur after Save, repeat the upload and verification exercise. If the team cannot see the folder, involve the digital asset management (DAM) administrator before scheduling more training. Review another campaign after the change and record which problem remains.</p>
 <p><a class="" href="https://sambafied.me/partners/guides/implementation/">Use the partner rollout guide</a> and <a class="" href="https://sambafied.me/resources/business-case/">estimate the value of time recovered</a>.</p>
-<p>See the <a class="" href="https://sambafied.me/docs/files-client/desktop/">Sambafied Files desktop guide</a>.</p>]]></content>
+<p>See the <a class="" href="https://sambafied.me/docs/files-client/desktop/">Sambafied Files desktop guide</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-reading">Related reading<a href="https://sambafied.me/blog/measuring-dam-adoption/#related-reading" class="hash-link" aria-label="Direct link to Related reading" title="Direct link to Related reading" translate="no">​</a></h2>
+<ul>
+<li class=""><a class="" href="https://sambafied.me/blog/cost-of-manual-file-handling/">DAM File Handling Cost: How to Work It Out</a></li>
+<li class=""><a class="" href="https://sambafied.me/blog/dam-desktop-replacement-test/">DAM Desktop Replacement Test Checklist</a></li>
+</ul><aside aria-label="Try Sambafied Files"><p>Sambafied Files is in Windows beta.</p><p><a href="https://sambafied.me/contact/">Request a Sambafied Files demo</a> or <a href="https://sambafied.me/beta/">become a Sambafied Files beta tester</a>.</p></aside>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>
@@ -580,7 +621,7 @@
         <category label="Partner practice" term="Partner practice"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why do creative teams keep a shared drive after buying a DAM?]]></title>
+        <title type="html"><![CDATA[Shared Drive vs DAM: Why Creative Teams Keep Both]]></title>
         <id>https://sambafied.me/blog/shared-drives-after-dam/</id>
         <link href="https://sambafied.me/blog/shared-drives-after-dam/"/>
         <updated>2026-12-11T00:00:00.000Z</updated>
@@ -605,8 +646,8 @@
 <p><a class="" href="https://sambafied.me/features/mapped-drives/">Plan a drive mapping</a> · <a class="" href="https://sambafied.me/docs/files-client/desktop/conflicts/">Review conflicts</a></p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-reading">Related reading<a href="https://sambafied.me/blog/shared-drives-after-dam/#related-reading" class="hash-link" aria-label="Direct link to Related reading" title="Direct link to Related reading" translate="no">​</a></h2>
 <ul>
-<li class=""><a class="" href="https://sambafied.me/blog/map-aem-assets-to-a-drive-letter/">Map AEM Assets to a Drive Letter in Windows: Your Options</a></li>
-</ul>]]></content>
+<li class=""><a class="" href="https://sambafied.me/blog/map-aem-assets-to-a-drive-letter/">Map AEM Assets to a Drive Letter in Windows</a></li>
+</ul><aside aria-label="Try Sambafied Files"><p>Sambafied Files is in Windows beta.</p><p><a href="https://sambafied.me/contact/">Request a Sambafied Files demo</a> or <a href="https://sambafied.me/beta/">become a Sambafied Files beta tester</a>.</p></aside>]]></content>
         <author>
             <name>Sambafied</name>
             <uri>https://sambafied.me/</uri>

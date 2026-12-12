@@ -5,7 +5,7 @@
 ## Product and documentation
 
 - [Sambafied Files](https://sambafied.me/products/files-client/): Product overview.
-- [AEM Assets on Windows](https://sambafied.me/guides/aem-assets-on-windows/): Start here for the six desktop guides.
+- [AEM Assets on Windows](https://sambafied.me/guides/aem-assets-on-windows/): Start here for ways to reach AEM Assets and test desktop workflows on Windows.
 - [AEM Assets solution](https://sambafied.me/solutions/aem-assets/): Workflows for AEM as a Cloud Service and on-premises.
 - [Documentation](https://sambafied.me/docs/): Setup, configuration and troubleshooting.
 - [Desktop guide](https://sambafied.me/docs/files-client/desktop/): Connect a Work folder and work in Explorer.
@@ -22,9 +22,23 @@
 
 ## Articles
 
-- [AEM Desktop App Alternative for Windows](https://sambafied.me/blog/aem-desktop-app-alternative/): Compare desktop options and test before switching.
-- [AEM Desktop App Not Working on Windows?](https://sambafied.me/blog/aem-desktop-app-not-working-windows/): Check installation, connection, permissions and linked files.
-- [Adobe Asset Link vs AEM Desktop App](https://sambafied.me/blog/adobe-asset-link-vs-aem-desktop-app/): Compare Adobe’s two workflows.
+- [AEM Assets and DAM desktop guides](https://sambafied.me/blog/): Browse all guides and find articles by topic.
+
+- [AEM desktop app alternative for Windows](https://sambafied.me/blog/aem-desktop-app-alternative/): Compare desktop options and test before switching.
+- [AEM desktop app not working on Windows?](https://sambafied.me/blog/aem-desktop-app-not-working-windows/): Check installation, connection, permissions and linked files.
+- [Adobe Asset Link vs AEM desktop app](https://sambafied.me/blog/adobe-asset-link-vs-aem-desktop-app/): Compare Adobe’s two workflows.
 - [Map AEM Assets to a Drive Letter in Windows](https://sambafied.me/blog/map-aem-assets-to-a-drive-letter/): Compare a WebDAV share, Adobe’s local mapping and a Sambafied Work folder.
-- [DAM Desktop Connector](https://sambafied.me/blog/dam-desktop-connector-explained/): Four ways to connect desktop applications to a DAM.
-- [Adobe Asset Link Not Available in Your App?](https://sambafied.me/blog/adobe-asset-link-not-supported-in-your-app/): Find another way to open an asset.
+- [DAM Desktop Connector: Using Windows Explorer](https://sambafied.me/blog/dam-desktop-connector-explained/): Four ways to connect desktop applications to a DAM.
+- [Adobe Asset Link Unavailable? Desktop Options](https://sambafied.me/blog/adobe-asset-link-not-supported-in-your-app/): Find another way to open an asset.
+
+## Earlier articles
+
+- [AEM Assets Desktop Workflow for Campaigns](https://sambafied.me/blog/aem-assets-desktop-workflow/): Follow one approved product photo from AEM Assets into an InDesign brochure, a launch email and a sales deck.
+- [Use Adobe Asset Link with a Sambafied Work folder](https://sambafied.me/blog/asset-link-or-file-explorer/): Use Asset Link for placement and a Sambafied Work folder for new files and assigned edits in the same campaign.
+- [DAM File Handling Cost: How to Work It Out](https://sambafied.me/blog/cost-of-manual-file-handling/): Measure time spent downloading, renaming and finding the right revision, then turn it into a campaign cost estimate.
+- [Free Up Disk Space from DAM Files on Windows](https://sambafied.me/blog/creative-laptop-storage/): Work out which downloaded originals, drafts, previews and exports are taking up space before clearing a Windows PC.
+- [DAM Desktop Replacement Test Checklist](https://sambafied.me/blog/dam-desktop-replacement-test/): Compare desktop workflows against pass and fail criteria on two Windows PCs using fresh assets and a linked layout.
+- [AEM Assets On-Demand Files: What Gets Downloaded](https://sambafied.me/blog/downloads-on-demand/): Test the difference between browsing cloud-only filenames and downloading originals for a campaign.
+- [Fix InDesign Missing Links with AEM Assets](https://sambafied.me/blog/indesign-missing-links/): Diagnose why links break on a second PC and compare the expected paths and revisions.
+- [Measure DAM Adoption After an AEM Rollout](https://sambafied.me/blog/measuring-dam-adoption/): Measure a desktop rollout against completed handovers and record the work still falling back to manual steps.
+- [Shared Drive vs DAM: Why Creative Teams Keep Both](https://sambafied.me/blog/shared-drives-after-dam/): Decide which files belong on a studio share and what to test before relying on a mapped Work folder.
