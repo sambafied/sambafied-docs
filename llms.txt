@@ -2,6 +2,8 @@
 
 > Sambafied Files is a Windows beta that connects Adobe Experience Manager (AEM) Assets to a local Work folder in File Explorer. Drive mapping is available in supported setups. Uploads are explicit.
 
+- [Full site text](https://sambafied.me/llms-full.txt): Published pages and articles in one file.
+
 ## Product and documentation
 
 - [Sambafied Files](https://sambafied.me/products/files-client/): Product overview.
