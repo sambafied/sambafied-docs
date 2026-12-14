@@ -4697,11 +4697,17 @@ To join, read the [partner programme](https://sambafied.me/partners/) and send a
 
 You can also browse the [public partner directory](https://sambafied.me/partners/directory/).
 
--   [Anchora partner profile](https://sambafied.me/partners/anchora/)
+Search partners
+
+1 partner
+
+-   ![Anchora logo](https://sambafied.me/img/partners/anchora.jpg)
     
-    ![Anchora logo](https://sambafied.me/img/partners/anchora.jpg)
+    Anchora
     
-    [Visit Anchora’s website (external)](https://anchora.com.au/)
+    Anchora is Sambafied’s first partner.
+    
+    [View profile](https://sambafied.me/partners/anchora/) [Website](https://anchora.com.au/)
 
 ---
 
@@ -4817,11 +4823,18 @@ Canonical URL: https://sambafied.me/partners/directory/
 
 Browse the published partner listings, visit a partner’s website or ask Sambafied about an introduction.
 
--   [Anchora partner profile](https://sambafied.me/partners/anchora/)
+Search partners
+
+1 partner
+
+-   ![Anchora logo](https://sambafied.me/img/partners/anchora.jpg)
     
-    ![Anchora logo](https://sambafied.me/img/partners/anchora.jpg)
+    Anchora
     
-    [Visit Anchora’s website (external)](https://anchora.com.au/)
+    Anchora is Sambafied’s first partner.
+    
+    [View profile](https://sambafied.me/partners/anchora/) [Website](https://anchora.com.au/)
+    
 
 ### Ask for an introduction
 
@@ -5026,6 +5039,18 @@ Try the Windows beta, submit a testimonial in the licence portal, and earn a fre
 [Explore the beta offer](https://sambafied.me/beta/)
 
 Sambafied Files is in development. [Check current readiness and limits](https://sambafied.me/docs/files-client/status/) before planning an evaluation.
+
+---
+
+## Sambafied Server
+
+Canonical URL: https://sambafied.me/products/server/
+
+IN DEVELOPMENT
+
+A file gateway designed to connect file clients to existing storage.
+
+Sambafied Files is the Windows desktop client. Sambafied Server is the separate server product.
 
 ---
 
