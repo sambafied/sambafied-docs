@@ -5046,11 +5046,11 @@ Sambafied Files is in development. [Check current readiness and limits](https://
 
 Canonical URL: https://sambafied.me/products/server/
 
-IN DEVELOPMENT
+In development
 
-A file gateway designed to connect file clients to existing storage.
+**Keep your storage. Rethink what happens when you hit Save.**
 
-Sambafied Files is the Windows desktop client. Sambafied Server is the separate server product.
+We’re building a better way to work with shared files.
 
 ---
 
