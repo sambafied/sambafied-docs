@@ -2573,7 +2573,9 @@ In the managed Work folder, right-click a file or folder and look for **Sambafie
 
 ### Compare the Work folder and a mapped drive
 
-The named Sambafied entry in Explorer opens the registered Work folder. It can show the Sambafied address-bar popup and sync status for files. A mapped drive such as **E:** can give you a shorter path to the same files, for example when a desktop application expects a drive letter. File Explorer may show the drive under **This PC** and leave the **Status** column blank on that route. Check availability and sync status through the named Work folder in Explorer.
+The named Sambafied entry in Explorer opens the registered Work folder. It can show the Sambafied address-bar popup and sync status for files. A mapped drive such as **E:** can give you a shorter path to the same files, for example when a desktop application expects a drive letter. File Explorer may show the drive under **This PC** and leave the **Status** column blank on that route. The named Sambafied entry in the navigation pane is where you can check file availability and sync status.
+
+When copying an online-only file from a mapped drive, clicking **Cancel** can close the copy dialog while Windows continues downloading the source. If you may need to cancel an online-only copy, start it from the named Work folder.
 
 ### Protect saves and recover local work
 
