@@ -1658,11 +1658,11 @@ A connection label that already belongs to another Author must not be silently r
 
 The inspected flow validates the Author session before handing it to the agent. Remembering the connection is an explicit option; it does not replace server-side session checks.
 
-![Illustrative sample: Review the local Author address and sign-in choices](https://sambafied.me/assets/images/img-003-a9a94974a263338ab6880cc3958ec2ca.png)
+![Illustrative sample: Review the local Author address and sign-in choices](https://sambafied.me/assets/images/img-003-7f665d9130fa6862a7f07ffe08e03d99.png)
 
 _Illustrative sample. Review the local Author address and sign-in choices._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-CONNECT-LOCAL-ready-600x860&sha256=aab7ffbc1027fa702aa49e4643fb24d9d0ae1dcce7f9649be6f506c0075beb1b&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-CONNECT-LOCAL-ready-600x860&sha256=758ac8b9d5f98ac0e639ae4a12dae51e941c678ee211b8b692810cf4ddae51a4&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Check the result
 
@@ -1706,11 +1706,11 @@ The provider hint in the connection UI is not itself proof that an operation is 
 
 If the candidate requires additional non-secret client configuration, use its matching instructions. Do not borrow another application’s client identity or treat a guessed OAuth registration as a supported integration.
 
-![Illustrative sample: Review the Author URL and deployment type](https://sambafied.me/assets/images/img-057-327ab3a797e0716aacb4785134066717.png)
+![Illustrative sample: Review the Author URL and deployment type](https://sambafied.me/assets/images/img-057-697de7eb91100b8e202ea7fecd6e1e2c.png)
 
 _Illustrative sample. Review the Author URL and deployment type._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-CONNECT-CLOUD-ready-600x860&sha256=82bc634842c2020077698b0629972884eab08b14fe9fdfc263e6b199549fd3a6&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-CONNECT-CLOUD-ready-600x860&sha256=efd48d5a8c387a0663005a6c110ec7b232fd3e6ee1e65269f68aa5f29768e53c&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Keep read and write acceptance separate
 
@@ -1901,11 +1901,11 @@ Use the main Sambafied Files window to connect to your DAM, browse originals, an
 
 Installing a supplied ZIP? Start with [tester installation](https://sambafied.me/docs/files-client/desktop/tester-installation/). For downloads and Windows-managed updates, read [automatic updates](https://sambafied.me/docs/files-client/desktop/automatic-updates/).
 
-![Illustrative sample: Home shows the active connection and shortcuts to your files](https://sambafied.me/assets/images/img-041-0a54bb77fc1298946eb9cc159b2f736b.png)
+![Illustrative sample: Home shows the active connection and shortcuts to your files](https://sambafied.me/assets/images/img-041-9a869a9d1d1011f45f5ec070a2e95986.png)
 
 _Illustrative sample. Home shows the active connection and shortcuts to your files._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-HOME-ready-600x860&sha256=7a72fd17da34a923fe83e0dd1cd8038da855992580c0a4acd6a8703ff869577f&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-HOME-ready-600x860&sha256=e69097064e3548b768182d59822339de4020a536c0b00beaf00834b73c9df4ff&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Find help by task
 
@@ -1966,11 +1966,11 @@ Sambafied can show that a newer version is available. Your IT support team deplo
 
 If an update fails, keep the existing installation and its local files, connections and recovery data. Share the installed version and error with the person or team that supplied your installation.
 
-![Illustrative sample: Open About to check the installed app version and available controls](https://sambafied.me/assets/images/img-054-7ef62c7525d232d54bc10be4659ca116.png)
+![Illustrative sample: Open About to check the installed app version and available controls](https://sambafied.me/assets/images/img-054-98a5b578881b6a2618266675f9ae18d5.png)
 
 _Illustrative sample. Open About to check the installed app version and available controls._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-ABOUT-ready-600x860&sha256=7a9c12c40907b5f0e039282ee912ea1907e0d983afb8374b120f150c0fff184c&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-ABOUT-ready-600x860&sha256=f3af4217ee4543eec5c4e6bbca1d4a09a3b11ad677e02934f1723b0f0ec868ae&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ---
 
@@ -1997,11 +1997,11 @@ The current connection and folder show where you are browsing.
 
 An empty view may mean an empty folder, a filter, incomplete loading or denied access. Read the message before assuming files were deleted.
 
-![Illustrative sample: Browse folders and change views](https://sambafied.me/assets/images/img-005-d3cc57c4177e6bfd9cc75707d0a23491.png)
+![Illustrative sample: Browse folders and change views](https://sambafied.me/assets/images/img-005-52415a774a413b4059199cad79027d0a.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W04-ready-600x860&sha256=e403b800315fa1b67f38533f85b680128ed933adaf1dc841c9127a3e5b19ebc7&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W04-ready-600x860&sha256=7f6d7f6caf9ee9aff654e2730bb40208c9cb6e8bd26facc598085ff35f2a4910&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Search and sort
 
@@ -2016,11 +2016,11 @@ Read the result count and any loading limit before treating the list as complete
 
 If search fails, keep the query and retry. A local screen filter does not search the whole repository.
 
-![Illustrative sample: Search and sort](https://sambafied.me/assets/images/img-006-065e0f00882d7e27d5b6b9aa62e40e6c.png)
+![Illustrative sample: Search and sort](https://sambafied.me/assets/images/img-006-3b2c57576823a83cdabd2e71b2f2c7af.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W05-ready-600x860&sha256=22ae6a1d9457c9af8963c0b193bca548d85745ce3b8a65ebfe71b85035a9baf2&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W05-ready-600x860&sha256=147bf718fee3707b29620e89009ac29c80249eed088343c00c84556b2d2e04e6&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Select and act on multiple files
 
@@ -2035,11 +2035,11 @@ A mixed selection may offer fewer actions than a single file.
 
 Clear the selection to start again. If an action is unavailable, inspect individual status or select fewer items.
 
-![Illustrative sample: Select and act on multiple files](https://sambafied.me/assets/images/img-007-66c16a22f0a431c348152212a1bdbeb4.png)
+![Illustrative sample: Select and act on multiple files](https://sambafied.me/assets/images/img-007-830b06221dfb8284369cf49840bd0560.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W06-ready-600x860&sha256=294bf32d1c2b31f526256c78ac12c3a9151b47d1b96387363d5ea73ad01b633f&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W06-ready-600x860&sha256=8acaebef9817e1604752a411d7548d15949098f9df62cb38255d4f36630f5935&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Preview a file
 
@@ -2057,7 +2057,7 @@ If a preview is missing, inspect metadata and retry. Read any original-download 
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W07-ready-600x860&sha256=2a619de26dc8ba2d91fbc72729d0dcf1d3862db7d04604fcf564661f9698fad1&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W07-ready-600x860&sha256=2a619de26dc8ba2d91fbc72729d0dcf1d3862db7d04604fcf564661f9698fad1&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ---
 
@@ -2156,11 +2156,11 @@ A collection groups existing files. An incomplete member list does not mean it i
 
 Cancel remaining downloads without deleting completed files. Ask your administrator about collection availability; do not install server components yourself.
 
-![Illustrative sample: Browse and download collections](https://sambafied.me/assets/images/img-024-ea5915f189dbad035c588c7d1a0d4f50.png)
+![Illustrative sample: Browse and download collections](https://sambafied.me/assets/images/img-024-e13a1fcfe794091876fcf53104aa5472.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W22-ready-600x860&sha256=b233980682c6f921258f1d948d4431a575e959b95aae49bd8048a3cef92ce097&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W22-ready-600x860&sha256=b8e3ad32c46c3b752ed6b56627879fa84554a63affe6ea717df8482331813b4d&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Understand collection aliases
 
@@ -2174,11 +2174,11 @@ Collection membership does not create a separate file or editing history. Removi
 
 If views disagree, refresh and preserve existing local edits. Do not create another working copy to hide the inconsistency.
 
-![Illustrative sample: Understand collection aliases](https://sambafied.me/assets/images/img-025-86308b28c5bea4d9ff6b3c25c8284a3a.png)
+![Illustrative sample: Understand collection aliases](https://sambafied.me/assets/images/img-025-d05da280c5307c0a667401dba36b3c00.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W23-ready-600x860&sha256=4f00eb9daa6b9274304b928b8ddf49415b1c4ef68ed3cc8272ff354a4d7f1294&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W23-ready-600x860&sha256=4cd1626ef2b611b61cbbb2197e9a85550bc17ef5c4cead3f94a365730f5b2a6d&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ---
 
@@ -2203,11 +2203,11 @@ Discard replaces the reviewed local edit. It does not delete the server file, up
 
 Cancel to keep edits. If recovery cannot be secured or the server state is unknown, stop and contact support.
 
-![Illustrative sample: The discard confirmation identifies the original and the retained recovery copy](https://sambafied.me/assets/images/img-022-490e7d75cf5a927e022bbbff670765af.png)
+![Illustrative sample: The discard confirmation identifies the original and the retained recovery copy](https://sambafied.me/assets/images/img-022-076910213fd66580c5835faecfcf97a8.png)
 
 _Illustrative sample. The discard confirmation identifies the original and the retained recovery copy._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-DISCARD-ready-600x860&sha256=3d4fe092e525382585502be51dc0d9297d96848612b20e15b94b269b155c92a2&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-DISCARD-ready-600x860&sha256=dffdcab944f24f2b6e1f0b5f7cb52f348bc9ffcdcc75110e7e2ca4602bf36e0c&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Resolve a conflict or remote change
 
@@ -2222,11 +2222,11 @@ A lock icon or timestamp alone does not establish which copy should replace the 
 
 Cancel to preserve local work. Resolve an unknown upload result before attempting another overwrite.
 
-![Illustrative sample: Resolve a conflict or remote change](https://sambafied.me/assets/images/img-023-dd07b3ef34a850e43f175a92066525ad.png)
+![Illustrative sample: Resolve a conflict or remote change](https://sambafied.me/assets/images/img-023-c2a43d079b2ef99776cad924b889d07c.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W21-DETAILS-ready-600x860&sha256=245198a8c767b74f80d319c554e1b9635574a08d66bbc65c07bc0ccb0be7dd94&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W21-DETAILS-ready-600x860&sha256=a11df461f075f9936fb7e9435e5267608873b7e1652ec14b6698e38ae044db30&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ---
 
@@ -2251,17 +2251,17 @@ Each connection keeps its own account and work folder. Renaming a display label 
 
 Cancel setup to leave it unfinished. Keep local edits and recovery files if removal reports pending work.
 
-![Illustrative sample: Connections lists named setups and sign-in status](https://sambafied.me/assets/images/img-002-01a9125abee63968ed4a7cceaf4e1e18.png)
+![Illustrative sample: Connections lists named setups and sign-in status](https://sambafied.me/assets/images/img-002-caa7a6d09ca5e2c016a1684f94fe3962.png)
 
 _Illustrative sample. Connections lists named setups and sign-in status._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-CONNECTIONS-ready-600x860&sha256=e239e79e8bbb860d33496a1cd43de24896cb6587d6f14612475b67a958e0a559&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-CONNECTIONS-ready-600x860&sha256=f5373adb0fb8581799e4341aa5ce0ae761681f5f529d7eefb5f4cdd2605f3aaf&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
-![Illustrative sample: The Connections filter includes active, signed-in and retained setups](https://sambafied.me/assets/images/img-042-22b837a126413c583d4f72c28bb2b1fc.png)
+![Illustrative sample: The Connections filter includes active, signed-in and retained setups](https://sambafied.me/assets/images/img-042-95777ac0d40d45cce955d060a534b904.png)
 
 _Illustrative sample. The Connections filter includes active, signed-in and retained setups._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-FILTER-ready-600x860&sha256=a700a94f13b01bb35943c0e20451c6bb48c708e51fcb2356d197e9ccd04e4926&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-FILTER-ready-600x860&sha256=26577624cdce5f8240c312780f1fdcb54d71a6e5c7e300cc8b2c453c5590e630&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Sign in and remember a session
 
@@ -2276,17 +2276,17 @@ Remembering the server address and remembering sign-in are separate choices.
 
 Cancel while sign-in is pending to abandon the attempt. If access is denied or the browser cannot return to the app, retry from that connection or ask your administrator. Never share sign-in tokens.
 
-![Illustrative sample: The local Author form offers password sign-in and Remember sign-in on this PC](https://sambafied.me/assets/images/img-003-a9a94974a263338ab6880cc3958ec2ca.png)
+![Illustrative sample: The local Author form offers password sign-in and Remember sign-in on this PC](https://sambafied.me/assets/images/img-003-7f665d9130fa6862a7f07ffe08e03d99.png)
 
 _Illustrative sample. The local Author form offers password sign-in and Remember sign-in on this PC._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-CONNECT-LOCAL-ready-600x860&sha256=aab7ffbc1027fa702aa49e4643fb24d9d0ae1dcce7f9649be6f506c0075beb1b&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-CONNECT-LOCAL-ready-600x860&sha256=758ac8b9d5f98ac0e639ae4a12dae51e941c678ee211b8b692810cf4ddae51a4&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
-![Illustrative sample: Choose SaaS as the deployment type](https://sambafied.me/assets/images/img-057-327ab3a797e0716aacb4785134066717.png)
+![Illustrative sample: Choose SaaS as the deployment type](https://sambafied.me/assets/images/img-057-697de7eb91100b8e202ea7fecd6e1e2c.png)
 
 _Illustrative sample. Choose SaaS as the deployment type._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-CONNECT-CLOUD-ready-600x860&sha256=82bc634842c2020077698b0629972884eab08b14fe9fdfc263e6b199549fd3a6&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-CONNECT-CLOUD-ready-600x860&sha256=efd48d5a8c387a0663005a6c110ec7b232fd3e6ee1e65269f68aa5f29768e53c&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Reconnect, expire, sign out and switch accounts
 
@@ -2301,11 +2301,11 @@ Local edits should survive session expiry and sign-out. Pending work belongs to 
 
 If a different account appears, leave older pending work untouched and ask support for help. After restart, inspect Transfers before retrying an unknown result.
 
-![Illustrative sample: A signed-out connection shows how to return to sign-in](https://sambafied.me/assets/images/img-004-a9a94974a263338ab6880cc3958ec2ca.png)
+![Illustrative sample: A signed-out connection shows how to return to sign-in](https://sambafied.me/assets/images/img-004-7f665d9130fa6862a7f07ffe08e03d99.png)
 
 _Illustrative sample. A signed-out connection shows how to return to sign-in._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-SESSION-ready-600x860&sha256=aab7ffbc1027fa702aa49e4643fb24d9d0ae1dcce7f9649be6f506c0075beb1b&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-SESSION-ready-600x860&sha256=758ac8b9d5f98ac0e639ae4a12dae51e941c678ee211b8b692810cf4ddae51a4&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ---
 
@@ -2315,11 +2315,11 @@ Canonical URL: https://sambafied.me/docs/files-client/desktop/coverage/
 
 [Guide home](https://sambafied.me/docs/files-client/desktop/) · [Find a task](https://sambafied.me/docs/files-client/desktop/coverage/) Choose a task below. A help topic does not mean the feature is available on every server or in every build. Read the availability note in the linked topic.
 
-![Illustrative sample: Use the application menu to find files, transfers, offline files and settings](https://sambafied.me/assets/images/img-043-264df305bcaa4cd7188d28bf90385485.png)
+![Illustrative sample: Use the application menu to find files, transfers, offline files and settings](https://sambafied.me/assets/images/img-043-cbdbc47ef27043e095d3f63cd593d09a.png)
 
 _Illustrative sample. Use the application menu to find files, transfers, offline files and settings._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-MENU-ready-600x860&sha256=f560623964ab3c552b113baea9cc3e5f8037ddf83c8bf47e4959eeaa4159cfd2&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-MENU-ready-600x860&sha256=3114e4689d28e825a65a0a629b798f794b3668ad3bc97ea35cc1e24983875948&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 | Task | Instructions |
 | --- | --- |
@@ -2392,11 +2392,11 @@ Downloading related files does not guarantee every creative application resolves
 
 Preserve the document when links are missing. Use supported relink tools with care; do not edit binary links or guess replacement paths.
 
-![Illustrative sample: Use related files and linked documents](https://sambafied.me/assets/images/img-033-e79740db863a14b531e8b5c2385348f0.png)
+![Illustrative sample: Use related files and linked documents](https://sambafied.me/assets/images/img-033-60d37407f1d1197a5e9fe890f369ac1c.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W32-ready-600x860&sha256=a7b321acccf5c8e69a282737fa1bd1b29c1124f5bb47296aa68a076dfc2c072d&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W32-ready-600x860&sha256=d24103fcbdd9a1c03f453c2a9373b75576e4aa1d27b7584bafaa851ef1aeae98&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Export or download a copy
 
@@ -2410,11 +2410,11 @@ Exported copies are independent. Editing them does not upload changes to the man
 
 Cancel remaining work where possible; completed copies may remain. Choose another name or destination instead of silently overwriting files.
 
-![Illustrative sample: Download a copy shows the destination and files under review](https://sambafied.me/assets/images/img-034-eae903cf8a448cb7db4a7709cb68563e.png)
+![Illustrative sample: Download a copy shows the destination and files under review](https://sambafied.me/assets/images/img-034-1a3052e68faa2c78e50e3ba2010f381b.png)
 
 _Illustrative sample. Download a copy shows the destination and files under review._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-EXPORT-ready-600x860&sha256=91ed1d03de83322732b608e84639326aee417ced31bed37534e77d3ee1a3dc27&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-EXPORT-ready-600x860&sha256=092de0e87664f3ed19563caa6994e7bf4f21e1ef572ea82b03751391e0c5db2c&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ---
 
@@ -2432,9 +2432,9 @@ You can inspect the local ZIP before approving. If an upload fails, use **Choose
 
 If the app cannot open, run the installed `sambafied.exe` with `--save-diagnostics` as your normal Windows user. This saves a ZIP without starting the Desktop or Agent. You can upload that ZIP from the portal.
 
-![Illustrative sample: The About screen in Sambafied for Windows](https://sambafied.me/assets/images/img-040-8fa63717571e9cb7eb6955bd5eaddcaa.png)
+![Illustrative sample: The About screen in Sambafied for Windows](https://sambafied.me/assets/images/img-040-98a5b578881b6a2618266675f9ae18d5.png)
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-SUPPORT-ready-600x860&sha256=e7198a47819c51495719d7d1b1e5e9b3ec04183de17bb07db541871cc8a2aa28&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-SUPPORT-ready-600x860&sha256=f3af4217ee4543eec5c4e6bbca1d4a09a3b11ad677e02934f1723b0f0ec868ae&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 The About layout varies with the installed build.
 
@@ -2470,11 +2470,11 @@ Canonical URL: https://sambafied.me/docs/files-client/desktop/differences/
 
 [Guide home](https://sambafied.me/docs/files-client/desktop/) · [Find a task](https://sambafied.me/docs/files-client/desktop/coverage/)
 
-![Illustrative sample: The file list distinguishes cloud-only and locally available files](https://sambafied.me/assets/images/img-005-d3cc57c4177e6bfd9cc75707d0a23491.png)
+![Illustrative sample: The file list distinguishes cloud-only and locally available files](https://sambafied.me/assets/images/img-005-52415a774a413b4059199cad79027d0a.png)
 
 _Illustrative sample. The file list distinguishes cloud-only and locally available files._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W04-ready-600x860&sha256=e403b800315fa1b67f38533f85b680128ed933adaf1dc841c9127a3e5b19ebc7&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W04-ready-600x860&sha256=7f6d7f6caf9ee9aff654e2730bb40208c9cb6e8bd26facc598085ff35f2a4910&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 | Term | Meaning |
 | --- | --- |
@@ -2515,11 +2515,11 @@ Keep the original folder, local edits and recovery data in place. If Recover exi
 
 Explorer file changes do not necessarily mean a server rename or deletion succeeded. Check upload and operation status in the app. Changing a display label or saving a drive-letter preference does not move or map the folder.
 
-![Illustrative sample: Import connections shows a retained work folder for review](https://sambafied.me/assets/images/img-049-424501d010c25967cd62cd70fa0a827c.png)
+![Illustrative sample: Import connections shows a retained work folder for review](https://sambafied.me/assets/images/img-049-7513ed652b21e884cf2b78d78d425032.png)
 
 _Illustrative sample. Import connections shows a retained work folder for review._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-RECOVERY-ready-600x860&sha256=a9c6e4748788cac52db84fa5b3f0ad765bc52c9ae3bff2eb93807ebd19d4e0c3&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-RECOVERY-ready-600x860&sha256=9550367bb168dfd1172b6e654d503bd7a3a88aaee386967ab5e45e63b180a7bb&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Understand the Windows work folder
 
@@ -2536,11 +2536,11 @@ A listing does not mean every original has downloaded. A display-name change doe
 
 If a folder is unavailable or belongs to another setup, retain it and ask for recovery help. Do not unregister or move it manually.
 
-![Illustrative sample: Choose your work folder shows the location Sambafied will use](https://sambafied.me/assets/images/img-058-6cee3c6897e9d18160ee9e12305d0473.png)
+![Illustrative sample: Choose your work folder shows the location Sambafied will use](https://sambafied.me/assets/images/img-058-b32de9a5f7e6ea35c0e836360f385f7a.png)
 
 _Illustrative sample. Choose your work folder shows the location Sambafied will use._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-FOLDER-ready-600x860&sha256=e65b0b602b211564303e6db7718ddddb03f5f4f1dc655ddd108d79a440078e66&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-FOLDER-ready-600x860&sha256=4f50fef189c999fef2688c908d3296cb0dc3c37c7585fad64cc0f322bfb47d3b&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Open the Sambafied address-bar popup
 
@@ -2650,7 +2650,7 @@ Obtain the build from the responsible product contact. Check whether it is an of
 
 _Illustrative sample. Sambafied lists its Windows and work folder prerequisites._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-PREREQUISITES-ready-600x860&sha256=ed1ffc9ce30b8616370530a3cf9544285ac8f41602b2142aef35a65961e5abb4&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-PREREQUISITES-ready-600x860&sha256=ed1ffc9ce30b8616370530a3cf9544285ac8f41602b2142aef35a65961e5abb4&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Licence activation and removal
 
@@ -2711,11 +2711,11 @@ Check that the app reports an active licence. Note the offline expiry shown in *
 
 If activation fails, check the key, your internet connection and the error message before retrying. If your device allowance is full, deactivate a device you no longer use or contact your licence provider. Keep your key private; do not include it in screenshots or support reports.
 
-![Illustrative sample: The activation dialog offers personal sign-in and a corporate or legacy key option](https://sambafied.me/assets/images/img-055-abb4f748e886fd2b77698be1e242b864.png)
+![Illustrative sample: The activation dialog offers personal sign-in and a corporate or legacy key option](https://sambafied.me/assets/images/img-055-fec8dcf18c2a1cd50724dec8f0be1629.png)
 
 _Illustrative sample. The activation dialog offers personal sign-in and a corporate or legacy key option._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-LICENCE-ready-600x860&sha256=d03999182e22ad9b500e32d6892375a121f7dca41421f8ded4cb87a759bb91f7&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-LICENCE-ready-600x860&sha256=a8546a176ae2e6404d5e637aea24c520b077213e291b973652cde001e9faeae1&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Check or refresh your licence
 
@@ -2729,11 +2729,11 @@ If the authorisation expires, connect to the internet and refresh. If the app re
 
 Offline licence access and offline file access are separate. Files already available locally can be opened offline. Cloud-only files need a connection to download, and changes can reach the server after the connection returns. See [Work offline](https://sambafied.me/docs/files-client/desktop/offline/) for file availability.
 
-![Illustrative sample: The licence dialog shows activation status and offline expiry](https://sambafied.me/assets/images/img-056-72476673c5fdcb5a1737ffc454e3b5b1.png)
+![Illustrative sample: The licence dialog shows activation status and offline expiry](https://sambafied.me/assets/images/img-056-26e5cd49571bfbcc46fdd48906afa826.png)
 
 _Illustrative sample. The licence dialog shows activation status and offline expiry._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-LICENCE-MANAGEMENT-ready-600x860&sha256=df4b1aaed40ad7f66edd826fc1cda431ba15c53f15f107d7ecb46d7c92f89a5e&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-LICENCE-MANAGEMENT-ready-600x860&sha256=f806711170dfb8cf07130263da03d932e409d9dd63236bada03d0f37d948ec57&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Remove the licence from this device
 
@@ -2800,11 +2800,11 @@ Changing a title does not rename or move the file.
 
 Cancel to keep the title. If permissions or server changes prevent saving, keep the draft and refresh before trying again.
 
-![Illustrative sample: Change a display title](https://sambafied.me/assets/images/img-026-27e9ad721808d7b5950d7338a836f11a.png)
+![Illustrative sample: Change a display title](https://sambafied.me/assets/images/img-026-0a60e3ae194077359761a3d97e8115e5.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W24-ready-600x860&sha256=add6637dcb8d1e3d3a605c05c7e33260e28027dd26b8ffceba93714591dbd826&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W24-ready-600x860&sha256=e0818c5c67b40c057c1a73b8d126aab57f7e2e573d04771e8e1d1bfa0b754398&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Edit metadata
 
@@ -2819,11 +2819,11 @@ Check the displayed result after submission.
 
 Preserve your draft if the file changed or access was denied. Use Open in web if desktop editing is unavailable and your administrator permits it.
 
-![Illustrative sample: Edit metadata](https://sambafied.me/assets/images/img-027-389768c83c9f1e4f86a7c1dee689d90b.png)
+![Illustrative sample: Edit metadata](https://sambafied.me/assets/images/img-027-78197232073e000ad576432b44ec45fc.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W25-ready-600x860&sha256=49aea4c56a98ccfe7b07e6a699e1a65ca86520b0bb735f3161323577318b6e66&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W25-ready-600x860&sha256=9876c62da5c7a32a3b2533b24ce7336d239ddde7995aba9bc4dee6c71482929b&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Create a folder and inspect properties
 
@@ -2838,11 +2838,11 @@ Folder creation may succeed even if a later metadata step fails.
 
 If the name exists, parent is missing or access is denied, correct that issue first. Keep a successfully created folder and repair metadata separately.
 
-![Illustrative sample: Create a folder and inspect properties](https://sambafied.me/assets/images/img-028-276bbe4cb086a11d014d04cfa3c6362d.png)
+![Illustrative sample: Create a folder and inspect properties](https://sambafied.me/assets/images/img-028-d208ccdfdd31d5f6f66243e48e9bab41.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W26-ready-600x860&sha256=ef9a4dad39a59a1703dc559842d4be008e6851bf84f56f303e328b1ee61d22db&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W26-ready-600x860&sha256=c4b9b2b439f96966d7ee8729e14ed730576736e438c35ae3808a551ad8e56fa2&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Apply or remove a folder schema
 
@@ -2857,11 +2857,11 @@ Changing a schema does not necessarily change descendants.
 
 Cancel to retain the assignment. If assignment failed after folder creation, repair the existing folder rather than recreating it.
 
-![Illustrative sample: The folder schema view directs you to the server for schema management](https://sambafied.me/assets/images/img-029-8468398074d6fbb34a499294d3b6a88a.png)
+![Illustrative sample: The folder schema view directs you to the server for schema management](https://sambafied.me/assets/images/img-029-452f453f9bea38f3e843a49f1746339e.png)
 
 _Illustrative sample. The folder schema view directs you to the server for schema management._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-SCHEMA-ready-600x860&sha256=702e38445fe5f33b29a75ab4fdef158d28414b949b527220b2f7870071f20df3&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-SCHEMA-ready-600x860&sha256=deed1838977909d3e7873aa1675c81d49d6a6e669253d2e5dd6e41ff0ac413e3&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Copy or duplicate a file
 
@@ -2876,11 +2876,11 @@ The original remains. The copy is a separate file with its own editing and acces
 
 Cancel to leave the source unchanged. If server copy is unavailable, export/import is a different procedure with different results.
 
-![Illustrative sample: Copy or duplicate a file](https://sambafied.me/assets/images/img-030-b72e34a8883f03c1864f41b3e35c5db5.png)
+![Illustrative sample: Copy or duplicate a file](https://sambafied.me/assets/images/img-030-436bda689f96d2d471cb5b963c6ca70f.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W28-ready-600x860&sha256=35de754de181e2b87966d2c6899bcce23a74566cf27e4547774cc8e14399a685&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W28-ready-600x860&sha256=ebcd184d22603023adba35b6b40fab80ded1fa11187d9388f35819692e364bd9&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Move or rename a filename
 
@@ -2894,11 +2894,11 @@ Changing a display title differs from renaming a filename.
 
 Do not rename cache entries as a substitute. Keep a safe copy and contact support if references are affected.
 
-![Illustrative sample: Move or rename a filename](https://sambafied.me/assets/images/img-031-0a16e41a27f4c1d5918a54062e87775a.png)
+![Illustrative sample: Move or rename a filename](https://sambafied.me/assets/images/img-031-a0ba5e07e24a5bee4fbb04d9f41f9744.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W29-ready-600x860&sha256=dc4c19165df0223c2647381acfa1d1d53a808e1ba134d5de4ee30492b6178033&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W29-ready-600x860&sha256=a6c81f0084513eabc9f11d684d674137326808be75700b3631a7b4c602180c77&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Delete remote files or folders
 
@@ -2912,11 +2912,11 @@ Server deletion affects other users. It differs from clearing a local download o
 
 Cancel if scope or recovery is unclear. Do not delete work-folder files to attempt server deletion.
 
-![Illustrative sample: Delete remote files or folders](https://sambafied.me/assets/images/img-032-0585fd815444cd9746cafdbca33f0908.png)
+![Illustrative sample: Delete remote files or folders](https://sambafied.me/assets/images/img-032-94ff83680e7988635bb4a048c2a5734b.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W30-ready-600x860&sha256=698fc4b88102d78525ddda534c5ad65b94f52903bd05a14939d0b2ddf28a79ba&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W30-ready-600x860&sha256=5f33a80ef9087c6e5b0a98a66dacd9bd68d5ab58af2e874ff1453ae73aa8fa6c&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ---
 
@@ -2954,11 +2954,11 @@ A visible cloud-only file is unavailable offline. Local edits remain separate fr
 
 If the account or server copy is uncertain, preserve local work and resolve the connection before refreshing or uploading.
 
-![Illustrative sample: Work offline and inspect local state](https://sambafied.me/assets/images/img-019-1a4b1e141a21a1f1700d75e2643ff724.png)
+![Illustrative sample: Work offline and inspect local state](https://sambafied.me/assets/images/img-019-616f546e46fde74d1dfc71f2dfb46ee3.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W17-ready-600x860&sha256=38572dde82c0b559feafdc32dea676c1d9370009ff2a0f71fb8c61f6e995bbfa&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W17-ready-600x860&sha256=bf0a74cc41d945146395ee7b16bb73fa3796ed2ab6e881a7d1ac77e3df9998d2&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Keep originals offline with pins
 
@@ -2973,11 +2973,11 @@ Pinning requests retention; only completed downloads are available offline. Unpi
 
 If space is insufficient, reduce the selection. Do not clear unuploaded edits to make room.
 
-![Illustrative sample: Review which original to keep offline before confirming](https://sambafied.me/assets/images/img-020-5c2e9a47b46037d72a3357550aad8373.png)
+![Illustrative sample: Review which original to keep offline before confirming](https://sambafied.me/assets/images/img-020-101ad65035bc228e151491d3835aac2a.png)
 
 _Illustrative sample. Review which original to keep offline before confirming._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-PIN-ready-600x860&sha256=c03fbc48ca86a93e4fb1175b3d786a7d68ed052af76cdc849628251912095e04&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-PIN-ready-600x860&sha256=89508332cce87c85f71150a9ba5d6feef13d5f07e3a1fd92cd9794ca06fec53a&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ---
 
@@ -3001,11 +3001,11 @@ Open uses the local original and does not automatically check the file out.
 
 If no application opens, check the Windows file association and download status. Use Edit when you intend to change the file.
 
-![Illustrative sample: The selected file menu shows Open and Open with](https://sambafied.me/assets/images/img-009-fffb6e9e5fb98361fbf93f70568fbf8d.png)
+![Illustrative sample: The selected file menu shows Open and Open with](https://sambafied.me/assets/images/img-009-be9eb26ceec29e5c0928c58b7b218340.png)
 
 _Illustrative sample. The selected file menu shows Open and Open with._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-OPEN-ready-600x860&sha256=74bd4bd4624258097303b76dbbba9fb87d37f711aa36c8cfabcec55659baa0d0&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-OPEN-ready-600x860&sha256=15d8c9b565ef4b71ae1592ae4a126a11f570395bce81d7d427cb37c5290578ef&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Edit, save locally and publish deliberately
 
@@ -3020,11 +3020,11 @@ Saving on this PC does not by itself upload changes. Check-in is separate where 
 
 If another person changed the server copy or owns checkout, preserve your local file and compare the versions before resolving the conflict.
 
-![Illustrative sample: Select the edited file in Local edits to review what you saved](https://sambafied.me/assets/images/img-010-1a4b1e141a21a1f1700d75e2643ff724.png)
+![Illustrative sample: Select the edited file in Local edits to review what you saved](https://sambafied.me/assets/images/img-010-616f546e46fde74d1dfc71f2dfb46ee3.png)
 
 _Illustrative sample. Select the edited file in Local edits to review what you saved._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-EDIT-ready-600x860&sha256=38572dde82c0b559feafdc32dea676c1d9370009ff2a0f71fb8c61f6e995bbfa&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-EDIT-ready-600x860&sha256=bf0a74cc41d945146395ee7b16bb73fa3796ed2ab6e881a7d1ac77e3df9998d2&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Reveal the right folder
 
@@ -3038,11 +3038,11 @@ An exported copy is independent of the managed file.
 
 If the destination is unavailable, inspect connection and download status. Do not move or delete cache files to repair it.
 
-![Illustrative sample: Show work folder opens the folder for the active connection](https://sambafied.me/assets/images/img-043-264df305bcaa4cd7188d28bf90385485.png)
+![Illustrative sample: Show work folder opens the folder for the active connection](https://sambafied.me/assets/images/img-043-cbdbc47ef27043e095d3f63cd593d09a.png)
 
 _Illustrative sample. Show work folder opens the folder for the active connection._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-MENU-ready-600x860&sha256=f560623964ab3c552b113baea9cc3e5f8037ddf83c8bf47e4959eeaa4159cfd2&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-MENU-ready-600x860&sha256=3114e4689d28e825a65a0a629b798f794b3668ad3bc97ea35cc1e24983875948&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Drag files in or out
 
@@ -3057,17 +3057,17 @@ A drag gesture must not bypass the upload review.
 
 Cancel the review to stop an import. If a gesture fails, use the file picker rather than moving files into cache folders.
 
-![Illustrative sample: Prepare native drag presents the selected file before dragging](https://sambafied.me/assets/images/img-012-64160269d2bbeefb5f871700c886a60d.png)
+![Illustrative sample: Prepare native drag presents the selected file before dragging](https://sambafied.me/assets/images/img-012-54ad5541c0a499f1c0d342cfda23a61e.png)
 
 _Illustrative sample. Prepare native drag presents the selected file before dragging._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-DRAG-ready-600x860&sha256=08786cc37a0b6e556c7cec328ad9c2d9ab77d4919520443d1e91c5f1cda08454&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-DRAG-ready-600x860&sha256=dbf13e105722aabe21bd207acf388881529338db419267079e86a8b94cd3e117&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
-![Illustrative sample: The file view indicates where files can be dropped](https://sambafied.me/assets/images/img-059-a5bc03a6cb1c9c9164e477151f8f2ba8.png)
+![Illustrative sample: The file view indicates where files can be dropped](https://sambafied.me/assets/images/img-059-6ad032e4d48708663370860821cfdebb.png)
 
 _Illustrative sample. The file view indicates where files can be dropped._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-DROP-ready-600x860&sha256=baa3a4a14ee1f6ab9a995a1f976bda9b0189dc4348ab7449939b496b2ea73945&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-DROP-ready-600x860&sha256=7b4183fd29446da3b60fcb9a183d84b47f7efec45dfbd1f7fba611761ae5586b&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Check out or check in separately
 
@@ -3082,11 +3082,11 @@ Treat checkout as advisory in this preview. A badge does not guarantee exclusive
 
 If another person owns checkout or ownership changes, keep local work and ask your administrator. Upload does not necessarily check in.
 
-![Illustrative sample: The checkout view shows ownership and local-state information](https://sambafied.me/assets/images/img-013-72e676f6c72339a79e7db53d664187e8.png)
+![Illustrative sample: The checkout view shows ownership and local-state information](https://sambafied.me/assets/images/img-013-fc2e7e786ddee303f4641829a10751f1.png)
 
 _Illustrative sample. The checkout view shows ownership and local-state information._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-CHECKOUT-ready-600x860&sha256=36aa49f9be4ee4f4a341aedf914c2ffbcc02d8e00d6be15e16a69da2c612b66f&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-CHECKOUT-ready-600x860&sha256=896db1e7bfb6827064fa2f0d610675ad3dbbd204a031d94b8d95e5a756ee7ca0&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ---
 
@@ -3104,17 +3104,17 @@ Canonical URL: https://sambafied.me/docs/files-client/desktop/overview/
 4.  [Open the original](https://sambafied.me/docs/files-client/desktop/open-edit/), then use Edit and Upload Changes if you intend to change it.
 5.  Inspect [Transfers](https://sambafied.me/docs/files-client/desktop/transfers/) for the result.
 
-![Illustrative sample: Home offers Browse files for the selected connection](https://sambafied.me/assets/images/img-041-0a54bb77fc1298946eb9cc159b2f736b.png)
+![Illustrative sample: Home offers Browse files for the selected connection](https://sambafied.me/assets/images/img-041-9a869a9d1d1011f45f5ec070a2e95986.png)
 
 _Illustrative sample. Home offers Browse files for the selected connection._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-HOME-ready-600x860&sha256=7a72fd17da34a923fe83e0dd1cd8038da855992580c0a4acd6a8703ff869577f&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-HOME-ready-600x860&sha256=e69097064e3548b768182d59822339de4020a536c0b00beaf00834b73c9df4ff&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
-![Illustrative sample: My files shows the files and folders in that connection](https://sambafied.me/assets/images/img-005-d3cc57c4177e6bfd9cc75707d0a23491.png)
+![Illustrative sample: My files shows the files and folders in that connection](https://sambafied.me/assets/images/img-005-52415a774a413b4059199cad79027d0a.png)
 
 _Illustrative sample. My files shows the files and folders in that connection._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W04-ready-600x860&sha256=e403b800315fa1b67f38533f85b680128ed933adaf1dc841c9127a3e5b19ebc7&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W04-ready-600x860&sha256=7f6d7f6caf9ee9aff654e2730bb40208c9cb6e8bd26facc598085ff35f2a4910&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Understand local work
 
@@ -3143,11 +3143,11 @@ Sambafied Files is in development. This manual does not announce a supported cus
 3.  Check which features and server types that build supports.
 4.  Preserve local edits before updating or uninstalling.
 
-![Illustrative sample: Use About to identify the app when checking the notes for your build](https://sambafied.me/assets/images/img-054-7ef62c7525d232d54bc10be4659ca116.png)
+![Illustrative sample: Use About to identify the app when checking the notes for your build](https://sambafied.me/assets/images/img-054-98a5b578881b6a2618266675f9ae18d5.png)
 
 _Illustrative sample. Use About to identify the app when checking the notes for your build._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-ABOUT-ready-600x860&sha256=7a9c12c40907b5f0e039282ee912ea1907e0d983afb8374b120f150c0fff184c&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-ABOUT-ready-600x860&sha256=f3af4217ee4543eec5c4e6bbca1d4a09a3b11ad677e02934f1723b0f0ec868ae&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Planned or incomplete procedures
 
@@ -3177,11 +3177,11 @@ From a work folder in File Explorer, open [Sambafied Settings](https://sambafied
 
 Use the Window size controls to change dimensions, or **Reset** to restore their default dimensions. Closing the window can hide it to the tray after explanation and confirmation when the tray is available. Use explicit **Quit** to exit safely; closing the window is not a configurable background-mode preference or proof that transfers stopped.
 
-![Illustrative sample: Window dimensions and reset](https://sambafied.me/assets/images/img-051-037fc23a4db6cc5079c41c545ba9b18e.png)
+![Illustrative sample: Window dimensions and reset](https://sambafied.me/assets/images/img-051-a1857dd73898a6893a307b1981ce3dca.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=U12-ready-600x860&sha256=301f92654a1303aaeb5e100fbaf8cb1b47d479db107e59f55e88320a59f51f36&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=U12-ready-600x860&sha256=ad899781b6df606642c3a5859ab1a90d17ffde9881960ca91c3c0b47875a5d1e&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Storage
 
@@ -3209,11 +3209,11 @@ For network settings, Direct is the default; System and Explicit policies are al
 
 An optional approved enterprise CA requires its PEM file and matching lowercase, 64-character SHA-256 checksum. Use the supported certificate controls and inspect the application result. Keep certificate verification enabled; there is no TLS-disable preference.
 
-![Illustrative sample: Advanced settings show the secure network controls](https://sambafied.me/assets/images/img-046-d281c1252bf4dfc1526bd3c0834507e8.png)
+![Illustrative sample: Advanced settings show the secure network controls](https://sambafied.me/assets/images/img-046-fc59ff0eb042dec9c6e7e96493544d88.png)
 
 _Illustrative sample. Advanced settings show the secure network controls._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-ADVANCED-ready-600x860&sha256=7aabf3e17953d4243b708f035526312984cb3e2c97383e444995bb496775b126&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-ADVANCED-ready-600x860&sha256=998c32fc71875c6311ec179e8db7f34e01059e6d7d835e50a97ecc18302b6329&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Browser controls
 
@@ -3230,11 +3230,11 @@ Search uses the configured file library scope. Available search ordering depends
 
 There is no universal Apply, reconnect or restart procedure that proves every setting took effect. Keep the previous working values and operation details if application fails; ask for help with the specific result.
 
-![Illustrative sample: Change preferences deliberately](https://sambafied.me/assets/images/img-036-fb86bf0784a2135838d3801fe0028ef5.png)
+![Illustrative sample: Change preferences deliberately](https://sambafied.me/assets/images/img-036-d7d5244a96ea09e1d061cd5d196de0e1.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W35-ready-600x860&sha256=fbc8ae3fea525105fc4b10fadc18773d1ed36a35c1f0bcad9a7eb49b66a594bb&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W35-ready-600x860&sha256=86dc7be7827fdb0f34cb3e60944f408f3b7a56f3d7b272f60b62c2e545610eed&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Keep configuration and sign-ins intact
 
@@ -3266,11 +3266,11 @@ The panel shows the connection and sync status. **Open folder** opens the work f
 
 About identifies the build and displays Copyright Sambafied. Select **Manage licence** to [activate, refresh or deactivate your Sambafied licence](https://sambafied.me/docs/files-client/desktop/licensing/). Third-party components retain their own notices. Include the version/build when reporting an issue.
 
-![Illustrative sample: About shows the app identity and controls for help and health checks](https://sambafied.me/assets/images/img-054-7ef62c7525d232d54bc10be4659ca116.png)
+![Illustrative sample: About shows the app identity and controls for help and health checks](https://sambafied.me/assets/images/img-054-98a5b578881b6a2618266675f9ae18d5.png)
 
 _Illustrative sample. About shows the app identity and controls for help and health checks._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-ABOUT-ready-600x860&sha256=7a9c12c40907b5f0e039282ee912ea1907e0d983afb8374b120f150c0fff184c&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-ABOUT-ready-600x860&sha256=f3af4217ee4543eec5c4e6bbca1d4a09a3b11ad677e02934f1723b0f0ec868ae&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Use the window, tray, About and safe Quit
 
@@ -3285,23 +3285,23 @@ Use **Quit** to stop background work.
 
 If quitting is refused or work is uncertain, keep the window open and inspect Operations.
 
-![Illustrative sample: The application menu shows the main destinations](https://sambafied.me/assets/images/img-043-264df305bcaa4cd7188d28bf90385485.png)
+![Illustrative sample: The application menu shows the main destinations](https://sambafied.me/assets/images/img-043-cbdbc47ef27043e095d3f63cd593d09a.png)
 
 _Illustrative sample. The application menu shows the main destinations._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-MENU-ready-600x860&sha256=f560623964ab3c552b113baea9cc3e5f8037ddf83c8bf47e4959eeaa4159cfd2&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-MENU-ready-600x860&sha256=3114e4689d28e825a65a0a629b798f794b3668ad3bc97ea35cc1e24983875948&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ![Illustrative sample: The Quit review lists pending work and offers Quit on Finish](https://sambafied.me/assets/images/img-037-d842b759574b18b9250680133e1bbca6.png)
 
 _Illustrative sample. The Quit review lists pending work and offers Quit on Finish._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-QUIT-ready-600x860&sha256=bc056ec85fb681bfa515b08a1a45d25a86a929fa69a21dc30fc8e7155ea1e586&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-QUIT-ready-600x860&sha256=bc056ec85fb681bfa515b08a1a45d25a86a929fa69a21dc30fc8e7155ea1e586&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
-![Illustrative sample: The in-app close review explains hiding the window to the tray](https://sambafied.me/assets/images/img-050-31690a526aa86c18dca0607466ef43b9.png)
+![Illustrative sample: The in-app close review explains hiding the window to the tray](https://sambafied.me/assets/images/img-050-c4308da8626b3b199b34229eb6858bcd.png)
 
 _Illustrative sample. The in-app close review explains hiding the window to the tray._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-CLOSE-ready-600x860&sha256=6325730ec9e066b12444a248d08a967d26d1ac1ef1689e5878a101f42e90f359&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-CLOSE-ready-600x860&sha256=78469fce608090353663703b9b90f5f885cc592530a622dd11ac24c711d77bce&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ---
 
@@ -3336,11 +3336,11 @@ Cache clear, Free up space and Discard Changes have different effects. Edited, o
 
 Cancel to keep the previous state. If clear or move fails, retain files and operation details; do not delete the cache manually.
 
-![Illustrative sample: Open Quota in Storage preferences to view storage limits](https://sambafied.me/assets/images/img-021-466a6bbf9ff11dba80c9f2ebd523e68e.png)
+![Illustrative sample: Open Quota in Storage preferences to view storage limits](https://sambafied.me/assets/images/img-021-dd993c0ff0bca42a7374ad74b94fb838.png)
 
 _Illustrative sample. Open Quota in Storage preferences to view storage limits._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-STORAGE-ready-600x860&sha256=62720c72ca2cfd1274c6ed7bc5fe5ee575ef6161d584e76dba9560928c273ebf&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-STORAGE-ready-600x860&sha256=a0d50fecfbb14ded1f732c5ea431b7c4c314f40afcb4a1776d5e252876ca1d43&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ---
 
@@ -3424,11 +3424,11 @@ A complete desktop version-history timeline is planned. Upload labels and commen
 
 Windows Free up space differs from managed cache clear. Review the eligible originals and protected files before confirming. Exact Windows behavior is still being checked; see [storage](https://sambafied.me/docs/files-client/desktop/storage/).
 
-![Illustrative sample: Storage preferences are the starting point for reviewing storage options](https://sambafied.me/assets/images/img-021-466a6bbf9ff11dba80c9f2ebd523e68e.png)
+![Illustrative sample: Storage preferences are the starting point for reviewing storage options](https://sambafied.me/assets/images/img-021-dd993c0ff0bca42a7374ad74b94fb838.png)
 
 _Illustrative sample. Storage preferences are the starting point for reviewing storage options._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-STORAGE-ready-600x860&sha256=62720c72ca2cfd1274c6ed7bc5fe5ee575ef6161d584e76dba9560928c273ebf&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-STORAGE-ready-600x860&sha256=a0d50fecfbb14ded1f732c5ea431b7c4c314f40afcb4a1776d5e252876ca1d43&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ---
 
@@ -3453,7 +3453,7 @@ The certificate step trusts the supplied self-signed tester certificate on this 
 
 _Illustrative sample. After launching Sambafied, review its prerequisite checks._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-PREREQUISITES-ready-600x860&sha256=ed1ffc9ce30b8616370530a3cf9544285ac8f41602b2142aef35a65961e5abb4&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-PREREQUISITES-ready-600x860&sha256=ed1ffc9ce30b8616370530a3cf9544285ac8f41602b2142aef35a65961e5abb4&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Update a tester build
 
@@ -3479,17 +3479,17 @@ Canonical URL: https://sambafied.me/docs/files-client/desktop/transfers/
 
 Inspect individual errors before retrying. A cancelled request may already have completed on the server. Check unknown results before resending. After restart, confirm the original connection and account before resuming pending work.
 
-![Illustrative sample: Inbox shows details for the selected upload error](https://sambafied.me/assets/images/img-044-7d837ec0ec41c36ac4f06ed50f94056f.png)
+![Illustrative sample: Inbox shows details for the selected upload error](https://sambafied.me/assets/images/img-044-6ab9c25c417233736a80a4cd814b728e.png)
 
 _Illustrative sample. Inbox shows details for the selected upload error._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-INBOX-ready-600x860&sha256=c118c3b61a4b5867c44d3d23307a18bd97eb2070eb38539de7c56fae7201a511&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-INBOX-ready-600x860&sha256=4d605f03335137847264abc9065444c516669f523c2607c605fc09b5e5f73cb3&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
-![Illustrative sample: Operations lists pending work for the selected setup](https://sambafied.me/assets/images/img-045-c1125574ece4578960f857e582e95dde.png)
+![Illustrative sample: Operations lists pending work for the selected setup](https://sambafied.me/assets/images/img-045-35fee45a00dad1f0b5711a2420d165a9.png)
 
 _Illustrative sample. Operations lists pending work for the selected setup._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-OPERATIONS-ready-600x860&sha256=033141876e0cecd1f0eea6306394d10786994d11f6caab4cbf1ba6b3bfebdd93&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-OPERATIONS-ready-600x860&sha256=1e1eba0f62a5cba669fa9af7f22a5a320b5a01a723c540d76785ee3fb512a206&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Monitor transfers, retry and cancel
 
@@ -3504,11 +3504,11 @@ A cancelled request may already have completed on the server. Dismissing a notif
 
 If the result is unknown, keep its details and check the server or contact support before retrying. Progress with an unknown total may remain indeterminate.
 
-![Illustrative sample: Monitor transfers, retry and cancel](https://sambafied.me/assets/images/img-018-b79f4bacbf9c44b25bba3f998fe6d5b3.png)
+![Illustrative sample: Monitor transfers, retry and cancel](https://sambafied.me/assets/images/img-018-b2ca02d5883ec8903a390140dc0a4349.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=TRANSFER-DETAILS-ready-600x860&sha256=11f43f3721349aa5d9ccb81126e249ca91da10ec5b1117392e7814535648a861&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=TRANSFER-DETAILS-ready-600x860&sha256=5f5a2a62121abfdb501b99bb70cb6b9d00e23ed47a235bad69f2bae5f88995c1&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ---
 
@@ -3648,11 +3648,11 @@ Reproduce safely without exposing passwords, tokens or file contents.
 
 Exclude cookies, request headers, signed links and private file data.
 
-![Illustrative sample: Check app health displays diagnostic information in About](https://sambafied.me/assets/images/img-040-8fa63717571e9cb7eb6955bd5eaddcaa.png)
+![Illustrative sample: Check app health displays diagnostic information in About](https://sambafied.me/assets/images/img-040-98a5b578881b6a2618266675f9ae18d5.png)
 
 _Illustrative sample. Check app health displays diagnostic information in About._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-SUPPORT-ready-600x860&sha256=e7198a47819c51495719d7d1b1e5e9b3ec04183de17bb07db541871cc8a2aa28&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-SUPPORT-ready-600x860&sha256=f3af4217ee4543eec5c4e6bbca1d4a09a3b11ad677e02934f1723b0f0ec868ae&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 To report a problem with the screen you are using, see [Give feedback from Sambafied Files](https://sambafied.me/docs/feedback-portal/from-the-app/).
 
@@ -3680,11 +3680,11 @@ Uploading a new file differs from uploading edits to a managed file. Later local
 
 Cancel before confirmation to abandon the import. For partial completion, inspect each result before retrying failed items.
 
-![Illustrative sample: The Transfers view shows a queued upload of a new file](https://sambafied.me/assets/images/img-014-9d07539d334882b6f3a37773580fb433.png)
+![Illustrative sample: The Transfers view shows a queued upload of a new file](https://sambafied.me/assets/images/img-014-e2f619b63049d6d96742e5506165a05c.png)
 
 _Illustrative sample. The Transfers view shows a queued upload of a new file._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-IMPORT-ready-600x860&sha256=977b2bf7c921b17535e31a3cb0f49a43034c5ccce322f10aa1983fab0bf694f2&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-IMPORT-ready-600x860&sha256=d730784b5825cba87d8dcb70551798e0732b317222caec09d797f2ffbf4108dd&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Upload a folder hierarchy
 
@@ -3699,11 +3699,11 @@ Some files can finish while others fail. Preserve completed results when resumin
 
 Cancel stops remaining work where possible; it does not remove files already uploaded. Check uncertain results before restarting the whole upload.
 
-![Illustrative sample: The Transfers view shows an upload with multiple files](https://sambafied.me/assets/images/img-015-fd471d83abaedacc750656e4b39ff0a7.png)
+![Illustrative sample: The Transfers view shows an upload with multiple files](https://sambafied.me/assets/images/img-015-8545ae31a37f1ca4311542d98bb7a595.png)
 
 _Illustrative sample. The Transfers view shows an upload with multiple files._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-FOLDER-IMPORT-ready-600x860&sha256=f14a8a0b2ce2cc8307c449d31e6c368af7549d595d2c185a42885b7ffbe5bccb&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-FOLDER-IMPORT-ready-600x860&sha256=dfc27c5a436ef80498dd4475ba1955bd2f90ee59189ab706df5c409df2f77d43&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Upload saved changes and inspect versions
 
@@ -3718,11 +3718,11 @@ Upload may complete before server processing. A newer save on this PC may still 
 
 If the result is uncertain, inspect the original transfer before retrying. Version creation does not mean a complete desktop history timeline is available.
 
-![Illustrative sample: Create version and upload provides fields for a label and comment](https://sambafied.me/assets/images/img-016-aaeb1b0e246165af6ec12e13a0cb7ed6.png)
+![Illustrative sample: Create version and upload provides fields for a label and comment](https://sambafied.me/assets/images/img-016-5093901606e10174ccd0a51f19ffbfdc.png)
 
 _Illustrative sample. Create version and upload provides fields for a label and comment._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-VERSION-ready-600x860&sha256=4d73f0c047b8d47a0fa500823b7105fbcea61c5f9dbad05dba5f93109a0da844&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-VERSION-ready-600x860&sha256=74bb6ea1e8e4470dcf84fbba14f20eebbfde040992e0db402f0f51b3bf1f1426&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Resolve an existing-name collision
 
@@ -3737,11 +3737,11 @@ Replacement and version creation have different effects. Use only choices your s
 
 Cancel if you cannot identify the file that would be replaced. Use a distinct filename when preserving both is necessary.
 
-![Illustrative sample: Resolve an existing-name collision](https://sambafied.me/assets/images/img-017-7bccf74291f68dceea3bdcabbd3fd55b.png)
+![Illustrative sample: Resolve an existing-name collision](https://sambafied.me/assets/images/img-017-163a88976ca5aff3e8ad2474573fd851.png)
 
 _Illustrative sample. Controls may differ in your build; this image does not verify the complete task or its result._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W15-ready-600x860&sha256=e0be7a3f59f5448b4a6e2d3e1bd769fd2099d1abbae389a325a1037054500da2&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W15-ready-600x860&sha256=5ce0b786d43c57ff820f09315d2c5149bdcee481bea9d99f1dcd7dfedd3fcf2b&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ---
 
@@ -3766,17 +3766,17 @@ Open in web uses the configured Author server. Incoming browser integration has 
 
 Reject unexpected actions or destinations. Cancel if you cannot confirm the source; do not switch the request to an unrelated account.
 
-![Illustrative sample: The file menu offers Open in web for the selected file](https://sambafied.me/assets/images/img-011-fffb6e9e5fb98361fbf93f70568fbf8d.png)
+![Illustrative sample: The file menu offers Open in web for the selected file](https://sambafied.me/assets/images/img-011-be9eb26ceec29e5c0928c58b7b218340.png)
 
 _Illustrative sample. The file menu offers Open in web for the selected file._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-REVEAL-ready-600x860&sha256=74bd4bd4624258097303b76dbbba9fb87d37f711aa36c8cfabcec55659baa0d0&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-REVEAL-ready-600x860&sha256=15d8c9b565ef4b71ae1592ae4a126a11f570395bce81d7d427cb37c5290578ef&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
-![Illustrative sample: Open from web shows the requested file and lets you review the original connection](https://sambafied.me/assets/images/img-035-2033932b9aa614d7d3671626fb4ac708.png)
+![Illustrative sample: Open from web shows the requested file and lets you review the original connection](https://sambafied.me/assets/images/img-035-ab342e5a052840d5df05f879f901fa40.png)
 
 _Illustrative sample. Open from web shows the requested file and lets you review the original connection._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-WEB-ready-600x860&sha256=65156599e733c2d6b8d38aa30573c298fc198c165308fcb0fdfd302188c5d242&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-WEB-ready-600x860&sha256=80bffa030f4d16d7e2988d613e874f1e2d7581384fd0ec5bd2cf55adca29f25b&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ---
 
@@ -4027,97 +4027,97 @@ If you have an evaluation build, follow the [installer instructions](https://sam
 
 _Illustrative sample. Review the prerequisites reported by Sambafied after launch._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-PREREQUISITES-ready-600x860&sha256=ed1ffc9ce30b8616370530a3cf9544285ac8f41602b2142aef35a65961e5abb4&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-PREREQUISITES-ready-600x860&sha256=ed1ffc9ce30b8616370530a3cf9544285ac8f41602b2142aef35a65961e5abb4&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### 2\. Add a Sambafied licence
 
 If your build asks for a licence, open **About → Manage licence**, enter the key you received and select **Activate**. Wait for the status to show that the device is activated. Then select **Close**. Activation and signing in to the server are separate steps. [Licence help](https://sambafied.me/docs/files-client/desktop/licensing/)
 
-![Illustrative sample: Start personal licence activation by signing in to Sambafied](https://sambafied.me/assets/images/img-055-abb4f748e886fd2b77698be1e242b864.png)
+![Illustrative sample: Start personal licence activation by signing in to Sambafied](https://sambafied.me/assets/images/img-055-fec8dcf18c2a1cd50724dec8f0be1629.png)
 
 _Illustrative sample. Start personal licence activation by signing in to Sambafied._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-LICENCE-ready-600x860&sha256=d03999182e22ad9b500e32d6892375a121f7dca41421f8ded4cb87a759bb91f7&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-LICENCE-ready-600x860&sha256=a8546a176ae2e6404d5e637aea24c520b077213e291b973652cde001e9faeae1&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
-![Illustrative sample: Check the activation status and offline expiry before signing in to the server](https://sambafied.me/assets/images/img-056-72476673c5fdcb5a1737ffc454e3b5b1.png)
+![Illustrative sample: Check the activation status and offline expiry before signing in to the server](https://sambafied.me/assets/images/img-056-26e5cd49571bfbcc46fdd48906afa826.png)
 
 _Illustrative sample. Check the activation status and offline expiry before signing in to the server._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-LICENCE-MANAGEMENT-ready-600x860&sha256=df4b1aaed40ad7f66edd826fc1cda431ba15c53f15f107d7ecb46d7c92f89a5e&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-LICENCE-MANAGEMENT-ready-600x860&sha256=f806711170dfb8cf07130263da03d932e409d9dd63236bada03d0f37d948ec57&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### 3\. Add a connection
 
 Open **Connections**, then select **Add**. Enter the Author address from your administrator and give the connection a name you will recognise. Use the DAM folder your administrator assigned you.
 
-![Illustrative sample: Select Add on the Connections page](https://sambafied.me/assets/images/img-002-01a9125abee63968ed4a7cceaf4e1e18.png)
+![Illustrative sample: Select Add on the Connections page](https://sambafied.me/assets/images/img-002-caa7a6d09ca5e2c016a1684f94fe3962.png)
 
 _Illustrative sample. Select Add on the Connections page._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-CONNECTIONS-ready-600x860&sha256=e239e79e8bbb860d33496a1cd43de24896cb6587d6f14612475b67a958e0a559&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-CONNECTIONS-ready-600x860&sha256=f5373adb0fb8581799e4341aa5ce0ae761681f5f529d7eefb5f4cdd2605f3aaf&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
-![Illustrative sample: Enter the Author and connection details, then select Add Instance](https://sambafied.me/assets/images/img-060-0ad7978ed116c70194ad0e5128803ae2.png)
+![Illustrative sample: Enter the Author and connection details, then select Add Instance](https://sambafied.me/assets/images/img-060-62e3b46007be86b78e7f7d615585051f.png)
 
 _Illustrative sample. Enter the Author and connection details, then select Add Instance._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-ADD-CONNECTION-ready-600x860&sha256=e99d2cde4508380d5427a00aed1724c964ab56ce50c30794985387a502d7b145&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-ADD-CONNECTION-ready-600x860&sha256=5105ca1b4a7abc7b85b7f1c86ab2549546d0b946aa35e0f69d01dc8285f618cc&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### 4\. Sign in to your connection
 
 For [on-premises servers](https://sambafied.me/docs/files-client/connect-on-premises/), choose the sign-in method your administrator provided and select **Sign in**. For [SaaS](https://sambafied.me/docs/files-client/connect-saas/), use the Author URL and select **Sign in**. Continue in your browser if the app prompts you to do so. Choose **Remember sign-in on this PC** only if you want this device to retain that connection's session.
 
-![Illustrative sample: For a local Author, check the address and choose whether to remember sign-in](https://sambafied.me/assets/images/img-003-a9a94974a263338ab6880cc3958ec2ca.png)
+![Illustrative sample: For a local Author, check the address and choose whether to remember sign-in](https://sambafied.me/assets/images/img-003-7f665d9130fa6862a7f07ffe08e03d99.png)
 
 _Illustrative sample. For a local Author, check the address and choose whether to remember sign-in._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-CONNECT-LOCAL-ready-600x860&sha256=aab7ffbc1027fa702aa49e4643fb24d9d0ae1dcce7f9649be6f506c0075beb1b&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-CONNECT-LOCAL-ready-600x860&sha256=758ac8b9d5f98ac0e639ae4a12dae51e941c678ee211b8b692810cf4ddae51a4&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
-![Illustrative sample: For SaaS, check the Author URL and deployment type](https://sambafied.me/assets/images/img-057-327ab3a797e0716aacb4785134066717.png)
+![Illustrative sample: For SaaS, check the Author URL and deployment type](https://sambafied.me/assets/images/img-057-697de7eb91100b8e202ea7fecd6e1e2c.png)
 
 _Illustrative sample. For SaaS, check the Author URL and deployment type._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-CONNECT-CLOUD-ready-600x860&sha256=82bc634842c2020077698b0629972884eab08b14fe9fdfc263e6b199549fd3a6&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-CONNECT-CLOUD-ready-600x860&sha256=efd48d5a8c387a0663005a6c110ec7b232fd3e6ee1e65269f68aa5f29768e53c&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### 5\. Choose a work folder
 
 Use the work folder chooser to select a new empty Windows folder for this connection. Use a different folder for every connection. Once setup finishes, check that Home shows the intended connection before opening files.
 
-![Illustrative sample: Select a separate empty work folder for this connection](https://sambafied.me/assets/images/img-058-6cee3c6897e9d18160ee9e12305d0473.png)
+![Illustrative sample: Select a separate empty work folder for this connection](https://sambafied.me/assets/images/img-058-b32de9a5f7e6ea35c0e836360f385f7a.png)
 
 _Illustrative sample. Select a separate empty work folder for this connection._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-FOLDER-ready-600x860&sha256=e65b0b602b211564303e6db7718ddddb03f5f4f1dc655ddd108d79a440078e66&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-FOLDER-ready-600x860&sha256=4f50fef189c999fef2688c908d3296cb0dc3c37c7585fad64cc0f322bfb47d3b&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
-![Illustrative sample: Connected Home offers Browse files and Open folder](https://sambafied.me/assets/images/img-041-0a54bb77fc1298946eb9cc159b2f736b.png)
+![Illustrative sample: Connected Home offers Browse files and Open folder](https://sambafied.me/assets/images/img-041-9a869a9d1d1011f45f5ec070a2e95986.png)
 
 _Illustrative sample. Connected Home offers Browse files and Open folder._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-HOME-ready-600x860&sha256=7a72fd17da34a923fe83e0dd1cd8038da855992580c0a4acd6a8703ff869577f&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-HOME-ready-600x860&sha256=e69097064e3548b768182d59822339de4020a536c0b00beaf00834b73c9df4ff&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### 6\. Browse and open your first file
 
 From Home select **Browse files**. Choose a small test file you are permitted to use. Open its actions menu and select **Open**, or inspect **Preview** and choose **Download original** if you need the full file. Wait for the transfer if the file is cloud-only.
 
-![Illustrative sample: Choose a test file in My files](https://sambafied.me/assets/images/img-005-d3cc57c4177e6bfd9cc75707d0a23491.png)
+![Illustrative sample: Choose a test file in My files](https://sambafied.me/assets/images/img-005-52415a774a413b4059199cad79027d0a.png)
 
 _Illustrative sample. Choose a test file in My files._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=W04-ready-600x860&sha256=e403b800315fa1b67f38533f85b680128ed933adaf1dc841c9127a3e5b19ebc7&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=W04-ready-600x860&sha256=7f6d7f6caf9ee9aff654e2730bb40208c9cb6e8bd26facc598085ff35f2a4910&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
-![Illustrative sample: Open the selected file from its actions menu](https://sambafied.me/assets/images/img-009-fffb6e9e5fb98361fbf93f70568fbf8d.png)
+![Illustrative sample: Open the selected file from its actions menu](https://sambafied.me/assets/images/img-009-be9eb26ceec29e5c0928c58b7b218340.png)
 
 _Illustrative sample. Open the selected file from its actions menu._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-OPEN-ready-600x860&sha256=74bd4bd4624258097303b76dbbba9fb87d37f711aa36c8cfabcec55659baa0d0&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-OPEN-ready-600x860&sha256=15d8c9b565ef4b71ae1592ae4a126a11f570395bce81d7d427cb37c5290578ef&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### 7\. Check the result
 
 Confirm the intended file opens in your usual Windows application. If it stays pending or reports an error, open **Transfers** and inspect the item before retrying. When you are ready to edit, follow [open and edit](https://sambafied.me/docs/files-client/desktop/open-edit/) and check [transfer status](https://sambafied.me/docs/files-client/desktop/transfers/) after saving.
 
-![Illustrative sample: Transfer details show the queued item and its progress](https://sambafied.me/assets/images/img-018-b79f4bacbf9c44b25bba3f998fe6d5b3.png)
+![Illustrative sample: Transfer details show the queued item and its progress](https://sambafied.me/assets/images/img-018-b2ca02d5883ec8903a390140dc0a4349.png)
 
 _Illustrative sample. Transfer details show the queued item and its progress._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=TRANSFER-DETAILS-ready-600x860&sha256=11f43f3721349aa5d9ccb81126e249ca91da10ec5b1117392e7814535648a861&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=TRANSFER-DETAILS-ready-600x860&sha256=5f5a2a62121abfdb501b99bb70cb6b9d00e23ed47a235bad69f2bae5f88995c1&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 For other tasks, open the [App User Guide](https://sambafied.me/docs/files-client/desktop/). If setup stops, see [troubleshooting](https://sambafied.me/docs/files-client/desktop/troubleshooting/).
 
@@ -4295,11 +4295,11 @@ For removal, device transfers and local file details, read [Licensing](https://s
 
 Sambafied licensing is separate from connection sign-in. Never put the key in a test report or screenshot. If activation fails, record the visible error without the key and mark the remaining cases **Blocked**. If the supplied evaluation build does not expose licensing, confirm that exception with your test coordinator and record it rather than assuming activation passed.
 
-![Illustrative sample: Manage licence confirms activation and shows the offline expiry](https://sambafied.me/assets/images/img-056-72476673c5fdcb5a1737ffc454e3b5b1.png)
+![Illustrative sample: Manage licence confirms activation and shows the offline expiry](https://sambafied.me/assets/images/img-056-26e5cd49571bfbcc46fdd48906afa826.png)
 
 _Illustrative sample. Manage licence confirms activation and shows the offline expiry._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-LICENCE-MANAGEMENT-ready-600x860&sha256=df4b1aaed40ad7f66edd826fc1cda431ba15c53f15f107d7ecb46d7c92f89a5e&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-LICENCE-MANAGEMENT-ready-600x860&sha256=f806711170dfb8cf07130263da03d932e409d9dd63236bada03d0f37d948ec57&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Download the sample files
 
@@ -4376,11 +4376,11 @@ For removal, device transfers and local file details, read [Licensing](https://s
 
 Your licence activates Sambafied Files. Server access is managed separately. Never include the key in screenshots or reports. If activation fails, record the redacted error and mark dependent tests **Blocked**. If an evaluation build omits licensing, confirm and record that exception with the test coordinator rather than marking it passed.
 
-![Illustrative sample: Manage licence confirms activation and shows the offline expiry](https://sambafied.me/assets/images/img-056-72476673c5fdcb5a1737ffc454e3b5b1.png)
+![Illustrative sample: Manage licence confirms activation and shows the offline expiry](https://sambafied.me/assets/images/img-056-26e5cd49571bfbcc46fdd48906afa826.png)
 
 _Illustrative sample. Manage licence confirms activation and shows the offline expiry._
 
-[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-10-v1-0-0-0-0a3b8cb&capture=DOC-LICENCE-MANAGEMENT-ready-600x860&sha256=df4b1aaed40ad7f66edd826fc1cda431ba15c53f15f107d7ecb46d7c92f89a5e&source=0a3b8cb304aa7605c420c87926d71ace8b9ffd21)
+[Give feedback on this screenshot](https://feedback.sambafied.me/p/sdc/screens?round=2026-12-22-v1-0-0-123-31ed050&capture=DOC-LICENCE-MANAGEMENT-ready-600x860&sha256=f806711170dfb8cf07130263da03d932e409d9dd63236bada03d0f37d948ec57&source=31ed0507314921ead66ab9707fc056c33db3898e)
 
 ### Download the sample files
 
